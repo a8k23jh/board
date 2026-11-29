@@ -1,6 +1,6 @@
 {
  "board": "bessemer",
- "run": "2026-11-29T02:19:40Z",
+ "run": "2026-11-29T10:42:33Z",
  "homepage": {
   "status": 200,
   "bytes": 21538
@@ -50,7 +50,7 @@
  ],
  "cookies": {
   "session": "eyJmbGFzaC\u2026",
-  "session.sig": "Xn29QxVa76\u2026",
+  "session.sig": "K8WXE-I3bP\u2026",
   "AWSALBAPP-0": "AAAAAAAAAA\u2026",
   "AWSALBAPP-1": "_remove_",
   "AWSALBAPP-2": "_remove_",
@@ -135,7 +135,7 @@
   ],
   "meta": {
    "size": 100,
-   "sequence": "eyJfaWQiOiAiMzdiZjBiMmJkNjlhOGY0ZmJhOTkyYzU1ZjhmN2UyNmMiLCAic2NvcmUiOiAxLjAzMzMxNzY0ODA0MzU5NTd9"
+   "sequence": "eyJfaWQiOiAiMTRiNWNhNTBjYWNjZWJkZWQ3Y2QzM2I0ZWM1NTJiODciLCAic2NvcmUiOiAxLjAyMDg4Njc1MTIyMTgzNjV9"
   },
   "job_keys": [
    "applicationWindow",
@@ -201,19 +201,14 @@
   "salary": "{'period': {'label': 'Year', 'value': 'year'}, 'minValue': 196000, 'maxValue': 242000, 'currency': {'label': 'USD', 'value': 'USD'}, 'isOriginal': True}",
   "skills": [
    {
+    "id": "resume:Communication Networks",
+    "label": "Communication Networks",
+    "value": "resume:Communication Networks"
+   },
+   {
     "id": "resume:OEM",
     "label": "OEM",
     "value": "resume:OEM"
-   },
-   {
-    "id": "resume:Embedded Systems",
-    "label": "Embedded Systems",
-    "value": "resume:Embedded Systems"
-   },
-   {
-    "id": "resume:HSM",
-    "label": "HSM",
-    "value": "resume:HSM"
    },
    {
     "id": "resume:Vehicles",
@@ -221,38 +216,43 @@
     "value": "resume:Vehicles"
    },
    {
-    "id": "resume:Communication Networks",
-    "label": "Communication Networks",
-    "value": "resume:Communication Networks"
+    "id": "resume:Computer Security",
+    "label": "Computer Security",
+    "value": "resume:Computer Security"
+   },
+   {
+    "id": "resume:HSM",
+    "label": "HSM",
+    "value": "resume:HSM"
    }
   ],
   "requiredSkills": [
    {
+    "id": "resume:Communication Networks",
+    "label": "Communication Networks",
+    "value": "resume:Communication Networks"
+   },
+   {
     "id": "resume:OEM",
     "label": "OEM",
     "value": "resume:OEM"
    },
    {
-    "id": "resume:Embedded Systems",
-    "label": "Embedded Systems",
-    "value": "resume:Embedded Systems"
+    "id": "resume:Vehicles",
+    "label": "Vehicles",
+    "value": "resume:Vehicles"
+   }
+  ],
+  "preferredSkills": [
+   {
+    "id": "resume:Computer Security",
+    "label": "Computer Security",
+    "value": "resume:Computer Security"
    },
    {
     "id": "resume:HSM",
     "label": "HSM",
     "value": "resume:HSM"
-   }
-  ],
-  "preferredSkills": [
-   {
-    "id": "resume:Vehicles",
-    "label": "Vehicles",
-    "value": "resume:Vehicles"
-   },
-   {
-    "id": "resume:Communication Networks",
-    "label": "Communication Networks",
-    "value": "resume:Communication Networks"
    },
    {
     "id": "resume:Ethernet",
@@ -260,9 +260,9 @@
     "value": "resume:Ethernet"
    },
    {
-    "id": "resume:Computer Security",
-    "label": "Computer Security",
-    "value": "resume:Computer Security"
+    "id": "resume:Embedded Systems",
+    "label": "Embedded Systems",
+    "value": "resume:Embedded Systems"
    }
   ],
   "manager": false,
@@ -280,6 +280,11 @@
   ],
   "regions": [
    {
+    "id": "West Coast",
+    "label": "West Coast",
+    "value": "West Coast"
+   },
+   {
     "id": "North America",
     "label": "North America",
     "value": "North America"
@@ -288,11 +293,6 @@
     "id": "Pacific States",
     "label": "Pacific States",
     "value": "Pacific States"
-   },
-   {
-    "id": "West Coast",
-    "label": "West Coast",
-    "value": "West Coast"
    }
   ],
   "stages": [
@@ -321,7 +321,7 @@
   "jobId": "8422771",
   "remote": false,
   "hybrid": false,
-  "scores": "{'score': 1001.1805088084275, 'matchScore': 0, 'ageScore': 0.9805088084274691, 'richnessScore': 2}",
+  "scores": "{'score': 1001.1689968186176, 'matchScore': 0, 'ageScore': 0.9689968186176697, 'richnessScore': 2}",
   "atsJobs": [],
   "matchingTalent": "{'count': 0, 'matches': []}",
   "jobSeniorities": [
