@@ -1,6 +1,6 @@
 {
  "board": "sequoia",
- "run": "2026-11-30T02:02:41Z",
+ "run": "2026-11-30T11:54:37Z",
  "homepage": {
   "status": 200,
   "bytes": 20385
@@ -42,7 +42,7 @@
  ],
  "cookies": {
   "session": "eyJmbGFzaC\u2026",
-  "session.sig": "J7MQELqGMf\u2026",
+  "session.sig": "A-1Daknzkq\u2026",
   "AWSALBAPP-0": "AAAAAAAAAA\u2026",
   "AWSALBAPP-1": "_remove_",
   "AWSALBAPP-2": "_remove_",
@@ -127,7 +127,7 @@
   ],
   "meta": {
    "size": 100,
-   "sequence": "eyJfaWQiOiAiYWQwODVkYjdiNDJiODA4YTFhN2ExMDA1NTUyYjIyYmIiLCAic2NvcmUiOiAxLjAyOTUxNTQzNDA3NjM4ODh9"
+   "sequence": "eyJfaWQiOiAiMjg2YmM1NDQzOTliNmM3NWY4MGQ5M2FkYTViMGJjYzYiLCAic2NvcmUiOiAxLjA3MzI3NzQyMTgwOTAyNzd9"
   },
   "job_keys": [
    "applicationWindow",
@@ -155,7 +155,7 @@
  },
  "sample_job": {
   "applicationWindow": "{'status': 'accepting'}",
-  "applyUrl": "https://boards.greenhouse.io/spacex/jobs/8946031002?gh_jid=8946031002",
+  "applyUrl": "https://boards.greenhouse.io/spacex/jobs/8946055002?gh_jid=8946055002",
   "companyDomain": "spacex.com",
   "companyLogos": "{'manual': {'height': 160, 'src': 'https://dzh2zima160vx.cloudfront.net/logo/b3aad953d6aaada16b586ff8e99b987d_320_160?Expires=1861920000&Signature=VRvzgB7jl5XxHd9Li-cdFdqfcH696dj7SGmGCFY8-htTfhXQey-Jp",
   "companyId": "SpaceX",
@@ -164,16 +164,22 @@
   "companyStaffCount": 20713,
   "considerHosted": false,
   "departments": [
-   "SI Enterprise Sales"
+   "SI - Design"
   ],
   "jobTypes": [
    {
-    "id": "people-manager",
-    "label": "People Manager",
-    "value": "people-manager"
+    "id": "brand-design",
+    "label": "Brand Designer",
+    "value": "brand-design"
    }
   ],
-  "jobFunctions": [],
+  "jobFunctions": [
+   {
+    "id": "Design",
+    "label": "Design",
+    "value": "Design"
+   }
+  ],
   "locations": [
    "San Francisco, CA"
   ],
@@ -184,12 +190,17 @@
     "value": "San Francisco, California"
    }
   ],
-  "salary": "{'period': {'label': 'Year', 'value': 'year'}, 'minValue': 164500, 'maxValue': 200000, 'currency': {'label': 'USD', 'value': 'USD'}, 'isOriginal': True}",
+  "salary": "{'period': {'label': 'Year', 'value': 'year'}, 'minValue': 172000, 'maxValue': 250000, 'currency': {'label': 'USD', 'value': 'USD'}, 'isOriginal': True}",
   "skills": [
    {
-    "id": "resume:Sales Commission",
-    "label": "Sales Commission",
-    "value": "resume:Sales Commission"
+    "id": "resume:Accrual",
+    "label": "Accrual",
+    "value": "resume:Accrual"
+   },
+   {
+    "id": "resume:Adobe Creative Cloud",
+    "label": "Adobe Creative Cloud",
+    "value": "resume:Adobe Creative Cloud"
    },
    {
     "id": "resume:Artificial Intelligence",
@@ -197,41 +208,56 @@
     "value": "resume:Artificial Intelligence"
    },
    {
-    "id": "resume:Accrual",
-    "label": "Accrual",
-    "value": "resume:Accrual"
+    "id": "resume:Brand Identity",
+    "label": "Brand Identity",
+    "value": "resume:Brand Identity"
    },
    {
-    "id": "resume:Sales Compensation",
-    "label": "Sales Compensation",
-    "value": "resume:Sales Compensation"
+    "id": "resume:Art Direction",
+    "label": "Art Direction",
+    "value": "resume:Art Direction"
    }
   ],
   "requiredSkills": [
    {
-    "id": "resume:Sales Commission",
-    "label": "Sales Commission",
-    "value": "resume:Sales Commission"
+    "id": "resume:Accrual",
+    "label": "Accrual",
+    "value": "resume:Accrual"
+   },
+   {
+    "id": "resume:Adobe Creative Cloud",
+    "label": "Adobe Creative Cloud",
+    "value": "resume:Adobe Creative Cloud"
    },
    {
     "id": "resume:Artificial Intelligence",
     "label": "Artificial Intelligence",
     "value": "resume:Artificial Intelligence"
-   },
-   {
-    "id": "resume:Accrual",
-    "label": "Accrual",
-    "value": "resume:Accrual"
    }
   ],
   "preferredSkills": [
    {
-    "id": "resume:Sales Compensation",
-    "label": "Sales Compensation",
-    "value": "resume:Sales Compensation"
+    "id": "resume:Brand Identity",
+    "label": "Brand Identity",
+    "value": "resume:Brand Identity"
+   },
+   {
+    "id": "resume:Art Direction",
+    "label": "Art Direction",
+    "value": "resume:Art Direction"
+   },
+   {
+    "id": "resume:Figma",
+    "label": "Figma",
+    "value": "resume:Figma"
+   },
+   {
+    "id": "resume:Typography",
+    "label": "Typography",
+    "value": "resume:Typography"
    }
   ],
-  "manager": true,
+  "manager": false,
   "consultant": false,
   "contractor": false,
   "considerLevels": [
@@ -246,14 +272,14 @@
   ],
   "regions": [
    {
-    "id": "North America",
-    "label": "North America",
-    "value": "North America"
-   },
-   {
     "id": "Pacific States",
     "label": "Pacific States",
     "value": "Pacific States"
+   },
+   {
+    "id": "North America",
+    "label": "North America",
+    "value": "North America"
    },
    {
     "id": "West Coast",
@@ -280,24 +306,24 @@
     "value": "Transportation"
    }
   ],
-  "timeStamp": "2026-11-29T17:32:20Z",
-  "title": "AI Deployment Manager",
-  "url": "https://boards.greenhouse.io/spacex/jobs/8946031002?gh_jid=8946031002",
-  "jobId": "8946031002",
+  "timeStamp": "2026-11-30T00:00:05Z",
+  "title": "Sr. Brand Designer",
+  "url": "https://boards.greenhouse.io/spacex/jobs/8946055002?gh_jid=8946055002",
+  "jobId": "8946055002",
   "remote": false,
   "hybrid": false,
-  "scores": "{'score': 1001.1715230720969, 'matchScore': 0, 'ageScore': 0.9915230720968364, 'richnessScore': 1.8}",
+  "scores": "{'score': 1001.1887135876489, 'matchScore': 0, 'ageScore': 0.9887135876489197, 'richnessScore': 2}",
   "atsJobs": [],
   "matchingTalent": "{'count': 0, 'matches': []}",
   "jobSeniorities": [
    {
-    "id": "manager",
-    "label": "Manager/Senior Manager",
-    "value": "manager"
+    "id": "senior",
+    "label": "Senior",
+    "value": "senior"
    }
   ],
   "jobSeniorityIds": [
-   "manager"
+   "senior"
   ],
   "isFeatured": false
  },
