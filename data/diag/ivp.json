@@ -1,6 +1,6 @@
 {
  "board": "ivp",
- "run": "2026-11-30T11:54:37Z",
+ "run": "2026-12-01T02:41:19Z",
  "homepage": {
   "status": 200,
   "bytes": 19666
@@ -26,7 +26,7 @@
  ],
  "cookies": {
   "session": "eyJmbGFzaC\u2026",
-  "session.sig": "_u4_lZ1ayA\u2026",
+  "session.sig": "TdxV22-XkT\u2026",
   "AWSALBAPP-0": "AAAAAAAAAA\u2026",
   "AWSALBAPP-1": "_remove_",
   "AWSALBAPP-2": "_remove_",
@@ -111,7 +111,7 @@
   ],
   "meta": {
    "size": 100,
-   "sequence": "eyJfaWQiOiAiMGI0NjlkYTM4ZDBjYWJlNjRhMWE4NzVjODhmMDkxNDkiLCAic2NvcmUiOiAwLjk5MzAxMjg2MDIwMTM4ODh9"
+   "sequence": "eyJfaWQiOiAiYTliNzIyNmQ4NjM2M2UwZjJjZDZmNTM0YTBmZDI3MzciLCAic2NvcmUiOiAxLjAwMDI3MjQ3ODI4MzU2NDh9"
   },
   "job_keys": [
    "applicationWindow",
@@ -128,122 +128,134 @@
    "consultant",
    "contractor",
    "departments",
-   "fundingLV",
    "hybrid",
    "isFeatured",
    "jobFunctions",
    "jobId",
-   "jobSeniorities"
+   "jobSeniorities",
+   "jobSeniorityIds"
   ],
   "job_count": 100
  },
  "sample_job": {
   "applicationWindow": "{'status': 'accepting'}",
-  "applyUrl": "https://job-boards.greenhouse.io/vercel/jobs/6273062004",
-  "companyDomain": "vercel.com",
-  "companyLogos": "{'manual': {'height': 160, 'src': 'https://dzh2zima160vx.cloudfront.net/logo/3aebce305d02e8016a2802f154dc7fbd_256_160?Expires=1861920000&Signature=EDSnmPk-oZeT58HDw5bbBJFXm4XOJ0Hl9PVLDaf-xJe~A2cmL45kh",
-  "companyId": "Vercel",
-  "companySlug": "vercel",
-  "companyName": "Vercel",
-  "companyStaffCount": 1029,
+  "applyUrl": "https://job-boards.greenhouse.io/tanium/jobs/8411892",
+  "companyDomain": "tanium.com",
+  "companyLogos": "{'manual': {'height': 160, 'src': 'https://dzh2zima160vx.cloudfront.net/logo/38a2ddacf8fb8022ac3d42ce259850cf_288_160?Expires=1861920000&Signature=ANr5jzdvXbfnCoUmdkkPc9ZG55N8dFXGEYrxyoIzBWmIjfODm56ph",
+  "companyId": "Tanium",
+  "companySlug": "tanium",
+  "companyName": "Tanium",
+  "companyStaffCount": 2365,
   "considerHosted": false,
   "departments": [
-   "Security R&D"
+   "IT Support"
   ],
-  "jobTypes": [
-   {
-    "id": "software-engineer",
-    "label": "Software Engineer",
-    "value": "software-engineer"
-   }
-  ],
-  "jobFunctions": [
-   {
-    "id": "Engineering",
-    "label": "Engineering",
-    "value": "Engineering"
-   }
-  ],
+  "jobTypes": [],
+  "jobFunctions": [],
   "locations": [
-   "Remote - United States"
+   "Addison, TX (Hybrid)",
+   "Bellevue, WA (Hybrid)",
+   "Durham, NC (Hybrid)",
+   "Reston, VA (Hybrid)",
+   "Walnut Creek, CA (Hybrid)"
   ],
   "normalizedLocations": [
    {
-    "id": "United States",
-    "label": "United States",
-    "value": "United States"
+    "id": "Bellevue, Washington",
+    "label": "Bellevue, Washington",
+    "value": "Bellevue, Washington"
+   },
+   {
+    "id": "Reston, Virginia",
+    "label": "Reston, Virginia",
+    "value": "Reston, Virginia"
+   },
+   {
+    "id": "Durham, North Carolina",
+    "label": "Durham, North Carolina",
+    "value": "Durham, North Carolina"
+   },
+   {
+    "id": "Texas",
+    "label": "Texas",
+    "value": "Texas"
+   },
+   {
+    "id": "California",
+    "label": "California",
+    "value": "California"
    }
   ],
-  "salary": "{'period': {'label': 'Year', 'value': 'year'}, 'minValue': 208000, 'maxValue': 312000, 'currency': {'label': 'USD', 'value': 'USD'}, 'isOriginal': True}",
+  "salary": "{'period': {'label': 'Year', 'value': 'year'}, 'minValue': 131000, 'maxValue': 201000, 'currency': {'label': 'USD', 'value': 'USD'}, 'isOriginal': True}",
   "skills": [
    {
-    "id": "resume:Sensors",
-    "label": "Sensors",
-    "value": "resume:Sensors"
+    "id": "resume:JavaScript",
+    "label": "JavaScript",
+    "value": "resume:JavaScript"
    },
    {
-    "id": "resume:Developer Experience",
-    "label": "Developer Experience",
-    "value": "resume:Developer Experience"
+    "id": "resume:CSS",
+    "label": "CSS",
+    "value": "resume:CSS"
    },
    {
-    "id": "resume:Security Operations",
-    "label": "Security Operations",
-    "value": "resume:Security Operations"
+    "id": "resume:ServiceNow",
+    "label": "ServiceNow",
+    "value": "resume:ServiceNow"
    },
    {
-    "id": "resume:SQL",
-    "label": "SQL",
-    "value": "resume:SQL"
+    "id": "resume:CSA",
+    "label": "CSA",
+    "value": "resume:CSA"
    },
    {
-    "id": "resume:Incident Response",
-    "label": "Incident Response",
-    "value": "resume:Incident Response"
+    "id": "resume:SOAP",
+    "label": "SOAP",
+    "value": "resume:SOAP"
    }
   ],
   "requiredSkills": [
    {
-    "id": "resume:Sensors",
-    "label": "Sensors",
-    "value": "resume:Sensors"
+    "id": "resume:JavaScript",
+    "label": "JavaScript",
+    "value": "resume:JavaScript"
    },
    {
-    "id": "resume:Developer Experience",
-    "label": "Developer Experience",
-    "value": "resume:Developer Experience"
+    "id": "resume:CSS",
+    "label": "CSS",
+    "value": "resume:CSS"
    },
    {
-    "id": "resume:Security Operations",
-    "label": "Security Operations",
-    "value": "resume:Security Operations"
+    "id": "resume:ServiceNow",
+    "label": "ServiceNow",
+    "value": "resume:ServiceNow"
    }
   ],
   "preferredSkills": [
    {
-    "id": "resume:SQL",
-    "label": "SQL",
-    "value": "resume:SQL"
+    "id": "resume:CSA",
+    "label": "CSA",
+    "value": "resume:CSA"
    },
    {
-    "id": "resume:Incident Response",
-    "label": "Incident Response",
-    "value": "resume:Incident Response"
+    "id": "resume:SOAP",
+    "label": "SOAP",
+    "value": "resume:SOAP"
    },
    {
-    "id": "resume:Artificial Intelligence",
-    "label": "Artificial Intelligence",
-    "value": "resume:Artificial Intelligence"
+    "id": "resume:CAD",
+    "label": "CAD",
+    "value": "resume:CAD"
    },
    {
-    "id": "resume:Containers",
-    "label": "Containers",
-    "value": "resume:Containers"
+    "id": "resume:REST",
+    "label": "REST",
+    "value": "resume:REST"
    },
    {
-    "id": "resume:Amazon Web Services",
-    "label": "Amazon Web Services",
-    "value": "resume:Amazon Web Services"
+    "id": "resume:Jira",
+    "label": "Jira",
+    "value": "resume:Jira"
    }
   ],
   "manager": false,
@@ -253,10 +265,34 @@
    [
     3,
     4
+   ],
+   [
+    5,
+    6
    ]
   ],
-  "minYearsExp": 4,
+  "minYearsExp": 5,
   "regions": [
+   {
+    "id": "Central US",
+    "label": "Central US",
+    "value": "Central US"
+   },
+   {
+    "id": "West South",
+    "label": "Southwestern US",
+    "value": "West South"
+   },
+   {
+    "id": "Northwest",
+    "label": "Northwest",
+    "value": "Northwest"
+   },
+   {
+    "id": "Pacific States",
+    "label": "Pacific States",
+    "value": "Pacific States"
+   },
    {
     "id": "North America",
     "label": "North America",
@@ -268,39 +304,33 @@
     "id": "1000+ employees",
     "label": "1000+ employees",
     "value": "1000+ employees"
-   },
-   {
-    "id": "Growth",
-    "label": "Growth",
-    "value": "Growth"
    }
   ],
-  "fundingLV": "{'id': 'Growth', 'label': 'Growth', 'value': 'Growth'}",
   "markets": [
    {
-    "id": "Computer Software",
-    "label": "Computer Software",
-    "value": "Computer Software"
+    "id": "Computer & Network Security",
+    "label": "Computer & Network Security",
+    "value": "Computer & Network Security"
    }
   ],
-  "timeStamp": "2026-11-30T00:07:46Z",
-  "title": "Security Software Engineer, Detection & Response",
-  "url": "https://job-boards.greenhouse.io/vercel/jobs/6273062004",
-  "jobId": "6273062004",
-  "remote": true,
-  "hybrid": false,
-  "scores": "{'score': 1001.1886544710871, 'matchScore': 0, 'ageScore': 0.9886544710871914, 'richnessScore': 2}",
+  "timeStamp": "2026-11-30T16:45:16Z",
+  "title": "Senior ServiceNow Administrator",
+  "url": "https://job-boards.greenhouse.io/tanium/jobs/8411892",
+  "jobId": "8411892",
+  "remote": false,
+  "hybrid": true,
+  "scores": "{'score': 1001.1906719602246, 'matchScore': 0, 'ageScore': 0.9906719602245371, 'richnessScore': 2}",
   "atsJobs": [],
   "matchingTalent": "{'count': 0, 'matches': []}",
   "jobSeniorities": [
    {
-    "id": "mid",
-    "label": "Mid",
-    "value": "mid"
+    "id": "senior",
+    "label": "Senior",
+    "value": "senior"
    }
   ],
   "jobSeniorityIds": [
-   "mid"
+   "senior"
   ],
   "isFeatured": false
  },

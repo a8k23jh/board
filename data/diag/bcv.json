@@ -1,6 +1,6 @@
 {
  "board": "bcv",
- "run": "2026-11-30T11:54:37Z",
+ "run": "2026-12-01T02:41:19Z",
  "homepage": {
   "status": 200,
   "bytes": 20861
@@ -50,7 +50,7 @@
  ],
  "cookies": {
   "session": "eyJmbGFzaC\u2026",
-  "session.sig": "V6O93rdTN8\u2026",
+  "session.sig": "cd2VpO7W5K\u2026",
   "AWSALBAPP-0": "AAAAAAAAAA\u2026",
   "AWSALBAPP-1": "_remove_",
   "AWSALBAPP-2": "_remove_",
@@ -135,7 +135,7 @@
   ],
   "meta": {
    "size": 100,
-   "sequence": "eyJfaWQiOiAiNGNlZmFjZThkMjMzZDVhODkyYjk5NTlkMmZlOTljMDIiLCAic2NvcmUiOiAxLjA1NDYyOTc3OTQxOTM2NzN9"
+   "sequence": "eyJfaWQiOiAiNzlkNTYzYzY4NjJmODIzZTZiYjJkNjc3ZDg1MTFhYWEiLCAic2NvcmUiOiAxLjA5MjI2NDIwMzgyOTQ3NTR9"
   },
   "job_keys": [
    "applicationWindow",
@@ -152,122 +152,141 @@
    "consultant",
    "contractor",
    "departments",
-   "fundingLV",
    "hybrid",
    "isFeatured",
    "jobFunctions",
    "jobId",
-   "jobSeniorities"
+   "jobSeniorities",
+   "jobSeniorityIds"
   ],
   "job_count": 100
  },
  "sample_job": {
   "applicationWindow": "{'status': 'accepting'}",
-  "applyUrl": "https://jobs.cvshealth.com/us/en/job/R1113350/In-Home-Nurse-Practitioner-or-Physician-Assistant-Full-Time-Portland",
-  "companyDomain": "signifyhealth.com",
-  "companyLogos": "{'manual': {'height': 160, 'src': 'https://dzh2zima160vx.cloudfront.net/logo/99c6eb3fb8f6516bd248544cef759df3_320_160?Expires=1861920000&Signature=ftG2yoquWQ77fhZJlIDtDtJjH0EkrbN-V-l5EkosBrwWnHIsKX3Yj",
-  "companyId": "Signify Health",
-  "companySlug": "signify-health",
-  "companyName": "Signify Health",
-  "companyStaffCount": 3625,
+  "applyUrl": "https://careers.docusign.com/jobs/32908?lang=en-us",
+  "companyDomain": "docusign.com",
+  "companyLogos": "{'manual': {'height': 160, 'src': 'https://dzh2zima160vx.cloudfront.net/logo/61ba235ae7fb79e3192a72ec0f020828_256_160?Expires=1861920000&Signature=oFlIX0qmvMkl4qeYPr7GPNrB0CwuYHyxOXN53MgHQ5h6LYw1ZD8N2",
+  "companyId": "DocuSign",
+  "companySlug": "docusign",
+  "companyName": "DocuSign",
+  "companyStaffCount": 8412,
   "considerHosted": false,
-  "departments": [
-   ""
-  ],
+  "departments": [],
   "jobTypes": [
    {
-    "id": "nurse",
-    "label": "Nurse",
-    "value": "nurse"
+    "id": "sales",
+    "label": "Sales",
+    "value": "sales"
    },
    {
-    "id": "physician-assistant",
-    "label": "Physician Assistant",
-    "value": "physician-assistant"
+    "id": "sales-professional",
+    "label": "Sales Professional",
+    "value": "sales-professional"
+   },
+   {
+    "id": "account-executive",
+    "label": "Account Executive",
+    "value": "account-executive"
+   },
+   {
+    "id": "sales-mid-maket",
+    "label": "Sales Mid Market",
+    "value": "sales-mid-maket"
    }
   ],
   "jobFunctions": [
    {
-    "id": "Administrative",
-    "label": "Administrative",
-    "value": "Administrative"
+    "id": "Sales",
+    "label": "Sales",
+    "value": "Sales"
    }
   ],
   "locations": [
-   "Work\u00a0at Home, Washington, United States"
+   "San Francisco, California",
+   "Chicago, Illinois"
   ],
   "normalizedLocations": [
    {
-    "id": "Washington",
-    "label": "Washington State",
-    "value": "Washington"
+    "id": "Chicago, Illinois",
+    "label": "Chicago, Illinois",
+    "value": "Chicago, Illinois"
+   },
+   {
+    "id": "San Francisco, California",
+    "label": "San Francisco, California",
+    "value": "San Francisco, California"
    }
   ],
-  "salary": "{'period': {'label': 'Year', 'value': 'year'}, 'minValue': 95738, 'maxValue': 206206, 'currency': {'label': 'USD', 'value': 'USD'}, 'isOriginal': True}",
+  "salary": "{'period': {'label': 'Hour', 'value': 'hour'}, 'minValue': 28, 'maxValue': 39.98, 'currency': {'label': 'USD', 'value': 'USD'}, 'isOriginal': True}",
   "skills": [
    {
-    "id": "resume:Medicine",
-    "label": "Medicine",
-    "value": "resume:Medicine"
+    "id": "resume:Sales Forecasting",
+    "label": "Sales Forecasting",
+    "value": "resume:Sales Forecasting"
    },
    {
-    "id": "resume:Treatment",
-    "label": "Treatment",
-    "value": "resume:Treatment"
+    "id": "resume:Interviews",
+    "label": "Interviews",
+    "value": "resume:Interviews"
    },
    {
-    "id": "resume:NPS",
-    "label": "NPS",
-    "value": "resume:NPS"
+    "id": "resume:AES",
+    "label": "AES",
+    "value": "resume:AES"
    },
    {
-    "id": "resume:iPad",
-    "label": "iPad",
-    "value": "resume:iPad"
+    "id": "resume:Recording",
+    "label": "Recording",
+    "value": "resume:Recording"
    },
    {
-    "id": "resume:State & Local",
-    "label": "State & Local",
-    "value": "resume:State & Local"
+    "id": "resume:Professional Services",
+    "label": "Professional Services",
+    "value": "resume:Professional Services"
    }
   ],
   "requiredSkills": [
    {
-    "id": "resume:Medicine",
-    "label": "Medicine",
-    "value": "resume:Medicine"
+    "id": "resume:Sales Forecasting",
+    "label": "Sales Forecasting",
+    "value": "resume:Sales Forecasting"
    },
    {
-    "id": "resume:Treatment",
-    "label": "Treatment",
-    "value": "resume:Treatment"
+    "id": "resume:Interviews",
+    "label": "Interviews",
+    "value": "resume:Interviews"
    },
    {
-    "id": "resume:NPS",
-    "label": "NPS",
-    "value": "resume:NPS"
+    "id": "resume:AES",
+    "label": "AES",
+    "value": "resume:AES"
    }
   ],
   "preferredSkills": [
    {
-    "id": "resume:iPad",
-    "label": "iPad",
-    "value": "resume:iPad"
+    "id": "resume:Recording",
+    "label": "Recording",
+    "value": "resume:Recording"
    },
    {
-    "id": "resume:State & Local",
-    "label": "State & Local",
-    "value": "resume:State & Local"
+    "id": "resume:Professional Services",
+    "label": "Professional Services",
+    "value": "resume:Professional Services"
    },
    {
-    "id": "resume:CVS",
-    "label": "CVS",
-    "value": "resume:CVS"
+    "id": "resume:Trust Building",
+    "label": "Trust Building",
+    "value": "resume:Trust Building"
    },
    {
-    "id": "resume:Health/Human Services",
-    "label": "Health/Human Services",
-    "value": "resume:Health/Human Services"
+    "id": "resume:SMB",
+    "label": "SMB",
+    "value": "resume:SMB"
+   },
+   {
+    "id": "resume:SaaS",
+    "label": "Software as a Service",
+    "value": "resume:SaaS"
    }
   ],
   "manager": false,
@@ -275,19 +294,15 @@
   "contractor": false,
   "considerLevels": [
    [
-    1,
-    2
-   ],
-   [
     3,
     4
    ]
   ],
   "regions": [
    {
-    "id": "Northwest",
-    "label": "Northwest",
-    "value": "Northwest"
+    "id": "Central US",
+    "label": "Central US",
+    "value": "Central US"
    },
    {
     "id": "Pacific States",
@@ -295,14 +310,19 @@
     "value": "Pacific States"
    },
    {
+    "id": "West Coast",
+    "label": "West Coast",
+    "value": "West Coast"
+   },
+   {
     "id": "North America",
     "label": "North America",
     "value": "North America"
    },
    {
-    "id": "West Coast",
-    "label": "West Coast",
-    "value": "West Coast"
+    "id": "Midwest",
+    "label": "Midwest",
+    "value": "Midwest"
    }
   ],
   "stages": [
@@ -310,46 +330,25 @@
     "id": "1000+ employees",
     "label": "1000+ employees",
     "value": "1000+ employees"
-   },
-   {
-    "id": "Public",
-    "label": "Public",
-    "value": "Public"
    }
   ],
-  "fundingLV": "{'id': 'Public', 'label': 'Public', 'value': 'Public'}",
   "markets": [
    {
-    "id": "Hospital & Health Care",
-    "label": "Hospital & Health Care",
-    "value": "Hospital & Health Care"
+    "id": "IT and Services",
+    "label": "IT and Services",
+    "value": "IT and Services"
    }
   ],
-  "timeStamp": "2026-11-30T00:00:00Z",
-  "title": "In-Home Nurse Practitioner or Physician Assistant Full Time - Portland",
-  "url": "https://jobs.cvshealth.com/us/en/job/R1113350/In-Home-Nurse-Practitioner-or-Physician-Assistant-Full-Time-Portland",
-  "jobId": "R1113350",
-  "remote": true,
-  "hybrid": false,
-  "scores": "{'score': 1001.1879204229051, 'matchScore': 0, 'ageScore': 0.9879204229050926, 'richnessScore': 2}",
+  "timeStamp": "2026-11-30T21:06:49Z",
+  "title": "Account Executive, SMB Install",
+  "url": "https://careers.docusign.com/jobs/32908?lang=en-us",
+  "jobId": "32908",
+  "remote": false,
+  "hybrid": true,
+  "scores": "{'score': 1001.1963053078676, 'matchScore': 0, 'ageScore': 0.9963053078676698, 'richnessScore': 2}",
   "atsJobs": [],
   "matchingTalent": "{'count': 0, 'matches': []}",
   "jobSeniorities": [
-   {
-    "id": "junior",
-    "label": "Junior",
-    "value": "junior"
-   },
-   {
-    "id": "expert",
-    "label": "Expert",
-    "value": "expert"
-   },
-   {
-    "id": "senior",
-    "label": "Senior",
-    "value": "senior"
-   },
    {
     "id": "mid",
     "label": "Mid",
@@ -357,9 +356,6 @@
    }
   ],
   "jobSeniorityIds": [
-   "junior",
-   "expert",
-   "senior",
    "mid"
   ],
   "isFeatured": false
