@@ -1,6 +1,6 @@
 {
  "board": "felicis",
- "run": "2026-12-01T21:36:25Z",
+ "run": "2026-12-02T17:37:41Z",
  "homepage": {
   "status": 200,
   "bytes": 25383
@@ -34,7 +34,7 @@
  ],
  "cookies": {
   "session": "eyJmbGFzaC\u2026",
-  "session.sig": "eI8_QIiy35\u2026",
+  "session.sig": "r9OtInCji7\u2026",
   "AWSALBAPP-0": "AAAAAAAAAA\u2026",
   "AWSALBAPP-1": "_remove_",
   "AWSALBAPP-2": "_remove_",
@@ -119,7 +119,7 @@
   ],
   "meta": {
    "size": 100,
-   "sequence": "eyJfaWQiOiAiNjgzOWRjNjA2NzM2MzExNDdhOTg5YjM3ZjczOTYxMWQiLCAic2NvcmUiOiAwLjkzNzY5NDg3NDU5Mjk3ODV9"
+   "sequence": "eyJfaWQiOiAiMWRiOGE3OGFmMGYyMjEzMTczMWFlNzA2MmI2ZjkwYWUiLCAic2NvcmUiOiAxLjA0NjUxOTEwOTc1Mzg1OH0="
   },
   "job_keys": [
    "applicationWindow",
@@ -136,45 +136,40 @@
    "consultant",
    "contractor",
    "departments",
-   "fundingLV",
    "hybrid",
    "isFeatured",
    "jobFunctions",
    "jobId",
-   "jobSeniorities"
+   "jobSeniorities",
+   "jobSeniorityIds"
   ],
   "job_count": 100
  },
  "sample_job": {
   "applicationWindow": "{'status': 'accepting'}",
-  "applyUrl": "https://job-boards.greenhouse.io/verkada/jobs/5294459007",
-  "companyDomain": "verkada.com",
-  "companyLogos": "{'manual': {'height': 160, 'src': 'https://dzh2zima160vx.cloudfront.net/logo/8fef24f24d7f5794eed4923eb25b16ff_304_160?Expires=1861920000&Signature=GrVmnkwsr5pViGdcRkXENC1~-cN3J7WMdPab~Q947Jpu8OsXzdwLQ",
-  "companyId": "Verkada",
-  "companySlug": "verkada",
-  "companyName": "Verkada",
-  "companyStaffCount": 2877,
+  "applyUrl": "https://jobs.ashbyhq.com/plaid/aede5b88-a25a-4d43-b867-4e7d50f5a7e2?utm_source=jobs.felicis.com",
+  "companyDomain": "plaid.com",
+  "companyLogos": "{'manual': {'height': 160, 'src': 'https://dzh2zima160vx.cloudfront.net/logo/78d9a9b92e908221047c49e96457d95c_232_160?Expires=1861920000&Signature=DSr6q-uZW5klFb6WrasPyJLIcHR0eryRofJrSwXKweDLMWrDixU0z",
+  "companyId": "Plaid",
+  "companySlug": "plaid",
+  "companyName": "Plaid",
+  "companyStaffCount": 2484,
   "considerHosted": false,
   "departments": [
-   "Channel"
+   "People"
   ],
   "jobTypes": [
    {
-    "id": "channel-partner",
-    "label": "Channel Partner",
-    "value": "channel-partner"
+    "id": "technical-recruiter",
+    "label": "Technical Recruiter",
+    "value": "technical-recruiter"
    }
   ],
   "jobFunctions": [
    {
-    "id": "Sales",
-    "label": "Sales",
-    "value": "Sales"
-   },
-   {
-    "id": "Business Development",
-    "label": "Business Development",
-    "value": "Business Development"
+    "id": "Human Resources",
+    "label": "Human Resources",
+    "value": "Human Resources"
    }
   ],
   "locations": [
@@ -187,76 +182,76 @@
     "value": "United States"
    }
   ],
-  "salary": "{'period': {'label': 'Year', 'value': 'year'}, 'minValue': 170000, 'maxValue': 220000, 'currency': {'label': 'USD', 'value': 'USD'}, 'isOriginal': True}",
+  "salary": "{'period': {'label': 'Year', 'value': 'year'}, 'minValue': 110000, 'maxValue': 150000, 'currency': {'label': 'USD', 'value': 'USD'}, 'isOriginal': True}",
   "skills": [
    {
-    "id": "resume:Equity",
-    "label": "Equity",
-    "value": "resume:Equity"
+    "id": "resume:Machine Learning",
+    "label": "Machine Learning",
+    "value": "resume:Machine Learning"
    },
    {
-    "id": "resume:Assessment",
-    "label": "Assessment",
-    "value": "resume:Assessment"
+    "id": "resume:Financial Services",
+    "label": "Financial Services",
+    "value": "resume:Financial Services"
    },
    {
-    "id": "resume:Productivity Software",
-    "label": "Productivity Software",
-    "value": "resume:Productivity Software"
+    "id": "resume:Program Management",
+    "label": "Program Management",
+    "value": "resume:Program Management"
    },
    {
-    "id": "resume:State & Local",
-    "label": "State & Local",
-    "value": "resume:State & Local"
+    "id": "resume:Research",
+    "label": "Research",
+    "value": "resume:Research"
    },
    {
-    "id": "resume:Channel Sales",
-    "label": "Channel Sales",
-    "value": "resume:Channel Sales"
+    "id": "resume:Technical Recruiting",
+    "label": "Technical Recruiting",
+    "value": "resume:Technical Recruiting"
    }
   ],
   "requiredSkills": [
    {
+    "id": "resume:Machine Learning",
+    "label": "Machine Learning",
+    "value": "resume:Machine Learning"
+   },
+   {
+    "id": "resume:Financial Services",
+    "label": "Financial Services",
+    "value": "resume:Financial Services"
+   },
+   {
+    "id": "resume:Program Management",
+    "label": "Program Management",
+    "value": "resume:Program Management"
+   }
+  ],
+  "preferredSkills": [
+   {
+    "id": "resume:Research",
+    "label": "Research",
+    "value": "resume:Research"
+   },
+   {
+    "id": "resume:Technical Recruiting",
+    "label": "Technical Recruiting",
+    "value": "resume:Technical Recruiting"
+   },
+   {
     "id": "resume:Equity",
     "label": "Equity",
     "value": "resume:Equity"
    },
    {
-    "id": "resume:Assessment",
-    "label": "Assessment",
-    "value": "resume:Assessment"
+    "id": "resume:Financial technology",
+    "label": "Financial technology",
+    "value": "resume:Financial technology"
    },
    {
-    "id": "resume:Productivity Software",
-    "label": "Productivity Software",
-    "value": "resume:Productivity Software"
-   }
-  ],
-  "preferredSkills": [
-   {
-    "id": "resume:State & Local",
-    "label": "State & Local",
-    "value": "resume:State & Local"
-   },
-   {
-    "id": "resume:Channel Sales",
-    "label": "Channel Sales",
-    "value": "resume:Channel Sales"
-   },
-   {
-    "id": "resume:Procurement",
-    "label": "Procurement",
-    "value": "resume:Procurement"
-   },
-   {
-    "id": "resume:Vehicles",
-    "label": "Vehicles",
-    "value": "resume:Vehicles"
-   },
-   {
-    "id": "resume:Local Government",
-    "label": "Local Government",
-    "value": "resume:Local Government"
+    "id": "resume:Full-cycle",
+    "label": "Full-cycle",
+    "value": "resume:Full-cycle"
    }
   ],
   "manager": false,
@@ -266,13 +261,9 @@
    [
     3,
     4
-   ],
-   [
-    5,
-    6
    ]
   ],
-  "minYearsExp": 5,
+  "minYearsExp": 4,
   "regions": [
    {
     "id": "North America",
@@ -285,44 +276,38 @@
     "id": "1000+ employees",
     "label": "1000+ employees",
     "value": "1000+ employees"
-   },
-   {
-    "id": "Growth",
-    "label": "Growth",
-    "value": "Growth"
    }
   ],
-  "fundingLV": "{'id': 'Growth', 'label': 'Growth', 'value': 'Growth'}",
   "markets": [
    {
-    "id": "Consumer Electronics",
-    "label": "Consumer Electronics",
-    "value": "Consumer Electronics"
+    "id": "Fintech",
+    "label": "FinTech",
+    "value": "Fintech"
    },
    {
-    "id": "Hardware",
-    "label": "Hardware",
-    "value": "Hardware"
+    "id": "Security",
+    "label": "Security",
+    "value": "Security"
    }
   ],
-  "timeStamp": "2026-12-01T08:28:13Z",
-  "title": "Channel Development Manager, State Government - East",
-  "url": "https://job-boards.greenhouse.io/verkada/jobs/5294459007",
-  "jobId": "5294459007",
+  "timeStamp": "2026-12-02T00:00:00Z",
+  "title": "Technical Recruiter - Specialized Eng",
+  "url": "https://jobs.ashbyhq.com/plaid/aede5b88-a25a-4d43-b867-4e7d50f5a7e2",
+  "jobId": "aede5b88-a25a-4d43-b867-4e7d50f5a7e2",
   "remote": true,
   "hybrid": false,
-  "scores": "{'score': 1001.1838055222535, 'matchScore': 0, 'ageScore': 0.9838055222534722, 'richnessScore': 2}",
+  "scores": "{'score': 1001.1803783985864, 'matchScore': 0, 'ageScore': 0.9803783985864197, 'richnessScore': 2}",
   "atsJobs": [],
   "matchingTalent": "{'count': 0, 'matches': []}",
   "jobSeniorities": [
    {
-    "id": "manager",
-    "label": "Manager/Senior Manager",
-    "value": "manager"
+    "id": "mid",
+    "label": "Mid",
+    "value": "mid"
    }
   ],
   "jobSeniorityIds": [
-   "manager"
+   "mid"
   ],
   "isFeatured": false
  },

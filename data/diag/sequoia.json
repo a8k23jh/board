@@ -1,6 +1,6 @@
 {
  "board": "sequoia",
- "run": "2026-12-01T21:36:25Z",
+ "run": "2026-12-02T17:37:41Z",
  "homepage": {
   "status": 200,
   "bytes": 20385
@@ -42,7 +42,7 @@
  ],
  "cookies": {
   "session": "eyJmbGFzaC\u2026",
-  "session.sig": "gl_YStjotL\u2026",
+  "session.sig": "2szemItW7H\u2026",
   "AWSALBAPP-0": "AAAAAAAAAA\u2026",
   "AWSALBAPP-1": "_remove_",
   "AWSALBAPP-2": "_remove_",
@@ -82,37 +82,37 @@
   {
    "variant": "query.searchQuery+promote",
    "jobs": 100,
-   "kw_hit_rate": 0.02
+   "kw_hit_rate": 0.01
   },
   {
    "variant": "query.searchQuery",
    "jobs": 100,
-   "kw_hit_rate": 0.02
+   "kw_hit_rate": 0.01
   },
   {
    "variant": "query.search",
    "jobs": 100,
-   "kw_hit_rate": 0.02
+   "kw_hit_rate": 0.01
   },
   {
    "variant": "query.text",
    "jobs": 100,
-   "kw_hit_rate": 0.02
+   "kw_hit_rate": 0.01
   },
   {
    "variant": "query.q",
    "jobs": 100,
-   "kw_hit_rate": 0.02
+   "kw_hit_rate": 0.01
   },
   {
    "variant": "top.searchQuery",
    "jobs": 100,
-   "kw_hit_rate": 0.02
+   "kw_hit_rate": 0.01
   },
   {
    "variant": "query.keywords",
    "jobs": 100,
-   "kw_hit_rate": 0.02
+   "kw_hit_rate": 0.01
   }
  ],
  "response_shape": {
@@ -127,7 +127,7 @@
   ],
   "meta": {
    "size": 100,
-   "sequence": "eyJfaWQiOiAiMDBiYTU0ZmJkOWVmZTUwMDhkNDQ2MGRjYmM0NDk5ODAiLCAic2NvcmUiOiAxLjE2OTA2MzA3MDQ1Nzk0NzR9"
+   "sequence": "eyJfaWQiOiAiZmExZWUyNDRkNzkzNzdhNjIyYTA1ZTliMjNjYTI1ZWQiLCAic2NvcmUiOiAxLjE1MTI3NzYxODE0Mjc0Njl9"
   },
   "job_keys": [
    "applicationWindow",
@@ -144,125 +144,122 @@
    "consultant",
    "contractor",
    "departments",
+   "fundingLV",
    "hybrid",
    "isFeatured",
    "jobFunctions",
    "jobId",
-   "jobSeniorities",
-   "jobSeniorityIds"
+   "jobSeniorities"
   ],
   "job_count": 100
  },
  "sample_job": {
   "applicationWindow": "{'status': 'accepting'}",
-  "applyUrl": "https://jobs.deel.com/klarna/job-details/85e87784-9c60-464f-bd46-e8812d9001da/overview",
-  "companyDomain": "klarna.com",
-  "companyLogos": "{'manual': {'height': 160, 'src': 'https://dzh2zima160vx.cloudfront.net/logo/73785c7ab0d22f7b707bd5dec79d235b_192_160?Expires=1861920000&Signature=ako7KvHdI8g4ubgIp3KmQ-LZSyakikQ0Rkyk9~L0kvyGoAA7pUAjC",
-  "companyId": "Klarna",
-  "companySlug": "klarna",
-  "companyName": "Klarna",
-  "companyStaffCount": 3705,
+  "applyUrl": "https://jobs.lever.co/outreach/f1269ea2-0b24-43bb-b3ac-dce85cb0e993?lever-source%5B%5D=jobs.sequoiacap.com",
+  "companyDomain": "outreach.io",
+  "companyLogos": "{'manual': {'height': 160, 'src': 'https://dzh2zima160vx.cloudfront.net/logo/1319ddd61630b2dff622ecb258aafbe1_320_160?Expires=1861920000&Signature=qPsncPTTBSwLj4pbdDKJD93OwBxCnRvRc6n4sxKkCtAV7ZuHpDp0G",
+  "companyId": "Outreach.io",
+  "companySlug": "outreach.io",
+  "companyName": "Outreach.io",
+  "companyStaffCount": 1613,
   "considerHosted": false,
-  "departments": [],
+  "departments": [
+   "Product"
+  ],
   "jobTypes": [
    {
-    "id": "sales-engineer",
-    "label": "Sales Engineer",
-    "value": "sales-engineer"
+    "id": "senior-product-manager",
+    "label": "Senior Product Manager",
+    "value": "senior-product-manager"
    },
    {
-    "id": "solutions-architect",
-    "label": "Solutions Architect",
-    "value": "solutions-architect"
+    "id": "product-manager",
+    "label": "Product Manager",
+    "value": "product-manager"
    }
   ],
   "jobFunctions": [
    {
-    "id": "Engineering",
-    "label": "Engineering",
-    "value": "Engineering"
+    "id": "Product Management",
+    "label": "Product Management",
+    "value": "Product Management"
    }
   ],
   "locations": [
-   "Madrid"
+   "Seattle, WA"
   ],
   "normalizedLocations": [
    {
-    "id": "Madrid, Madrid, Spain",
-    "label": "Madrid, Spain",
-    "value": "Madrid, Madrid, Spain"
+    "id": "Seattle, Washington",
+    "label": "Seattle, Washington",
+    "value": "Seattle, Washington"
    }
   ],
-  "salary": "{'period': {'label': 'Year', 'value': 'year'}, 'minValue': 68086, 'maxValue': 77618, 'currency': {'label': 'EUR', 'value': 'EUR'}, 'isOriginal': True}",
+  "salary": "{'period': {'label': 'Year', 'value': 'year'}, 'minValue': 165000, 'maxValue': 225000, 'currency': {'label': 'USD', 'value': 'USD'}, 'isOriginal': True}",
   "skills": [
    {
-    "id": "resume:Ruby on Rails",
-    "label": "Ruby on Rails",
-    "value": "resume:Ruby on Rails"
+    "id": "resume:SAP",
+    "label": "SAP",
+    "value": "resume:SAP"
    },
    {
-    "id": "resume:Quality Assurance",
-    "label": "Quality Assurance",
-    "value": "resume:Quality Assurance"
+    "id": "resume:Machine Learning",
+    "label": "Machine Learning",
+    "value": "resume:Machine Learning"
    },
    {
-    "id": "resume:JavaScript",
-    "label": "JavaScript",
-    "value": "resume:JavaScript"
+    "id": "resume:Forecasting",
+    "label": "Forecasting",
+    "value": "resume:Forecasting"
    },
    {
-    "id": "resume:Marketing Strategy",
-    "label": "Marketing Strategy",
-    "value": "resume:Marketing Strategy"
+    "id": "resume:Application Development",
+    "label": "Application Development",
+    "value": "resume:Application Development"
    },
    {
-    "id": "resume:Financial technology",
-    "label": "Financial technology",
-    "value": "resume:Financial technology"
+    "id": "resume:Artificial Intelligence",
+    "label": "Artificial Intelligence",
+    "value": "resume:Artificial Intelligence"
    }
   ],
   "requiredSkills": [
    {
-    "id": "resume:Ruby on Rails",
-    "label": "Ruby on Rails",
-    "value": "resume:Ruby on Rails"
+    "id": "resume:SAP",
+    "label": "SAP",
+    "value": "resume:SAP"
    },
    {
-    "id": "resume:Quality Assurance",
-    "label": "Quality Assurance",
-    "value": "resume:Quality Assurance"
+    "id": "resume:Machine Learning",
+    "label": "Machine Learning",
+    "value": "resume:Machine Learning"
    },
    {
-    "id": "resume:JavaScript",
-    "label": "JavaScript",
-    "value": "resume:JavaScript"
+    "id": "resume:Forecasting",
+    "label": "Forecasting",
+    "value": "resume:Forecasting"
    }
   ],
   "preferredSkills": [
+   {
+    "id": "resume:Application Development",
+    "label": "Application Development",
+    "value": "resume:Application Development"
+   },
+   {
+    "id": "resume:Artificial Intelligence",
+    "label": "Artificial Intelligence",
+    "value": "resume:Artificial Intelligence"
+   },
    {
     "id": "resume:Marketing Strategy",
     "label": "Marketing Strategy",
     "value": "resume:Marketing Strategy"
    },
    {
-    "id": "resume:Financial technology",
-    "label": "Financial technology",
-    "value": "resume:Financial technology"
-   },
-   {
-    "id": "resume:Trusted Advisor",
-    "label": "Trusted Advisor",
-    "value": "resume:Trusted Advisor"
-   },
-   {
-    "id": "resume:PCI DSS",
-    "label": "PCI DSS",
-    "value": "resume:PCI DSS"
-   },
-   {
-    "id": "resume:E-commerce",
-    "label": "E-commerce",
-    "value": "resume:E-commerce"
+    "id": "resume:Voter Targeting",
+    "label": "Voter Targeting/Outreach",
+    "value": "resume:Voter Targeting"
    }
   ],
   "manager": false,
@@ -270,25 +267,34 @@
   "contractor": false,
   "considerLevels": [
    [
-    1,
-    2
-   ],
-   [
     3,
     4
+   ],
+   [
+    5,
+    6
    ]
   ],
-  "minYearsExp": 3,
   "regions": [
    {
-    "id": "EMEA",
-    "label": "EMEA",
-    "value": "EMEA"
+    "id": "Northwest",
+    "label": "Northwest",
+    "value": "Northwest"
    },
    {
-    "id": "Western Europe",
-    "label": "Western Europe",
-    "value": "Western Europe"
+    "id": "Pacific States",
+    "label": "Pacific States",
+    "value": "Pacific States"
+   },
+   {
+    "id": "West Coast",
+    "label": "West Coast",
+    "value": "West Coast"
+   },
+   {
+    "id": "North America",
+    "label": "North America",
+    "value": "North America"
    }
   ],
   "stages": [
@@ -296,30 +302,41 @@
     "id": "1000+ employees",
     "label": "1000+ employees",
     "value": "1000+ employees"
-   }
-  ],
-  "markets": [
-   {
-    "id": "ECommerce",
-    "label": "eCommerce",
-    "value": "ECommerce"
    },
    {
-    "id": "Fintech",
-    "label": "FinTech",
-    "value": "Fintech"
+    "id": "Growth",
+    "label": "Growth",
+    "value": "Growth"
    }
   ],
-  "timeStamp": "2026-12-01T13:50:47.337000Z",
-  "title": "Solutions Engineer - Klarna Payments & Network",
-  "url": "https://jobs.deel.com/klarna/job-details/85e87784-9c60-464f-bd46-e8812d9001da/overview",
-  "jobId": "85e87784-9c60-464f-bd46-e8812d9001da",
+  "fundingLV": "{'id': 'Growth', 'label': 'Growth', 'value': 'Growth'}",
+  "markets": [
+   {
+    "id": "Enterprise Software",
+    "label": "Enterprise Software",
+    "value": "Enterprise Software"
+   },
+   {
+    "id": "SaaS",
+    "label": "SaaS",
+    "value": "SaaS"
+   }
+  ],
+  "timeStamp": "2026-12-02T01:59:58Z",
+  "title": "Senior Product Manager, Conversation Intelligence",
+  "url": "https://jobs.lever.co/outreach/f1269ea2-0b24-43bb-b3ac-dce85cb0e993",
+  "jobId": "f1269ea2-0b24-43bb-b3ac-dce85cb0e993",
   "remote": false,
   "hybrid": false,
-  "scores": "{'score': 1001.1953829410521, 'matchScore': 0, 'ageScore': 0.9953829410520834, 'richnessScore': 2}",
+  "scores": "{'score': 1001.182253341005, 'matchScore': 0, 'ageScore': 0.9822533410050154, 'richnessScore': 2}",
   "atsJobs": [],
   "matchingTalent": "{'count': 0, 'matches': []}",
   "jobSeniorities": [
+   {
+    "id": "senior",
+    "label": "Senior",
+    "value": "senior"
+   },
    {
     "id": "mid",
     "label": "Mid",
@@ -327,6 +344,7 @@
    }
   ],
   "jobSeniorityIds": [
+   "senior",
    "mid"
   ],
   "isFeatured": false

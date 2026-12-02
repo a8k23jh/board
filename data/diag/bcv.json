@@ -1,6 +1,6 @@
 {
  "board": "bcv",
- "run": "2026-12-01T21:36:25Z",
+ "run": "2026-12-02T17:37:41Z",
  "homepage": {
   "status": 200,
   "bytes": 20861
@@ -50,7 +50,7 @@
  ],
  "cookies": {
   "session": "eyJmbGFzaC\u2026",
-  "session.sig": "1y0GGlWZAt\u2026",
+  "session.sig": "JGK66I88zQ\u2026",
   "AWSALBAPP-0": "AAAAAAAAAA\u2026",
   "AWSALBAPP-1": "_remove_",
   "AWSALBAPP-2": "_remove_",
@@ -90,37 +90,37 @@
   {
    "variant": "query.searchQuery+promote",
    "jobs": 100,
-   "kw_hit_rate": 0.0
+   "kw_hit_rate": 0.01
   },
   {
    "variant": "query.searchQuery",
    "jobs": 100,
-   "kw_hit_rate": 0.0
+   "kw_hit_rate": 0.01
   },
   {
    "variant": "query.search",
    "jobs": 100,
-   "kw_hit_rate": 0.0
+   "kw_hit_rate": 0.01
   },
   {
    "variant": "query.text",
    "jobs": 100,
-   "kw_hit_rate": 0.0
+   "kw_hit_rate": 0.01
   },
   {
    "variant": "query.q",
    "jobs": 100,
-   "kw_hit_rate": 0.0
+   "kw_hit_rate": 0.01
   },
   {
    "variant": "top.searchQuery",
    "jobs": 100,
-   "kw_hit_rate": 0.0
+   "kw_hit_rate": 0.01
   },
   {
    "variant": "query.keywords",
    "jobs": 100,
-   "kw_hit_rate": 0.0
+   "kw_hit_rate": 0.01
   }
  ],
  "response_shape": {
@@ -135,7 +135,7 @@
   ],
   "meta": {
    "size": 100,
-   "sequence": "eyJfaWQiOiAiMmYwNGVmMjU0MTU5MjdlMmNlNDgxNTljZTEyODVkMWYiLCAic2NvcmUiOiAxLjEwODU4MDEzMDY5OTg0NTd9"
+   "sequence": "eyJfaWQiOiAiYjNhMDdlMGY1YzIzNGEzN2QxZTA0MjBjODBlYzFiNmEiLCAic2NvcmUiOiAxLjExMjY5Njg5MzY0MTU4OTV9"
   },
   "job_keys": [
    "applicationWindow",
@@ -152,122 +152,120 @@
    "consultant",
    "contractor",
    "departments",
-   "fundingLV",
    "hybrid",
    "isFeatured",
    "jobFunctions",
    "jobId",
-   "jobSeniorities"
+   "jobSeniorities",
+   "jobSeniorityIds"
   ],
   "job_count": 100
  },
  "sample_job": {
   "applicationWindow": "{'status': 'accepting'}",
-  "applyUrl": "http://www.actively.ai/careers?gh_jid=5497517008",
-  "companyDomain": "actively.ai",
-  "companyLogos": "{'manual': {'height': 160, 'src': 'https://dzh2zima160vx.cloudfront.net/logo/d95d3ac59aeda1180713f7bdd51b7fac_256_160?Expires=1861920000&Signature=VTlxyCZ4gisxKueMhuLjyG5RDcCRAHxJ4Zxa1J9coPH0Bq4t-Wwn-",
-  "companyId": "Actively",
-  "companySlug": "actively",
-  "companyName": "Actively",
-  "companyStaffCount": 81,
+  "applyUrl": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=91f06c3c-175d-4277-bfe1-94882447fb1e&lang=en_US&jobId=618007",
+  "companyDomain": "trelliscompany.org",
+  "companyLogos": "{'manual': {'height': 160, 'src': 'https://dzh2zima160vx.cloudfront.net/logo/590c555683786e3a06873a7288572069_256_160?Expires=1861920000&Signature=NQ0Vbb~FUh05sfQk-YYhpP7RFDzO7KL09LBYSWYEwj6MEzqBw~Otv",
+  "companyId": "Trellis Company",
+  "companySlug": "trellis-company",
+  "companyName": "Trellis Company",
+  "companyStaffCount": 196,
   "considerHosted": false,
-  "departments": [
-   "Sales"
-  ],
+  "departments": [],
   "jobTypes": [
    {
-    "id": "customer-success-mananger",
-    "label": "Customer Success Manager",
-    "value": "customer-success-mananger"
+    "id": "software-engineer",
+    "label": "Software Engineer",
+    "value": "software-engineer"
    }
   ],
   "jobFunctions": [
    {
-    "id": "Customer Service",
-    "label": "Customer Service",
-    "value": "Customer Service"
+    "id": "Engineering",
+    "label": "Engineering",
+    "value": "Engineering"
    }
   ],
   "locations": [
-   "New York City"
+   "Round Rock, TX, US"
   ],
   "normalizedLocations": [
    {
-    "id": "New York, New York",
-    "label": "New York, New York",
-    "value": "New York, New York"
+    "id": "Round Rock, Texas",
+    "label": "Round Rock, Texas",
+    "value": "Round Rock, Texas"
    }
   ],
-  "salary": "{'period': {'label': 'Year', 'value': 'year'}, 'minValue': 160000, 'maxValue': 200000, 'currency': {'label': 'USD', 'value': 'USD'}, 'isOriginal': True}",
+  "salary": "{'period': {'label': 'Year', 'value': 'year'}, 'minValue': 84098, 'maxValue': 112131, 'currency': {'label': 'USD', 'value': 'USD'}, 'isOriginal': True}",
   "skills": [
    {
-    "id": "resume:Marketing Strategy",
-    "label": "Marketing Strategy",
-    "value": "resume:Marketing Strategy"
+    "id": "resume:SQL Server",
+    "label": "Microsoft SQL Server",
+    "value": "resume:SQL Server"
    },
    {
-    "id": "resume:Zendesk",
-    "label": "Zendesk",
-    "value": "resume:Zendesk"
+    "id": "resume:Maven",
+    "label": "Maven",
+    "value": "resume:Maven"
    },
    {
-    "id": "resume:AES",
-    "label": "AES",
-    "value": "resume:AES"
+    "id": "resume:version control systems",
+    "label": "Version Control Systems",
+    "value": "resume:version control systems"
    },
    {
-    "id": "resume:Research",
-    "label": "Research",
-    "value": "resume:Research"
+    "id": "resume:Google Cloud Platform",
+    "label": "Google Cloud Platform",
+    "value": "resume:Google Cloud Platform"
    },
    {
-    "id": "resume:Enablement",
-    "label": "Enablement",
-    "value": "resume:Enablement"
+    "id": "resume:Cloud Services",
+    "label": "Cloud Services",
+    "value": "resume:Cloud Services"
    }
   ],
   "requiredSkills": [
    {
-    "id": "resume:Marketing Strategy",
-    "label": "Marketing Strategy",
-    "value": "resume:Marketing Strategy"
+    "id": "resume:SQL Server",
+    "label": "Microsoft SQL Server",
+    "value": "resume:SQL Server"
    },
    {
-    "id": "resume:Zendesk",
-    "label": "Zendesk",
-    "value": "resume:Zendesk"
+    "id": "resume:Maven",
+    "label": "Maven",
+    "value": "resume:Maven"
    },
    {
-    "id": "resume:AES",
-    "label": "AES",
-    "value": "resume:AES"
+    "id": "resume:version control systems",
+    "label": "Version Control Systems",
+    "value": "resume:version control systems"
    }
   ],
   "preferredSkills": [
    {
-    "id": "resume:Research",
-    "label": "Research",
-    "value": "resume:Research"
+    "id": "resume:Google Cloud Platform",
+    "label": "Google Cloud Platform",
+    "value": "resume:Google Cloud Platform"
    },
    {
-    "id": "resume:Enablement",
-    "label": "Enablement",
-    "value": "resume:Enablement"
+    "id": "resume:Cloud Services",
+    "label": "Cloud Services",
+    "value": "resume:Cloud Services"
    },
    {
-    "id": "resume:Market Data",
-    "label": "Market Data",
-    "value": "resume:Market Data"
+    "id": "resume:React.js",
+    "label": "React.js",
+    "value": "resume:React.js"
    },
    {
-    "id": "resume:SLA",
-    "label": "SLA",
-    "value": "resume:SLA"
+    "id": "resume:Continuous Integration",
+    "label": "Continuous Integration",
+    "value": "resume:Continuous Integration"
    },
    {
-    "id": "resume:SQL",
-    "label": "SQL",
-    "value": "resume:SQL"
+    "id": "resume:Continuous Delivery",
+    "label": "Continuous Delivery",
+    "value": "resume:Continuous Delivery"
    }
   ],
   "manager": false,
@@ -291,64 +289,48 @@
     "value": "North America"
    },
    {
-    "id": "East Coast",
-    "label": "East Coast",
-    "value": "East Coast"
+    "id": "Central US",
+    "label": "Central US",
+    "value": "Central US"
    },
    {
-    "id": "Mid Atlantic",
-    "label": "Mid Atlantic",
-    "value": "Mid Atlantic"
-   },
-   {
-    "id": "Northeast",
-    "label": "Northeast",
-    "value": "Northeast"
+    "id": "West South",
+    "label": "Southwestern US",
+    "value": "West South"
    }
   ],
   "stages": [
    {
-    "id": "10-100 employees",
-    "label": "10-100 employees",
-    "value": "10-100 employees"
-   },
-   {
-    "id": "Seed funded",
-    "label": "Seed",
-    "value": "Seed funded"
+    "id": "100-1000 employees",
+    "label": "100-1000 employees",
+    "value": "100-1000 employees"
    }
   ],
-  "fundingLV": "{'id': 'Seed funded', 'label': 'Seed', 'value': 'Seed funded'}",
   "markets": [
    {
-    "id": "AI/ML",
-    "label": "AI/ML",
-    "value": "AI/ML"
-   },
-   {
-    "id": "Data & Analytics",
-    "label": "Data & Analytics",
-    "value": "Data & Analytics"
+    "id": "Financial Services",
+    "label": "Financial Services",
+    "value": "Financial Services"
    }
   ],
-  "timeStamp": "2026-12-01T09:13:34Z",
-  "title": "Senior Agent Success Manager (Technical Customer Success)",
-  "url": "http://www.actively.ai/careers?gh_jid=5497517008",
-  "jobId": "5497517008",
+  "timeStamp": "2026-12-02T03:34:00Z",
+  "title": "Software Engineer III",
+  "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=91f06c3c-175d-4277-bfe1-94882447fb1e&lang=en_US&jobId=618007",
+  "jobId": "618007",
   "remote": false,
   "hybrid": false,
-  "scores": "{'score': 1001.1881507386686, 'matchScore': 0, 'ageScore': 0.9881507386685957, 'richnessScore': 2}",
+  "scores": "{'score': 1001.1844051323121, 'matchScore': 0, 'ageScore': 0.9844051323121142, 'richnessScore': 2}",
   "atsJobs": [],
   "matchingTalent": "{'count': 0, 'matches': []}",
   "jobSeniorities": [
    {
-    "id": "senior",
-    "label": "Senior",
-    "value": "senior"
+    "id": "mid",
+    "label": "Mid",
+    "value": "mid"
    }
   ],
   "jobSeniorityIds": [
-   "senior"
+   "mid"
   ],
   "isFeatured": false
  },
