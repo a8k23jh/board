@@ -1,6 +1,6 @@
 {
  "board": "sequoia",
- "run": "2026-12-02T17:37:41Z",
+ "run": "2026-12-03T19:42:52Z",
  "homepage": {
   "status": 200,
   "bytes": 20385
@@ -37,12 +37,12 @@
    "slug": "sequoia-capital",
    "csrf_header": "x-csrf-token",
    "status": 200,
-   "body_head": "{\"version\":{\"client\":{\"git\":\"7ad5ba514e411f45ad4dc089e6e1d0d2021a1c91\",\"date\":\"2026-11-21T00:35:00.219Z\"},\"server\":{\"git\":\"7ad5ba514e411f45ad4dc089e6e1d0d2021a1c91\",\"date\":\"2026-11-21T00:35:00.219Z\"}}"
+   "body_head": "{\"version\":{\"client\":{\"git\":\"5d242ef7cf0ab5d1c0986fc67c9554b106934dfd\",\"date\":\"2026-12-03T19:22:02.548Z\"},\"server\":{\"git\":\"5d242ef7cf0ab5d1c0986fc67c9554b106934dfd\",\"date\":\"2026-12-03T19:22:02.548Z\"}}"
   }
  ],
  "cookies": {
   "session": "eyJmbGFzaC\u2026",
-  "session.sig": "2szemItW7H\u2026",
+  "session.sig": "PMJXoMWH1l\u2026",
   "AWSALBAPP-0": "AAAAAAAAAA\u2026",
   "AWSALBAPP-1": "_remove_",
   "AWSALBAPP-2": "_remove_",
@@ -82,37 +82,37 @@
   {
    "variant": "query.searchQuery+promote",
    "jobs": 100,
-   "kw_hit_rate": 0.01
+   "kw_hit_rate": 0.0
   },
   {
    "variant": "query.searchQuery",
    "jobs": 100,
-   "kw_hit_rate": 0.01
+   "kw_hit_rate": 0.0
   },
   {
    "variant": "query.search",
    "jobs": 100,
-   "kw_hit_rate": 0.01
+   "kw_hit_rate": 0.0
   },
   {
    "variant": "query.text",
    "jobs": 100,
-   "kw_hit_rate": 0.01
+   "kw_hit_rate": 0.0
   },
   {
    "variant": "query.q",
    "jobs": 100,
-   "kw_hit_rate": 0.01
+   "kw_hit_rate": 0.0
   },
   {
    "variant": "top.searchQuery",
    "jobs": 100,
-   "kw_hit_rate": 0.01
+   "kw_hit_rate": 0.0
   },
   {
    "variant": "query.keywords",
    "jobs": 100,
-   "kw_hit_rate": 0.01
+   "kw_hit_rate": 0.0
   }
  ],
  "response_shape": {
@@ -127,7 +127,7 @@
   ],
   "meta": {
    "size": 100,
-   "sequence": "eyJfaWQiOiAiZmExZWUyNDRkNzkzNzdhNjIyYTA1ZTliMjNjYTI1ZWQiLCAic2NvcmUiOiAxLjE1MTI3NzYxODE0Mjc0Njl9"
+   "sequence": "eyJfaWQiOiAiZDYxN2QxM2U5YWU5ZGY1OTQ1ZTE2ZTQwNDhmZWNhNTAiLCAic2NvcmUiOiAxLjE1NjQ0NjkwOTk1MjE2MDZ9"
   },
   "job_keys": [
    "applicationWindow",
@@ -144,107 +144,120 @@
    "consultant",
    "contractor",
    "departments",
-   "fundingLV",
    "hybrid",
    "isFeatured",
    "jobFunctions",
    "jobId",
-   "jobSeniorities"
+   "jobSeniorities",
+   "jobSeniorityIds"
   ],
   "job_count": 100
  },
  "sample_job": {
   "applicationWindow": "{'status': 'accepting'}",
-  "applyUrl": "https://jobs.lever.co/outreach/f1269ea2-0b24-43bb-b3ac-dce85cb0e993?lever-source%5B%5D=jobs.sequoiacap.com",
-  "companyDomain": "outreach.io",
-  "companyLogos": "{'manual': {'height': 160, 'src': 'https://dzh2zima160vx.cloudfront.net/logo/1319ddd61630b2dff622ecb258aafbe1_320_160?Expires=1861920000&Signature=qPsncPTTBSwLj4pbdDKJD93OwBxCnRvRc6n4sxKkCtAV7ZuHpDp0G",
-  "companyId": "Outreach.io",
-  "companySlug": "outreach.io",
-  "companyName": "Outreach.io",
-  "companyStaffCount": 1613,
+  "applyUrl": "https://jobs.deel.com/klarna/job-details/1f30737e-99d7-4b59-8673-334573b3fd2e/overview",
+  "companyDomain": "klarna.com",
+  "companyLogos": "{'manual': {'height': 160, 'src': 'https://dzh2zima160vx.cloudfront.net/logo/73785c7ab0d22f7b707bd5dec79d235b_192_160?Expires=1861920000&Signature=ako7KvHdI8g4ubgIp3KmQ-LZSyakikQ0Rkyk9~L0kvyGoAA7pUAjC",
+  "companyId": "Klarna",
+  "companySlug": "klarna",
+  "companyName": "Klarna",
+  "companyStaffCount": 3705,
   "considerHosted": false,
-  "departments": [
-   "Product"
-  ],
+  "departments": [],
   "jobTypes": [
    {
-    "id": "senior-product-manager",
-    "label": "Senior Product Manager",
-    "value": "senior-product-manager"
+    "id": "business-development",
+    "label": "Business Development Professional",
+    "value": "business-development"
    },
    {
-    "id": "product-manager",
-    "label": "Product Manager",
-    "value": "product-manager"
+    "id": "customer-support",
+    "label": "Customer Support",
+    "value": "customer-support"
    }
   ],
   "jobFunctions": [
    {
-    "id": "Product Management",
-    "label": "Product Management",
-    "value": "Product Management"
+    "id": "Business Development",
+    "label": "Business Development",
+    "value": "Business Development"
+   },
+   {
+    "id": "Sales",
+    "label": "Sales",
+    "value": "Sales"
+   },
+   {
+    "id": "Customer Service",
+    "label": "Customer Service",
+    "value": "Customer Service"
    }
   ],
   "locations": [
-   "Seattle, WA"
+   "Oslo"
   ],
   "normalizedLocations": [
    {
-    "id": "Seattle, Washington",
-    "label": "Seattle, Washington",
-    "value": "Seattle, Washington"
+    "id": "Oslo Area, Norway",
+    "label": "Oslo Area, Norway",
+    "value": "Oslo Area, Norway"
    }
   ],
-  "salary": "{'period': {'label': 'Year', 'value': 'year'}, 'minValue': 165000, 'maxValue': 225000, 'currency': {'label': 'USD', 'value': 'USD'}, 'isOriginal': True}",
+  "salary": "{'period': {'label': 'Year', 'value': 'year'}, 'minValue': 697858, 'maxValue': 875393, 'currency': {'label': 'NOK', 'value': 'NOK'}, 'isOriginal': True}",
   "skills": [
    {
-    "id": "resume:SAP",
-    "label": "SAP",
-    "value": "resume:SAP"
+    "id": "resume:Business Planning",
+    "label": "Business Planning",
+    "value": "resume:Business Planning"
    },
    {
-    "id": "resume:Machine Learning",
-    "label": "Machine Learning",
-    "value": "resume:Machine Learning"
+    "id": "resume:Data Driven",
+    "label": "Data Driven",
+    "value": "resume:Data Driven"
    },
    {
-    "id": "resume:Forecasting",
-    "label": "Forecasting",
-    "value": "resume:Forecasting"
+    "id": "resume:E-commerce",
+    "label": "E-commerce",
+    "value": "resume:E-commerce"
    },
    {
-    "id": "resume:Application Development",
-    "label": "Application Development",
-    "value": "resume:Application Development"
+    "id": "resume:Cross-functional Team Leadership",
+    "label": "Cross-functional Team Leadership",
+    "value": "resume:Cross-functional Team Leadership"
    },
    {
-    "id": "resume:Artificial Intelligence",
-    "label": "Artificial Intelligence",
-    "value": "resume:Artificial Intelligence"
+    "id": "resume:Marketing",
+    "label": "Marketing",
+    "value": "resume:Marketing"
    }
   ],
   "requiredSkills": [
    {
-    "id": "resume:SAP",
-    "label": "SAP",
-    "value": "resume:SAP"
+    "id": "resume:Business Planning",
+    "label": "Business Planning",
+    "value": "resume:Business Planning"
    },
    {
-    "id": "resume:Machine Learning",
-    "label": "Machine Learning",
-    "value": "resume:Machine Learning"
+    "id": "resume:Data Driven",
+    "label": "Data Driven",
+    "value": "resume:Data Driven"
    },
    {
-    "id": "resume:Forecasting",
-    "label": "Forecasting",
-    "value": "resume:Forecasting"
+    "id": "resume:E-commerce",
+    "label": "E-commerce",
+    "value": "resume:E-commerce"
    }
   ],
   "preferredSkills": [
    {
-    "id": "resume:Application Development",
-    "label": "Application Development",
-    "value": "resume:Application Development"
+    "id": "resume:Cross-functional Team Leadership",
+    "label": "Cross-functional Team Leadership",
+    "value": "resume:Cross-functional Team Leadership"
+   },
+   {
+    "id": "resume:Marketing",
+    "label": "Marketing",
+    "value": "resume:Marketing"
    },
    {
     "id": "resume:Artificial Intelligence",
@@ -252,14 +265,14 @@
     "value": "resume:Artificial Intelligence"
    },
    {
-    "id": "resume:Marketing Strategy",
-    "label": "Marketing Strategy",
-    "value": "resume:Marketing Strategy"
+    "id": "resume:Business Development",
+    "label": "Business Development",
+    "value": "resume:Business Development"
    },
    {
-    "id": "resume:Voter Targeting",
-    "label": "Voter Targeting/Outreach",
-    "value": "resume:Voter Targeting"
+    "id": "resume:Finance",
+    "label": "Finance",
+    "value": "resume:Finance"
    }
   ],
   "manager": false,
@@ -275,26 +288,17 @@
     6
    ]
   ],
+  "minYearsExp": 5,
   "regions": [
    {
-    "id": "Northwest",
-    "label": "Northwest",
-    "value": "Northwest"
+    "id": "EMEA",
+    "label": "EMEA",
+    "value": "EMEA"
    },
    {
-    "id": "Pacific States",
-    "label": "Pacific States",
-    "value": "Pacific States"
-   },
-   {
-    "id": "West Coast",
-    "label": "West Coast",
-    "value": "West Coast"
-   },
-   {
-    "id": "North America",
-    "label": "North America",
-    "value": "North America"
+    "id": "Nordic countries",
+    "label": "Nordic countries",
+    "value": "Nordic countries"
    }
   ],
   "stages": [
@@ -302,41 +306,30 @@
     "id": "1000+ employees",
     "label": "1000+ employees",
     "value": "1000+ employees"
-   },
-   {
-    "id": "Growth",
-    "label": "Growth",
-    "value": "Growth"
    }
   ],
-  "fundingLV": "{'id': 'Growth', 'label': 'Growth', 'value': 'Growth'}",
   "markets": [
    {
-    "id": "Enterprise Software",
-    "label": "Enterprise Software",
-    "value": "Enterprise Software"
+    "id": "ECommerce",
+    "label": "eCommerce",
+    "value": "ECommerce"
    },
    {
-    "id": "SaaS",
-    "label": "SaaS",
-    "value": "SaaS"
+    "id": "Fintech",
+    "label": "FinTech",
+    "value": "Fintech"
    }
   ],
-  "timeStamp": "2026-12-02T01:59:58Z",
-  "title": "Senior Product Manager, Conversation Intelligence",
-  "url": "https://jobs.lever.co/outreach/f1269ea2-0b24-43bb-b3ac-dce85cb0e993",
-  "jobId": "f1269ea2-0b24-43bb-b3ac-dce85cb0e993",
+  "timeStamp": "2026-12-03T13:42:27.363000Z",
+  "title": "Business Development, Partner Success, Oslo",
+  "url": "https://jobs.deel.com/klarna/job-details/1f30737e-99d7-4b59-8673-334573b3fd2e/overview",
+  "jobId": "1f30737e-99d7-4b59-8673-334573b3fd2e",
   "remote": false,
   "hybrid": false,
-  "scores": "{'score': 1001.182253341005, 'matchScore': 0, 'ageScore': 0.9822533410050154, 'richnessScore': 2}",
+  "scores": "{'score': 1001.1952907945482, 'matchScore': 0, 'ageScore': 0.9952907945482253, 'richnessScore': 2}",
   "atsJobs": [],
   "matchingTalent": "{'count': 0, 'matches': []}",
   "jobSeniorities": [
-   {
-    "id": "senior",
-    "label": "Senior",
-    "value": "senior"
-   },
    {
     "id": "mid",
     "label": "Mid",
@@ -344,7 +337,6 @@
    }
   ],
   "jobSeniorityIds": [
-   "senior",
    "mid"
   ],
   "isFeatured": false

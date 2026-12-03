@@ -1,316 +1,52 @@
 {
  "board": "battery",
- "run": "2026-12-02T17:37:41Z",
+ "run": "2026-12-03T19:42:52Z",
  "homepage": {
   "status": 200,
-  "bytes": 18891
+  "bytes": 284466
  },
  "slugs_tried": [
-  "battery-ventures",
-  "battery"
+  "battery",
+  "battery-ventures"
  ],
  "attempts": [
   {
    "endpoint": "https://jobs.battery.com/api-boards/search-jobs",
-   "slug": "battery-ventures",
+   "slug": "battery",
    "csrf_header": null,
-   "status": 412,
-   "body_head": "{\"error\":\"INVALID_CSRF\"}"
+   "status": 403,
+   "body_head": "<html>\r\n<head><title>403 Forbidden</title></head>\r\n<body>\r\n<center><h1>403 Forbidden</h1></center>\r\n<hr><center>nginx</center>\r\n</body>\r\n</html>\r\n<!-- a padding to disable MSIE and Chrome friendly err"
   },
   {
    "endpoint": "https://jobs.battery.com/api-boards/search-jobs",
+   "slug": "battery-ventures",
+   "csrf_header": null,
+   "status": 403,
+   "body_head": "<html>\r\n<head><title>403 Forbidden</title></head>\r\n<body>\r\n<center><h1>403 Forbidden</h1></center>\r\n<hr><center>nginx</center>\r\n</body>\r\n</html>\r\n<!-- a padding to disable MSIE and Chrome friendly err"
+  },
+  {
+   "endpoint": "https://consider.com/api-boards/search-jobs",
    "slug": "battery",
    "csrf_header": null,
    "status": 412,
    "body_head": "{\"error\":\"INVALID_CSRF\"}"
   },
   {
-   "endpoint": "https://jobs.battery.com/api-boards/search-jobs",
+   "endpoint": "https://consider.com/api-boards/search-jobs",
    "slug": "battery-ventures",
-   "csrf_header": "x-csrf-token",
-   "status": 200,
-   "body_head": "{\"version\":{\"client\":{\"git\":\"7ad5ba514e411f45ad4dc089e6e1d0d2021a1c91\",\"date\":\"2026-11-21T00:35:00.219Z\"},\"server\":{\"git\":\"7ad5ba514e411f45ad4dc089e6e1d0d2021a1c91\",\"date\":\"2026-11-21T00:35:00.219Z\"}}"
+   "csrf_header": null,
+   "status": 412,
+   "body_head": "{\"error\":\"INVALID_CSRF\"}"
   }
  ],
  "cookies": {
-  "session": "eyJmbGFzaC\u2026",
-  "session.sig": "YWKfpF3PlI\u2026",
+  "session": "eyJjc3JmU2\u2026",
+  "session.sig": "y3Z2Jc0l8K\u2026",
   "AWSALBAPP-0": "AAAAAAAAAA\u2026",
   "AWSALBAPP-1": "_remove_",
   "AWSALBAPP-2": "_remove_",
   "AWSALBAPP-3": "_remove_"
  },
- "token_endpoints": [
-  {
-   "path": "/api-boards/csrf",
-   "status": 200,
-   "head": "<!DOCTYPE html>\n<html class=\"no-js\" lang=\"\">\n    <head>\n        <meta charset=\"utf-8\" />\n        <meta http-equiv=\"x-ua-"
-  },
-  {
-   "path": "/api-boards/csrf-token",
-   "status": 200,
-   "head": "<!DOCTYPE html>\n<html class=\"no-js\" lang=\"\">\n    <head>\n        <meta charset=\"utf-8\" />\n        <meta http-equiv=\"x-ua-"
-  },
-  {
-   "path": "/csrf",
-   "status": 200,
-   "head": "<!DOCTYPE html>\n<html class=\"no-js\" lang=\"\">\n    <head>\n        <meta charset=\"utf-8\" />\n        <meta http-equiv=\"x-ua-"
-  }
- ],
- "csrf_candidates": [
-  {
-   "src": "html",
-   "len": 36
-  }
- ],
- "working": {
-  "endpoint": "https://jobs.battery.com/api-boards/search-jobs",
-  "slug": "battery-ventures",
-  "csrf_header": [
-   "x-csrf-token"
-  ]
- },
- "search_probe": [
-  {
-   "variant": "query.searchQuery+promote",
-   "jobs": 100,
-   "kw_hit_rate": 0.0
-  },
-  {
-   "variant": "query.searchQuery",
-   "jobs": 100,
-   "kw_hit_rate": 0.0
-  },
-  {
-   "variant": "query.search",
-   "jobs": 100,
-   "kw_hit_rate": 0.0
-  },
-  {
-   "variant": "query.text",
-   "jobs": 100,
-   "kw_hit_rate": 0.0
-  },
-  {
-   "variant": "query.q",
-   "jobs": 100,
-   "kw_hit_rate": 0.0
-  },
-  {
-   "variant": "top.searchQuery",
-   "jobs": 100,
-   "kw_hit_rate": 0.0
-  },
-  {
-   "variant": "query.keywords",
-   "jobs": 100,
-   "kw_hit_rate": 0.0
-  }
- ],
- "response_shape": {
-  "keys": [
-   "availableFilters",
-   "debug",
-   "errors",
-   "jobs",
-   "meta",
-   "total",
-   "version"
-  ],
-  "meta": {
-   "size": 100,
-   "sequence": "eyJfaWQiOiAiMDAxNGI4NTczNzM4YWZkMDNmNjM5YWQxZGFjMTRiZTUiLCAic2NvcmUiOiAxLjA1NzQ2NjE5NDU2NzEyOTh9"
-  },
-  "job_keys": [
-   "applicationWindow",
-   "applyUrl",
-   "atsJobs",
-   "companyDomain",
-   "companyId",
-   "companyLogos",
-   "companyName",
-   "companySlug",
-   "companyStaffCount",
-   "considerHosted",
-   "considerLevels",
-   "consultant",
-   "contractor",
-   "departments",
-   "fundingLV",
-   "hybrid",
-   "isFeatured",
-   "jobFunctions",
-   "jobId",
-   "jobSeniorities"
-  ],
-  "job_count": 100
- },
- "sample_job": {
-  "applicationWindow": "{'status': 'accepting'}",
-  "applyUrl": "https://job-boards.greenhouse.io/modernhealth/jobs/8952363002",
-  "companyDomain": "modernhealth.com",
-  "companyLogos": "{'manual': {'height': 160, 'src': 'https://dzh2zima160vx.cloudfront.net/logo/a3c89b94f946dc7b82656711b9067854_288_160?Expires=1861920000&Signature=f-4DMidAZu~hjofV8SIi41XMKwMHQfZw2h26nqNupRkW2ZDiIzr93",
-  "companyId": "Modern Health",
-  "companySlug": "modern-health",
-  "companyName": "Modern Health",
-  "companyStaffCount": 899,
-  "considerHosted": false,
-  "departments": [
-   "Operations"
-  ],
-  "jobTypes": [],
-  "jobFunctions": [],
-  "locations": [
-   "Remote - US"
-  ],
-  "normalizedLocations": [
-   {
-    "id": "United States",
-    "label": "United States",
-    "value": "United States"
-   }
-  ],
-  "salary": "{'period': {'label': 'Year', 'value': 'year'}, 'minValue': 49680, 'maxValue': 58400, 'currency': {'label': 'USD', 'value': 'USD'}, 'isOriginal': True}",
-  "skills": [
-   {
-    "id": "resume:Equity",
-    "label": "Equity",
-    "value": "resume:Equity"
-   },
-   {
-    "id": "resume:Written Communication Skills",
-    "label": "Written Communication Skills",
-    "value": "resume:Written Communication Skills"
-   },
-   {
-    "id": "resume:SLA",
-    "label": "SLA",
-    "value": "resume:SLA"
-   },
-   {
-    "id": "resume:Quality Assurance",
-    "label": "Quality Assurance",
-    "value": "resume:Quality Assurance"
-   },
-   {
-    "id": "resume:Organization Skills",
-    "label": "Organization Skills",
-    "value": "resume:Organization Skills"
-   }
-  ],
-  "requiredSkills": [
-   {
-    "id": "resume:Equity",
-    "label": "Equity",
-    "value": "resume:Equity"
-   },
-   {
-    "id": "resume:Written Communication Skills",
-    "label": "Written Communication Skills",
-    "value": "resume:Written Communication Skills"
-   },
-   {
-    "id": "resume:SLA",
-    "label": "SLA",
-    "value": "resume:SLA"
-   }
-  ],
-  "preferredSkills": [
-   {
-    "id": "resume:Quality Assurance",
-    "label": "Quality Assurance",
-    "value": "resume:Quality Assurance"
-   },
-   {
-    "id": "resume:Organization Skills",
-    "label": "Organization Skills",
-    "value": "resume:Organization Skills"
-   },
-   {
-    "id": "resume:Process Improvement",
-    "label": "Process Improvement",
-    "value": "resume:Process Improvement"
-   },
-   {
-    "id": "resume:Escalation",
-    "label": "Escalation",
-    "value": "resume:Escalation"
-   },
-   {
-    "id": "resume:Cross-functional Team Leadership",
-    "label": "Cross-functional Team Leadership",
-    "value": "resume:Cross-functional Team Leadership"
-   }
-  ],
-  "manager": false,
-  "consultant": false,
-  "contractor": false,
-  "considerLevels": [
-   [
-    1,
-    2
-   ],
-   [
-    3,
-    4
-   ]
-  ],
-  "minYearsExp": 2,
-  "regions": [
-   {
-    "id": "North America",
-    "label": "North America",
-    "value": "North America"
-   }
-  ],
-  "stages": [
-   {
-    "id": "100-1000 employees",
-    "label": "100-1000 employees",
-    "value": "100-1000 employees"
-   },
-   {
-    "id": "Growth",
-    "label": "Growth",
-    "value": "Growth"
-   }
-  ],
-  "fundingLV": "{'id': 'Growth', 'label': 'Growth', 'value': 'Growth'}",
-  "markets": [
-   {
-    "id": "Mental Health Care",
-    "label": "Mental Health Care",
-    "value": "Mental Health Care"
-   }
-  ],
-  "timeStamp": "2026-12-01T19:09:16Z",
-  "title": "Provider Experience Associate",
-  "url": "https://job-boards.greenhouse.io/modernhealth/jobs/8952363002",
-  "jobId": "8952363002",
-  "remote": true,
-  "hybrid": false,
-  "scores": "{'score': 1001.1735658805139, 'matchScore': 0, 'ageScore': 0.9735658805138889, 'richnessScore': 2}",
-  "atsJobs": [],
-  "matchingTalent": "{'count': 0, 'matches': []}",
-  "jobSeniorities": [
-   {
-    "id": "junior",
-    "label": "Junior",
-    "value": "junior"
-   },
-   {
-    "id": "mid",
-    "label": "Mid",
-    "value": "mid"
-   }
-  ],
-  "jobSeniorityIds": [
-   "junior",
-   "mid"
-  ],
-  "isFeatured": false
- },
- "search_mode": {
-  "variant": "cursor:meta.sequence"
- }
+ "csrf_candidates": [],
+ "first_attempt_error": "consider: CSRF/endpoint probe failed for https://jobs.battery.com (see diag)"
 }

@@ -1,6 +1,6 @@
 {
  "board": "ivp",
- "run": "2026-12-02T17:37:41Z",
+ "run": "2026-12-03T19:42:52Z",
  "homepage": {
   "status": 200,
   "bytes": 19666
@@ -21,12 +21,12 @@
    "slug": "ivp",
    "csrf_header": "x-csrf-token",
    "status": 200,
-   "body_head": "{\"version\":{\"client\":{\"git\":\"7ad5ba514e411f45ad4dc089e6e1d0d2021a1c91\",\"date\":\"2026-11-21T00:35:00.219Z\"},\"server\":{\"git\":\"7ad5ba514e411f45ad4dc089e6e1d0d2021a1c91\",\"date\":\"2026-11-21T00:35:00.219Z\"}}"
+   "body_head": "{\"version\":{\"client\":{\"git\":\"5d242ef7cf0ab5d1c0986fc67c9554b106934dfd\",\"date\":\"2026-12-03T19:22:02.548Z\"},\"server\":{\"git\":\"5d242ef7cf0ab5d1c0986fc67c9554b106934dfd\",\"date\":\"2026-12-03T19:22:02.548Z\"}}"
   }
  ],
  "cookies": {
   "session": "eyJmbGFzaC\u2026",
-  "session.sig": "Wla4RhS_Nl\u2026",
+  "session.sig": "YFqXOENU5r\u2026",
   "AWSALBAPP-0": "AAAAAAAAAA\u2026",
   "AWSALBAPP-1": "_remove_",
   "AWSALBAPP-2": "_remove_",
@@ -66,37 +66,37 @@
   {
    "variant": "query.searchQuery+promote",
    "jobs": 100,
-   "kw_hit_rate": 0.01
+   "kw_hit_rate": 0.0
   },
   {
    "variant": "query.searchQuery",
    "jobs": 100,
-   "kw_hit_rate": 0.01
+   "kw_hit_rate": 0.0
   },
   {
    "variant": "query.search",
    "jobs": 100,
-   "kw_hit_rate": 0.01
+   "kw_hit_rate": 0.0
   },
   {
    "variant": "query.text",
    "jobs": 100,
-   "kw_hit_rate": 0.01
+   "kw_hit_rate": 0.0
   },
   {
    "variant": "query.q",
    "jobs": 100,
-   "kw_hit_rate": 0.01
+   "kw_hit_rate": 0.0
   },
   {
    "variant": "top.searchQuery",
    "jobs": 100,
-   "kw_hit_rate": 0.01
+   "kw_hit_rate": 0.0
   },
   {
    "variant": "query.keywords",
    "jobs": 100,
-   "kw_hit_rate": 0.01
+   "kw_hit_rate": 0.0
   }
  ],
  "response_shape": {
@@ -111,7 +111,7 @@
   ],
   "meta": {
    "size": 100,
-   "sequence": "eyJfaWQiOiAiYTZhNDY4ZmIzYjExY2U2NTExZWM3Zjc1NzBmODNiNTciLCAic2NvcmUiOiAxLjExMjc0MTk2NzM4NDY0NX0="
+   "sequence": "eyJfaWQiOiAiNDU3ODY2MWI2YTJhNDQzMDYwNDc2MTUwNTcyMDM3NjciLCAic2NvcmUiOiAxLjEyNzcyMzU4ODk3Mzc2NTN9"
   },
   "job_keys": [
    "applicationWindow",
@@ -128,127 +128,135 @@
    "consultant",
    "contractor",
    "departments",
-   "fundingLV",
    "hybrid",
    "isFeatured",
    "jobFunctions",
    "jobId",
-   "jobSeniorities"
+   "jobSeniorities",
+   "jobSeniorityIds"
   ],
   "job_count": 100
  },
  "sample_job": {
   "applicationWindow": "{'status': 'accepting'}",
-  "applyUrl": "https://job-boards.greenhouse.io/gleanwork/jobs/4759908005",
-  "companyDomain": "glean.com",
-  "companyLogos": "{'manual': {'height': 160, 'src': 'https://dzh2zima160vx.cloudfront.net/logo/695f9b1278fcd002a5421b52513e0a56_160_160?Expires=1861920000&Signature=Jm37TA0P7W2Uie~zW64BROIDySoC2Ky~wxe0RID2ZA3dnfutHqFgH",
-  "companyId": "Glean",
-  "companySlug": "glean",
-  "companyName": "Glean",
-  "companyStaffCount": 1760,
+  "applyUrl": "https://jobs.deel.com/klarna/job-details/1f30737e-99d7-4b59-8673-334573b3fd2e/overview",
+  "companyDomain": "klarna.com",
+  "companyLogos": "{'manual': {'height': 160, 'src': 'https://dzh2zima160vx.cloudfront.net/logo/73785c7ab0d22f7b707bd5dec79d235b_192_160?Expires=1861920000&Signature=ako7KvHdI8g4ubgIp3KmQ-LZSyakikQ0Rkyk9~L0kvyGoAA7pUAjC",
+  "companyId": "Klarna",
+  "companySlug": "klarna",
+  "companyName": "Klarna",
+  "companyStaffCount": 3705,
   "considerHosted": false,
-  "departments": [
-   "503 Solutions Engineering"
-  ],
+  "departments": [],
   "jobTypes": [
    {
-    "id": "sales-engineer",
-    "label": "Sales Engineer",
-    "value": "sales-engineer"
+    "id": "business-development",
+    "label": "Business Development Professional",
+    "value": "business-development"
    },
    {
-    "id": "solutions-architect",
-    "label": "Solutions Architect",
-    "value": "solutions-architect"
+    "id": "customer-support",
+    "label": "Customer Support",
+    "value": "customer-support"
    }
   ],
   "jobFunctions": [
    {
-    "id": "Engineering",
-    "label": "Engineering",
-    "value": "Engineering"
+    "id": "Business Development",
+    "label": "Business Development",
+    "value": "Business Development"
+   },
+   {
+    "id": "Sales",
+    "label": "Sales",
+    "value": "Sales"
+   },
+   {
+    "id": "Customer Service",
+    "label": "Customer Service",
+    "value": "Customer Service"
    }
   ],
   "locations": [
-   "Remote - US"
+   "Oslo"
   ],
   "normalizedLocations": [
    {
-    "id": "United States",
-    "label": "United States",
-    "value": "United States"
+    "id": "Oslo Area, Norway",
+    "label": "Oslo Area, Norway",
+    "value": "Oslo Area, Norway"
    }
   ],
-  "salary": "{'period': {'label': 'Year', 'value': 'year'}, 'minValue': 230000, 'maxValue': 275000, 'currency': {'label': 'USD', 'value': 'USD'}, 'isOriginal': True}",
+  "salary": "{'period': {'label': 'Year', 'value': 'year'}, 'minValue': 697858, 'maxValue': 875393, 'currency': {'label': 'NOK', 'value': 'NOK'}, 'isOriginal': True}",
   "skills": [
    {
-    "id": "resume:Python",
-    "label": "Python",
-    "value": "resume:Python"
+    "id": "resume:Business Planning",
+    "label": "Business Planning",
+    "value": "resume:Business Planning"
    },
    {
-    "id": "resume:Google Cloud Platform",
-    "label": "Google Cloud Platform",
-    "value": "resume:Google Cloud Platform"
+    "id": "resume:Data Driven",
+    "label": "Data Driven",
+    "value": "resume:Data Driven"
    },
    {
-    "id": "resume:SaaS",
-    "label": "Software as a Service",
-    "value": "resume:SaaS"
+    "id": "resume:E-commerce",
+    "label": "E-commerce",
+    "value": "resume:E-commerce"
    },
    {
-    "id": "resume:AES",
-    "label": "AES",
-    "value": "resume:AES"
+    "id": "resume:Cross-functional Team Leadership",
+    "label": "Cross-functional Team Leadership",
+    "value": "resume:Cross-functional Team Leadership"
    },
    {
-    "id": "resume:Sales Engineering",
-    "label": "Sales Engineering",
-    "value": "resume:Sales Engineering"
+    "id": "resume:Marketing",
+    "label": "Marketing",
+    "value": "resume:Marketing"
    }
   ],
   "requiredSkills": [
    {
-    "id": "resume:Python",
-    "label": "Python",
-    "value": "resume:Python"
+    "id": "resume:Business Planning",
+    "label": "Business Planning",
+    "value": "resume:Business Planning"
    },
    {
-    "id": "resume:Google Cloud Platform",
-    "label": "Google Cloud Platform",
-    "value": "resume:Google Cloud Platform"
+    "id": "resume:Data Driven",
+    "label": "Data Driven",
+    "value": "resume:Data Driven"
    },
    {
-    "id": "resume:SaaS",
-    "label": "Software as a Service",
-    "value": "resume:SaaS"
+    "id": "resume:E-commerce",
+    "label": "E-commerce",
+    "value": "resume:E-commerce"
    }
   ],
   "preferredSkills": [
    {
-    "id": "resume:AES",
-    "label": "AES",
-    "value": "resume:AES"
+    "id": "resume:Cross-functional Team Leadership",
+    "label": "Cross-functional Team Leadership",
+    "value": "resume:Cross-functional Team Leadership"
    },
    {
-    "id": "resume:Sales Engineering",
-    "label": "Sales Engineering",
-    "value": "resume:Sales Engineering"
+    "id": "resume:Marketing",
+    "label": "Marketing",
+    "value": "resume:Marketing"
    },
    {
-    "id": "resume:Amazon Web Services",
-    "label": "Amazon Web Services",
-    "value": "resume:Amazon Web Services"
+    "id": "resume:Artificial Intelligence",
+    "label": "Artificial Intelligence",
+    "value": "resume:Artificial Intelligence"
    },
    {
-    "id": "resume:Microsoft Azure",
-    "label": "Microsoft Azure",
-    "value": "resume:Microsoft Azure"
+    "id": "resume:Business Development",
+    "label": "Business Development",
+    "value": "resume:Business Development"
    },
    {
-    "id": "resume:Java",
-    "label": "Java",
-    "value": "resume:Java"
+    "id": "resume:Finance",
+    "label": "Finance",
+    "value": "resume:Finance"
    }
   ],
   "manager": false,
@@ -256,20 +264,25 @@
   "contractor": false,
   "considerLevels": [
    [
-    5,
-    6
+    3,
+    4
    ],
    [
-    7,
-    8
+    5,
+    6
    ]
   ],
-  "minYearsExp": 8,
+  "minYearsExp": 5,
   "regions": [
    {
-    "id": "North America",
-    "label": "North America",
-    "value": "North America"
+    "id": "EMEA",
+    "label": "EMEA",
+    "value": "EMEA"
+   },
+   {
+    "id": "Nordic countries",
+    "label": "Nordic countries",
+    "value": "Nordic countries"
    }
   ],
   "stages": [
@@ -277,28 +290,27 @@
     "id": "1000+ employees",
     "label": "1000+ employees",
     "value": "1000+ employees"
-   },
-   {
-    "id": "Growth",
-    "label": "Growth",
-    "value": "Growth"
    }
   ],
-  "fundingLV": "{'id': 'Growth', 'label': 'Growth', 'value': 'Growth'}",
   "markets": [
    {
-    "id": "Productivity",
-    "label": "Productivity",
-    "value": "Productivity"
+    "id": "ECommerce",
+    "label": "eCommerce",
+    "value": "ECommerce"
+   },
+   {
+    "id": "Fintech",
+    "label": "FinTech",
+    "value": "Fintech"
    }
   ],
-  "timeStamp": "2026-12-02T01:24:28Z",
-  "title": "Strategic Solutions Engineer, West",
-  "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4759908005",
-  "jobId": "4759908005",
-  "remote": true,
-  "hybrid": true,
-  "scores": "{'score': 1001.1819402087199, 'matchScore': 0, 'ageScore': 0.9819402087199074, 'richnessScore': 2}",
+  "timeStamp": "2026-12-03T13:42:27.363000Z",
+  "title": "Business Development, Partner Success, Oslo",
+  "url": "https://jobs.deel.com/klarna/job-details/1f30737e-99d7-4b59-8673-334573b3fd2e/overview",
+  "jobId": "1f30737e-99d7-4b59-8673-334573b3fd2e",
+  "remote": false,
+  "hybrid": false,
+  "scores": "{'score': 1001.1952907945482, 'matchScore': 0, 'ageScore': 0.9952907945482253, 'richnessScore': 2}",
   "atsJobs": [],
   "matchingTalent": "{'count': 0, 'matches': []}",
   "jobSeniorities": [
