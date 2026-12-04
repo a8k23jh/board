@@ -1,6 +1,6 @@
 {
  "board": "sequoia",
- "run": "2026-12-04T10:22:02Z",
+ "run": "2026-12-04T19:18:13Z",
  "homepage": {
   "status": 200,
   "bytes": 20385
@@ -42,7 +42,7 @@
  ],
  "cookies": {
   "session": "eyJmbGFzaC\u2026",
-  "session.sig": "xQXtPr1DCH\u2026",
+  "session.sig": "jZlokqvumg\u2026",
   "AWSALBAPP-0": "AAAAAAAAAA\u2026",
   "AWSALBAPP-1": "_remove_",
   "AWSALBAPP-2": "_remove_",
@@ -127,7 +127,7 @@
   ],
   "meta": {
    "size": 100,
-   "sequence": "eyJfaWQiOiAiNDVmNDY1ZTM3MmZmMTJlM2RmOGExNWY0OGUyN2QxNGQiLCAic2NvcmUiOiAxLjE1MzQyNjIzNjIxOTUyMTZ9"
+   "sequence": "eyJfaWQiOiAiZWJmODM3NjNlNDBjYzhiNzMxYjlkNTQzZGEyNGFlNjMiLCAic2NvcmUiOiAxLjE0MjIyNzEwNDg2NzI4NH0="
   },
   "job_keys": [
    "applicationWindow",
@@ -144,54 +144,44 @@
    "consultant",
    "contractor",
    "departments",
-   "fundingLV",
    "hybrid",
    "isFeatured",
    "jobFunctions",
    "jobId",
-   "jobSeniorities"
+   "jobSeniorities",
+   "jobSeniorityIds"
   ],
   "job_count": 100
  },
  "sample_job": {
   "applicationWindow": "{'status': 'accepting'}",
-  "applyUrl": "https://www.comeet.com/jobs/cyera/17.008/channel-sales-engineering-manager---east/8D.17F",
-  "companyDomain": "cyera.io",
-  "companyLogos": "{'manual': {'height': 160, 'src': 'https://dzh2zima160vx.cloudfront.net/logo/ec6d92aec09bf6716dbbd9d50089a4ec_208_160?Expires=1861920000&Signature=hr9QoUI4iKYF8Hn~HoiixG3elVHvWPoII2QRBQjO8zeSQJpeGQNuP",
-  "companyId": "Cyera",
-  "companySlug": "cyera",
-  "companyName": "Cyera",
-  "companyStaffCount": 1776,
+  "applyUrl": "https://job-boards.greenhouse.io/reddit/jobs/8446546",
+  "companyDomain": "reddit.com",
+  "companyLogos": "{'manual': {'height': 160, 'src': 'https://dzh2zima160vx.cloudfront.net/logo/6542503e452d62c1c7f3ad69792d85cc_232_160?Expires=1861920000&Signature=feDuh3wrlQse4R1g8WeYTt-KN2lxryJQ7LFmuZm-SzXAvSUdFzRLX",
+  "companyId": "Reddit",
+  "companySlug": "reddit",
+  "companyName": "reddit",
+  "companyStaffCount": 4495,
   "considerHosted": false,
   "departments": [
-   "Sales"
+   "Marketing"
   ],
   "jobTypes": [
    {
-    "id": "channel-sales",
-    "label": "Channel Sales",
-    "value": "channel-sales"
-   },
-   {
-    "id": "manager-solutions-architect",
-    "label": "Manager Solutions Architects",
-    "value": "manager-solutions-architect"
+    "id": "business-ops",
+    "label": "Business Operations",
+    "value": "business-ops"
    }
   ],
   "jobFunctions": [
    {
-    "id": "Sales",
-    "label": "Sales",
-    "value": "Sales"
-   },
-   {
-    "id": "Engineering",
-    "label": "Engineering",
-    "value": "Engineering"
+    "id": "Business Development",
+    "label": "Business Development",
+    "value": "Business Development"
    }
   ],
   "locations": [
-   "US Remote"
+   "Remote - United States"
   ],
   "normalizedLocations": [
    {
@@ -200,89 +190,92 @@
     "value": "United States"
    }
   ],
-  "salary": "{'period': {'label': 'Year', 'value': 'year'}, 'minValue': 300000, 'maxValue': 340000, 'currency': {'label': 'USD', 'value': 'USD'}, 'isOriginal': True}",
+  "salary": "{'period': {'label': 'Year', 'value': 'year'}, 'minValue': 232500, 'maxValue': 325500, 'currency': {'label': 'USD', 'value': 'USD'}, 'isOriginal': True}",
   "skills": [
    {
-    "id": "resume:Sales Engineering",
-    "label": "Sales Engineering",
-    "value": "resume:Sales Engineering"
+    "id": "resume:SQL",
+    "label": "SQL",
+    "value": "resume:SQL"
    },
    {
-    "id": "resume:Information Security",
-    "label": "Information Security",
-    "value": "resume:Information Security"
+    "id": "resume:Analytics",
+    "label": "Analytics",
+    "value": "resume:Analytics"
    },
    {
-    "id": "resume:Amazon Web Services",
-    "label": "Amazon Web Services",
-    "value": "resume:Amazon Web Services"
+    "id": "resume:Marketing Analytics",
+    "label": "Marketing Analytics",
+    "value": "resume:Marketing Analytics"
    },
    {
-    "id": "resume:Privacy",
-    "label": "Privacy",
-    "value": "resume:Privacy"
+    "id": "resume:B2C",
+    "label": "B2C",
+    "value": "resume:B2C"
    },
    {
-    "id": "resume:DLP",
-    "label": "DLP",
-    "value": "resume:DLP"
+    "id": "resume:Performance Marketing",
+    "label": "Performance Marketing",
+    "value": "resume:Performance Marketing"
    }
   ],
   "requiredSkills": [
    {
-    "id": "resume:Sales Engineering",
-    "label": "Sales Engineering",
-    "value": "resume:Sales Engineering"
+    "id": "resume:SQL",
+    "label": "SQL",
+    "value": "resume:SQL"
    },
    {
-    "id": "resume:Information Security",
-    "label": "Information Security",
-    "value": "resume:Information Security"
+    "id": "resume:Analytics",
+    "label": "Analytics",
+    "value": "resume:Analytics"
    },
    {
-    "id": "resume:Amazon Web Services",
-    "label": "Amazon Web Services",
-    "value": "resume:Amazon Web Services"
+    "id": "resume:Marketing Analytics",
+    "label": "Marketing Analytics",
+    "value": "resume:Marketing Analytics"
    }
   ],
   "preferredSkills": [
    {
-    "id": "resume:Privacy",
-    "label": "Privacy",
-    "value": "resume:Privacy"
+    "id": "resume:B2C",
+    "label": "B2C",
+    "value": "resume:B2C"
    },
    {
-    "id": "resume:DLP",
-    "label": "DLP",
-    "value": "resume:DLP"
+    "id": "resume:Performance Marketing",
+    "label": "Performance Marketing",
+    "value": "resume:Performance Marketing"
    },
    {
-    "id": "resume:Artificial Intelligence",
-    "label": "Artificial Intelligence",
-    "value": "resume:Artificial Intelligence"
+    "id": "resume:Marketing Strategy",
+    "label": "Marketing Strategy",
+    "value": "resume:Marketing Strategy"
    },
    {
-    "id": "resume:System Integrators",
-    "label": "System Integrators",
-    "value": "resume:System Integrators"
+    "id": "resume:Management Consulting",
+    "label": "Management Consulting",
+    "value": "resume:Management Consulting"
    },
    {
-    "id": "resume:Microsoft Azure",
-    "label": "Microsoft Azure",
-    "value": "resume:Microsoft Azure"
+    "id": "resume:Data Management",
+    "label": "Data Engineering",
+    "value": "resume:Data Management"
    }
   ],
-  "manager": true,
+  "manager": false,
   "consultant": false,
   "contractor": false,
   "considerLevels": [
    [
     5,
     6
+   ],
+   [
+    7,
+    8
    ]
   ],
-  "minYearsExp": 7,
-  "maxYearsExp": 10,
+  "minYearsExp": 12,
   "regions": [
    {
     "id": "North America",
@@ -295,28 +288,27 @@
     "id": "1000+ employees",
     "label": "1000+ employees",
     "value": "1000+ employees"
-   },
-   {
-    "id": "Growth",
-    "label": "Growth",
-    "value": "Growth"
    }
   ],
-  "fundingLV": "{'id': 'Growth', 'label': 'Growth', 'value': 'Growth'}",
   "markets": [
    {
-    "id": "Computer & Network Security",
-    "label": "Computer & Network Security",
-    "value": "Computer & Network Security"
+    "id": "Consumer",
+    "label": "Consumer",
+    "value": "Consumer"
+   },
+   {
+    "id": "Social Networking",
+    "label": "Social Networking",
+    "value": "Social Networking"
    }
   ],
-  "timeStamp": "2026-12-04T02:11:15Z",
-  "title": "Channel Sales Engineering Manager - East",
-  "url": "https://www.comeet.com/jobs/cyera/17.008/channel-sales-engineering-manager---east/8D.17F",
-  "jobId": "8D.17F",
+  "timeStamp": "2026-12-04T09:48:37Z",
+  "title": "Senior Manager, Growth Marketing Strategy & Analytics",
+  "url": "https://job-boards.greenhouse.io/reddit/jobs/8446546",
+  "jobId": "8446546",
   "remote": true,
   "hybrid": false,
-  "scores": "{'score': 1001.1913712434063, 'matchScore': 0, 'ageScore': 0.99137124340625, 'richnessScore': 2}",
+  "scores": "{'score': 1001.1889965457029, 'matchScore': 0, 'ageScore': 0.988996545702932, 'richnessScore': 2}",
   "atsJobs": [],
   "matchingTalent": "{'count': 0, 'matches': []}",
   "jobSeniorities": [
