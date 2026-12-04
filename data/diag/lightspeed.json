@@ -1,6 +1,6 @@
 {
  "board": "lightspeed",
- "run": "2026-12-03T19:42:52Z",
+ "run": "2026-12-04T10:22:02Z",
  "homepage": {
   "status": 200,
   "bytes": 21354
@@ -37,12 +37,12 @@
    "slug": "lightspeed",
    "csrf_header": "x-csrf-token",
    "status": 200,
-   "body_head": "{\"version\":{\"client\":{\"git\":\"5d242ef7cf0ab5d1c0986fc67c9554b106934dfd\",\"date\":\"2026-12-03T19:22:02.548Z\"},\"server\":{\"git\":\"5d242ef7cf0ab5d1c0986fc67c9554b106934dfd\",\"date\":\"2026-12-03T19:22:02.548Z\"}}"
+   "body_head": "{\"version\":{\"client\":{\"git\":\"582237bdb21f0f11b7318c1015566e8497259680\",\"date\":\"2026-12-03T23:13:43.641Z\"},\"server\":{\"git\":\"582237bdb21f0f11b7318c1015566e8497259680\",\"date\":\"2026-12-03T23:13:43.641Z\"}}"
   }
  ],
  "cookies": {
   "session": "eyJmbGFzaC\u2026",
-  "session.sig": "FmTdBhgVED\u2026",
+  "session.sig": "fZ7WgNTSt0\u2026",
   "AWSALBAPP-0": "AAAAAAAAAA\u2026",
   "AWSALBAPP-1": "_remove_",
   "AWSALBAPP-2": "_remove_",
@@ -127,7 +127,7 @@
   ],
   "meta": {
    "size": 100,
-   "sequence": "eyJfaWQiOiAiZmZmYzExNWVlODMwN2Y4OTVlNDJjYWNlNGJkMjVmNjAiLCAic2NvcmUiOiAxLjE0MjQxNDA5MTg0ODc2NTV9"
+   "sequence": "eyJfaWQiOiAiZWUzYTVjNjUzZGJjNzcxYTU5MWViODVkNDFhM2Y2NjkiLCAic2NvcmUiOiAxLjE1NDQ1OTU3MTQxMzU4MDR9"
   },
   "job_keys": [
    "applicationWindow",
@@ -144,135 +144,145 @@
    "consultant",
    "contractor",
    "departments",
+   "fundingLV",
    "hybrid",
    "isFeatured",
    "jobFunctions",
    "jobId",
-   "jobSeniorities",
-   "jobSeniorityIds"
+   "jobSeniorities"
   ],
   "job_count": 100
  },
  "sample_job": {
   "applicationWindow": "{'status': 'accepting'}",
-  "applyUrl": "https://efpv.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/8356/",
-  "companyDomain": "infoblox.com",
-  "companyLogos": "{'manual': {'height': 160, 'src': 'https://dzh2zima160vx.cloudfront.net/logo/26789fb36392f7f0e1794ad614ea4dea_240_160?Expires=1861920000&Signature=n~~4c7RaE~X4g6UBmEF4HJgi1cgj~oZ9nDYMBA4g34umcDiiG0OtO",
-  "companyId": "Infoblox",
-  "companySlug": "infoblox",
-  "companyName": "Infoblox",
-  "companyStaffCount": 3466,
+  "applyUrl": "https://www.comeet.com/jobs/cyera/17.008/channel-sales-engineering-manager---east/8D.17F",
+  "companyDomain": "cyera.io",
+  "companyLogos": "{'manual': {'height': 160, 'src': 'https://dzh2zima160vx.cloudfront.net/logo/ec6d92aec09bf6716dbbd9d50089a4ec_208_160?Expires=1861920000&Signature=hr9QoUI4iKYF8Hn~HoiixG3elVHvWPoII2QRBQjO8zeSQJpeGQNuP",
+  "companyId": "Cyera",
+  "companySlug": "cyera",
+  "companyName": "Cyera",
+  "companyStaffCount": 1776,
   "considerHosted": false,
-  "departments": [],
+  "departments": [
+   "Sales"
+  ],
   "jobTypes": [
    {
-    "id": "technical-program-manager",
-    "label": "Technical Program Manager",
-    "value": "technical-program-manager"
+    "id": "channel-sales",
+    "label": "Channel Sales",
+    "value": "channel-sales"
+   },
+   {
+    "id": "manager-solutions-architect",
+    "label": "Manager Solutions Architects",
+    "value": "manager-solutions-architect"
    }
   ],
-  "jobFunctions": [],
+  "jobFunctions": [
+   {
+    "id": "Sales",
+    "label": "Sales",
+    "value": "Sales"
+   },
+   {
+    "id": "Engineering",
+    "label": "Engineering",
+    "value": "Engineering"
+   }
+  ],
   "locations": [
-   "Burnaby, BC, Canada",
-   "Infoblox Canada Ltd, BURNABY, CA"
+   "US Remote"
   ],
   "normalizedLocations": [
    {
-    "id": "Burnaby, British Columbia, Canada",
-    "label": "Burnaby, British Columbia, Canada",
-    "value": "Burnaby, British Columbia, Canada"
-   },
-   {
-    "id": "Canada",
-    "label": "Canada",
-    "value": "Canada"
+    "id": "United States",
+    "label": "United States",
+    "value": "United States"
    }
   ],
-  "salary": "{'period': {'label': 'Year', 'value': 'year'}, 'minValue': 119600, 'maxValue': 160000, 'currency': {'label': 'CAD', 'value': 'CAD'}, 'isOriginal': True}",
+  "salary": "{'period': {'label': 'Year', 'value': 'year'}, 'minValue': 300000, 'maxValue': 340000, 'currency': {'label': 'USD', 'value': 'USD'}, 'isOriginal': True}",
   "skills": [
    {
-    "id": "resume:Confluence",
-    "label": "Confluence",
-    "value": "resume:Confluence"
+    "id": "resume:Sales Engineering",
+    "label": "Sales Engineering",
+    "value": "resume:Sales Engineering"
    },
    {
-    "id": "resume:Networking",
-    "label": "Networking Technologies",
-    "value": "resume:Networking"
+    "id": "resume:Information Security",
+    "label": "Information Security",
+    "value": "resume:Information Security"
    },
    {
-    "id": "resume:Analytics",
-    "label": "Analytics",
-    "value": "resume:Analytics"
+    "id": "resume:Amazon Web Services",
+    "label": "Amazon Web Services",
+    "value": "resume:Amazon Web Services"
    },
    {
-    "id": "resume:Business Intelligence Tools",
-    "label": "Business Intelligence Tools",
-    "value": "resume:Business Intelligence Tools"
+    "id": "resume:Privacy",
+    "label": "Privacy",
+    "value": "resume:Privacy"
    },
    {
-    "id": "resume:Jira",
-    "label": "Jira",
-    "value": "resume:Jira"
+    "id": "resume:DLP",
+    "label": "DLP",
+    "value": "resume:DLP"
    }
   ],
   "requiredSkills": [
    {
-    "id": "resume:Confluence",
-    "label": "Confluence",
-    "value": "resume:Confluence"
+    "id": "resume:Sales Engineering",
+    "label": "Sales Engineering",
+    "value": "resume:Sales Engineering"
    },
    {
-    "id": "resume:Networking",
-    "label": "Networking Technologies",
-    "value": "resume:Networking"
+    "id": "resume:Information Security",
+    "label": "Information Security",
+    "value": "resume:Information Security"
    },
    {
-    "id": "resume:Analytics",
-    "label": "Analytics",
-    "value": "resume:Analytics"
+    "id": "resume:Amazon Web Services",
+    "label": "Amazon Web Services",
+    "value": "resume:Amazon Web Services"
    }
   ],
   "preferredSkills": [
    {
-    "id": "resume:Business Intelligence Tools",
-    "label": "Business Intelligence Tools",
-    "value": "resume:Business Intelligence Tools"
+    "id": "resume:Privacy",
+    "label": "Privacy",
+    "value": "resume:Privacy"
    },
    {
-    "id": "resume:Jira",
-    "label": "Jira",
-    "value": "resume:Jira"
-   },
-   {
-    "id": "resume:Infrastructure",
-    "label": "Infrastructure",
-    "value": "resume:Infrastructure"
-   },
-   {
-    "id": "resume:Software Project Management",
-    "label": "Software Project Management",
-    "value": "resume:Software Project Management"
+    "id": "resume:DLP",
+    "label": "DLP",
+    "value": "resume:DLP"
    },
    {
     "id": "resume:Artificial Intelligence",
     "label": "Artificial Intelligence",
     "value": "resume:Artificial Intelligence"
+   },
+   {
+    "id": "resume:System Integrators",
+    "label": "System Integrators",
+    "value": "resume:System Integrators"
+   },
+   {
+    "id": "resume:Microsoft Azure",
+    "label": "Microsoft Azure",
+    "value": "resume:Microsoft Azure"
    }
   ],
-  "manager": false,
+  "manager": true,
   "consultant": false,
   "contractor": false,
   "considerLevels": [
-   [
-    3,
-    4
-   ],
    [
     5,
     6
    ]
   ],
+  "minYearsExp": 7,
+  "maxYearsExp": 10,
   "regions": [
    {
     "id": "North America",
@@ -285,8 +295,14 @@
     "id": "1000+ employees",
     "label": "1000+ employees",
     "value": "1000+ employees"
+   },
+   {
+    "id": "Growth",
+    "label": "Growth",
+    "value": "Growth"
    }
   ],
+  "fundingLV": "{'id': 'Growth', 'label': 'Growth', 'value': 'Growth'}",
   "markets": [
    {
     "id": "Computer & Network Security",
@@ -294,24 +310,24 @@
     "value": "Computer & Network Security"
    }
   ],
-  "timeStamp": "2026-12-03T08:58:15Z",
-  "title": "Senior Technical Project Manager",
-  "url": "https://efpv.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/8356/",
-  "jobId": "8356",
-  "remote": false,
-  "hybrid": true,
-  "scores": "{'score': 1001.1878496625586, 'matchScore': 0, 'ageScore': 0.9878496625586419, 'richnessScore': 2}",
+  "timeStamp": "2026-12-04T02:11:15Z",
+  "title": "Channel Sales Engineering Manager - East",
+  "url": "https://www.comeet.com/jobs/cyera/17.008/channel-sales-engineering-manager---east/8D.17F",
+  "jobId": "8D.17F",
+  "remote": true,
+  "hybrid": false,
+  "scores": "{'score': 1001.1913712434063, 'matchScore': 0, 'ageScore': 0.99137124340625, 'richnessScore': 2}",
   "atsJobs": [],
   "matchingTalent": "{'count': 0, 'matches': []}",
   "jobSeniorities": [
    {
-    "id": "senior",
-    "label": "Senior",
-    "value": "senior"
+    "id": "manager",
+    "label": "Manager/Senior Manager",
+    "value": "manager"
    }
   ],
   "jobSeniorityIds": [
-   "senior"
+   "manager"
   ],
   "isFeatured": false
  },

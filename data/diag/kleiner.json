@@ -1,6 +1,6 @@
 {
  "board": "kleiner",
- "run": "2026-12-03T19:42:52Z",
+ "run": "2026-12-04T10:22:02Z",
  "homepage": {
   "status": 200,
   "bytes": 19528
@@ -37,12 +37,12 @@
    "slug": "kleiner-perkins",
    "csrf_header": "x-csrf-token",
    "status": 200,
-   "body_head": "{\"version\":{\"client\":{\"git\":\"5d242ef7cf0ab5d1c0986fc67c9554b106934dfd\",\"date\":\"2026-12-03T19:22:02.548Z\"},\"server\":{\"git\":\"5d242ef7cf0ab5d1c0986fc67c9554b106934dfd\",\"date\":\"2026-12-03T19:22:02.548Z\"}}"
+   "body_head": "{\"version\":{\"client\":{\"git\":\"582237bdb21f0f11b7318c1015566e8497259680\",\"date\":\"2026-12-03T23:13:43.641Z\"},\"server\":{\"git\":\"582237bdb21f0f11b7318c1015566e8497259680\",\"date\":\"2026-12-03T23:13:43.641Z\"}}"
   }
  ],
  "cookies": {
   "session": "eyJmbGFzaC\u2026",
-  "session.sig": "HGMd-RiqwA\u2026",
+  "session.sig": "W-oAn-9m9H\u2026",
   "AWSALBAPP-0": "AAAAAAAAAA\u2026",
   "AWSALBAPP-1": "_remove_",
   "AWSALBAPP-2": "_remove_",
@@ -127,7 +127,7 @@
   ],
   "meta": {
    "size": 100,
-   "sequence": "eyJfaWQiOiAiOTU3YjRkYzRlMGE3OGNkZmMzYWZlNGNlNjAwZDZlNWYiLCAic2NvcmUiOiAxLjAzNTMzODk3NzgyNTIzMTV9"
+   "sequence": "eyJfaWQiOiAiNDc4ZWJjZTRjOTgzMTEyMjlhZjI1NjJlZTk4ZDZjMTQiLCAic2NvcmUiOiAxLjA1NTQxNDU2NjE3MDEzODh9"
   },
   "job_keys": [
    "applicationWindow",
@@ -144,122 +144,130 @@
    "consultant",
    "contractor",
    "departments",
-   "fundingLV",
    "hybrid",
    "isFeatured",
    "jobFunctions",
    "jobId",
-   "jobSeniorities"
+   "jobSeniorities",
+   "jobSeniorityIds"
   ],
   "job_count": 100
  },
  "sample_job": {
   "applicationWindow": "{'status': 'accepting'}",
-  "applyUrl": "https://jobs.lever.co/CesiumAstro/f6968e01-6a3c-405b-b144-0937ad8202a9?lever-source%5B%5D=jobs.kleinerperkins.com",
-  "companyDomain": "cesiumastro.com",
-  "companyLogos": "{'manual': {'height': 160, 'src': 'https://dzh2zima160vx.cloudfront.net/logo/98c3070fe0afcf727ee268fe053151b4_320_160?Expires=1861920000&Signature=LJSh3YJOlwyMCD512xfY5~BJahvSYTIiwaNYysNjIuMhVLdBjPgak",
-  "companyId": "CesiumAstro",
-  "companySlug": "cesiumastro",
-  "companyName": "CesiumAstro",
-  "companyStaffCount": 587,
+  "applyUrl": "https://settle.applytojob.com/apply/7Ekft3jMUp/Account-Executive",
+  "companyDomain": "settle.com",
+  "companyLogos": "{'manual': {'height': 160, 'src': 'https://dzh2zima160vx.cloudfront.net/logo/8084d3507b9f743131d20f4c9a6e0124_208_160?Expires=1861920000&Signature=l5hVDR2ndhoG0Qk98YWk~iJm3HWi1RBDFjNAPYsDgS2IuQ~h~Qypf",
+  "companyId": "Settle",
+  "companySlug": "settle",
+  "companyName": "Settle",
+  "companyStaffCount": 67,
   "considerHosted": false,
-  "departments": [
-   "Manufacturing & Operations"
-  ],
+  "departments": [],
   "jobTypes": [
    {
-    "id": "program-manager",
-    "label": "Program Manager",
-    "value": "program-manager"
+    "id": "sales-professional",
+    "label": "Sales Professional",
+    "value": "sales-professional"
+   },
+   {
+    "id": "sales",
+    "label": "Sales",
+    "value": "sales"
+   },
+   {
+    "id": "account-executive",
+    "label": "Account Executive",
+    "value": "account-executive"
    }
   ],
   "jobFunctions": [
    {
-    "id": "Project Management",
-    "label": "Project Management",
-    "value": "Project Management"
+    "id": "Sales",
+    "label": "Sales",
+    "value": "Sales"
    }
   ],
   "locations": [
-   "Westminster, CO"
+   "United States"
   ],
   "normalizedLocations": [
    {
-    "id": "Westminster, Colorado",
-    "label": "Westminster, Colorado",
-    "value": "Westminster, Colorado"
+    "id": "United States",
+    "label": "United States",
+    "value": "United States"
    }
   ],
-  "salary": "{'period': {'label': 'Year', 'value': 'year'}, 'minValue': 136000, 'maxValue': 167000, 'currency': {'label': 'USD', 'value': 'USD'}, 'isOriginal': True}",
+  "salary": "{'period': {'label': 'Year', 'value': 'year'}, 'minValue': 120000, 'maxValue': 160000, 'currency': {'label': 'USD', 'value': 'USD'}, 'isOriginal': True}",
   "skills": [
    {
-    "id": "resume:MRP",
-    "label": "MRP",
-    "value": "resume:MRP"
+    "id": "resume:SMB",
+    "label": "SMB",
+    "value": "resume:SMB"
    },
    {
-    "id": "resume:Operations Management",
-    "label": "Operations Management",
-    "value": "resume:Operations Management"
+    "id": "resume:B2B",
+    "label": "B2B",
+    "value": "resume:B2B"
    },
    {
-    "id": "resume:Industrial Engineering",
-    "label": "Industrial Engineering",
-    "value": "resume:Industrial Engineering"
+    "id": "resume:SaaS",
+    "label": "Software as a Service",
+    "value": "resume:SaaS"
    },
    {
-    "id": "resume:Finance",
-    "label": "Finance",
-    "value": "resume:Finance"
+    "id": "resume:Financial technology",
+    "label": "Financial technology",
+    "value": "resume:Financial technology"
    },
    {
-    "id": "resume:Procurement",
-    "label": "Procurement",
-    "value": "resume:Procurement"
+    "id": "resume:Voter Targeting",
+    "label": "Voter Targeting/Outreach",
+    "value": "resume:Voter Targeting"
    }
   ],
   "requiredSkills": [
    {
-    "id": "resume:MRP",
-    "label": "MRP",
-    "value": "resume:MRP"
+    "id": "resume:SMB",
+    "label": "SMB",
+    "value": "resume:SMB"
    },
    {
-    "id": "resume:Operations Management",
-    "label": "Operations Management",
-    "value": "resume:Operations Management"
+    "id": "resume:B2B",
+    "label": "B2B",
+    "value": "resume:B2B"
    },
    {
-    "id": "resume:Industrial Engineering",
-    "label": "Industrial Engineering",
-    "value": "resume:Industrial Engineering"
+    "id": "resume:SaaS",
+    "label": "Software as a Service",
+    "value": "resume:SaaS"
    }
   ],
   "preferredSkills": [
    {
-    "id": "resume:Finance",
-    "label": "Finance",
-    "value": "resume:Finance"
+    "id": "resume:Financial technology",
+    "label": "Financial technology",
+    "value": "resume:Financial technology"
    },
    {
-    "id": "resume:Procurement",
-    "label": "Procurement",
-    "value": "resume:Procurement"
+    "id": "resume:Voter Targeting",
+    "label": "Voter Targeting/Outreach",
+    "value": "resume:Voter Targeting"
    },
    {
-    "id": "resume:Finite Automata",
-    "label": "Finite Automata",
-    "value": "resume:Finite Automata"
+    "id": "resume:Sales Process",
+    "label": "Sales Process",
+    "value": "resume:Sales Process"
    },
    {
-    "id": "resume:Supply Chain Management",
-    "label": "Supply Chain Management",
-    "value": "resume:Supply Chain Management"
+    "id": "resume:Artificial Intelligence",
+    "label": "Artificial Intelligence",
+    "value": "resume:Artificial Intelligence"
    },
    {
-    "id": "resume:Logistics",
-    "label": "Logistics",
-    "value": "resume:Logistics"
+    "id": "resume:E-commerce",
+    "label": "E-commerce",
+    "value": "resume:E-commerce"
    }
   ],
   "manager": false,
@@ -267,16 +275,15 @@
   "contractor": false,
   "considerLevels": [
    [
-    3,
-    4
+    1,
+    2
    ],
    [
-    5,
-    6
+    3,
+    4
    ]
   ],
-  "minYearsExp": 5,
-  "maxYearsExp": 8,
+  "minYearsExp": 3,
   "regions": [
    {
     "id": "North America",
@@ -286,47 +293,36 @@
   ],
   "stages": [
    {
-    "id": "100-1000 employees",
-    "label": "100-1000 employees",
-    "value": "100-1000 employees"
-   },
-   {
-    "id": "Growth",
-    "label": "Growth",
-    "value": "Growth"
+    "id": "10-100 employees",
+    "label": "10-100 employees",
+    "value": "10-100 employees"
    }
   ],
-  "fundingLV": "{'id': 'Growth', 'label': 'Growth', 'value': 'Growth'}",
   "markets": [
    {
-    "id": "Defense & Space",
-    "label": "Defense & Space",
-    "value": "Defense & Space"
-   },
-   {
-    "id": "Manufacturing",
-    "label": "Manufacturing",
-    "value": "Manufacturing"
+    "id": "Fintech",
+    "label": "FinTech",
+    "value": "Fintech"
    }
   ],
-  "timeStamp": "2026-12-02T23:42:16Z",
-  "title": "Senior Material Program Manager",
-  "url": "https://jobs.lever.co/CesiumAstro/f6968e01-6a3c-405b-b144-0937ad8202a9",
-  "jobId": "f6968e01-6a3c-405b-b144-0937ad8202a9",
-  "remote": false,
+  "timeStamp": "2026-12-03T23:57:45Z",
+  "title": "Account Executive",
+  "url": "https://settle.applytojob.com/apply/7Ekft3jMUp/Account-Executive",
+  "jobId": "job_20261203184549_HS0OZSOSCSZ1FQ5A",
+  "remote": true,
   "hybrid": false,
-  "scores": "{'score': 1001.1756956496608, 'matchScore': 0, 'ageScore': 0.9756956496608796, 'richnessScore': 2}",
+  "scores": "{'score': 1001.1882760138866, 'matchScore': 0, 'ageScore': 0.988276013886574, 'richnessScore': 2}",
   "atsJobs": [],
   "matchingTalent": "{'count': 0, 'matches': []}",
   "jobSeniorities": [
    {
-    "id": "senior",
-    "label": "Senior",
-    "value": "senior"
+    "id": "mid",
+    "label": "Mid",
+    "value": "mid"
    }
   ],
   "jobSeniorityIds": [
-   "senior"
+   "mid"
   ],
   "isFeatured": false
  },
