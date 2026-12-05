@@ -1,6 +1,6 @@
 {
  "board": "bessemer",
- "run": "2026-12-05T10:55:53Z",
+ "run": "2026-12-05T19:24:48Z",
  "homepage": {
   "status": 200,
   "bytes": 21538
@@ -50,7 +50,7 @@
  ],
  "cookies": {
   "session": "eyJmbGFzaC\u2026",
-  "session.sig": "B-BDAWXFin\u2026",
+  "session.sig": "dwVf_XupeU\u2026",
   "AWSALBAPP-0": "AAAAAAAAAA\u2026",
   "AWSALBAPP-1": "_remove_",
   "AWSALBAPP-2": "_remove_",
@@ -135,7 +135,7 @@
   ],
   "meta": {
    "size": 100,
-   "sequence": "eyJfaWQiOiAiNmJhZWFhNWIwYmY3ZDVjNDA5NWNiNTEzNzNkYjI2NDEiLCAic2NvcmUiOiAxLjEyMTc5MTQ5MzIxOTEzNTd9"
+   "sequence": "eyJfaWQiOiAiNzc5N2VhZWYzMGRkZTJkN2M3NTkyM2ViZDAwZTc1ZDQiLCAic2NvcmUiOiAxLjEwOTI5NzQ3NDUyMDgzMzN9"
   },
   "job_keys": [
    "applicationWindow",
@@ -176,14 +176,14 @@
   ],
   "jobTypes": [
    {
-    "id": "product-marketing",
-    "label": "Product Marketing",
-    "value": "product-marketing"
-   },
-   {
     "id": "marketing-product-marketing",
     "label": "Marketing Product Marketing",
     "value": "marketing-product-marketing"
+   },
+   {
+    "id": "product-marketing",
+    "label": "Product Marketing",
+    "value": "product-marketing"
    },
    {
     "id": "people-manager",
@@ -204,22 +204,22 @@
   ],
   "normalizedLocations": [
    {
-    "id": "San Francisco, California",
-    "label": "San Francisco, California",
-    "value": "San Francisco, California"
-   },
-   {
     "id": "New York, New York",
     "label": "New York, New York",
     "value": "New York, New York"
+   },
+   {
+    "id": "San Francisco, California",
+    "label": "San Francisco, California",
+    "value": "San Francisco, California"
    }
   ],
   "salary": "{'period': {'label': 'Year', 'value': 'year'}, 'minValue': 320000, 'maxValue': 320000, 'currency': {'label': 'USD', 'value': 'USD'}, 'isOriginal': True}",
   "skills": [
    {
-    "id": "resume:Partner Marketing",
-    "label": "Partner Marketing",
-    "value": "resume:Partner Marketing"
+    "id": "resume:B2B",
+    "label": "B2B",
+    "value": "resume:B2B"
    },
    {
     "id": "resume:Product Marketing",
@@ -227,26 +227,26 @@
     "value": "resume:Product Marketing"
    },
    {
-    "id": "resume:Artificial Intelligence",
-    "label": "Artificial Intelligence",
-    "value": "resume:Artificial Intelligence"
-   },
-   {
-    "id": "resume:Research",
-    "label": "Research",
-    "value": "resume:Research"
-   },
-   {
     "id": "resume:Marketing",
     "label": "Marketing",
     "value": "resume:Marketing"
+   },
+   {
+    "id": "resume:Equity",
+    "label": "Equity",
+    "value": "resume:Equity"
+   },
+   {
+    "id": "resume:Artificial Intelligence",
+    "label": "Artificial Intelligence",
+    "value": "resume:Artificial Intelligence"
    }
   ],
   "requiredSkills": [
    {
-    "id": "resume:Partner Marketing",
-    "label": "Partner Marketing",
-    "value": "resume:Partner Marketing"
+    "id": "resume:B2B",
+    "label": "B2B",
+    "value": "resume:B2B"
    },
    {
     "id": "resume:Product Marketing",
@@ -254,36 +254,36 @@
     "value": "resume:Product Marketing"
    },
    {
-    "id": "resume:Artificial Intelligence",
-    "label": "Artificial Intelligence",
-    "value": "resume:Artificial Intelligence"
+    "id": "resume:Marketing",
+    "label": "Marketing",
+    "value": "resume:Marketing"
    }
   ],
   "preferredSkills": [
    {
-    "id": "resume:Research",
-    "label": "Research",
-    "value": "resume:Research"
+    "id": "resume:Equity",
+    "label": "Equity",
+    "value": "resume:Equity"
    },
    {
-    "id": "resume:Marketing",
-    "label": "Marketing",
-    "value": "resume:Marketing"
+    "id": "resume:Artificial Intelligence",
+    "label": "Artificial Intelligence",
+    "value": "resume:Artificial Intelligence"
    },
    {
-    "id": "resume:Biology",
-    "label": "Biology",
-    "value": "resume:Biology"
+    "id": "resume:Sales Commission",
+    "label": "Sales Commission",
+    "value": "resume:Sales Commission"
    },
    {
-    "id": "resume:Strategic Partnerships",
-    "label": "Strategic Partnerships",
-    "value": "resume:Strategic Partnerships"
+    "id": "resume:Partner Marketing",
+    "label": "Partner Marketing",
+    "value": "resume:Partner Marketing"
    },
    {
-    "id": "resume:B2B",
-    "label": "B2B",
-    "value": "resume:B2B"
+    "id": "resume:State & Local",
+    "label": "State & Local",
+    "value": "resume:State & Local"
    }
   ],
   "manager": true,
@@ -302,9 +302,14 @@
   "minYearsExp": 10,
   "regions": [
    {
-    "id": "Northeast",
-    "label": "Northeast",
-    "value": "Northeast"
+    "id": "East Coast",
+    "label": "East Coast",
+    "value": "East Coast"
+   },
+   {
+    "id": "Mid Atlantic",
+    "label": "Mid Atlantic",
+    "value": "Mid Atlantic"
    },
    {
     "id": "Pacific States",
@@ -317,14 +322,9 @@
     "value": "North America"
    },
    {
-    "id": "East Coast",
-    "label": "East Coast",
-    "value": "East Coast"
-   },
-   {
-    "id": "Mid Atlantic",
-    "label": "Mid Atlantic",
-    "value": "Mid Atlantic"
+    "id": "Northeast",
+    "label": "Northeast",
+    "value": "Northeast"
    }
   ],
   "stages": [
@@ -358,7 +358,7 @@
   "jobId": "5502425008",
   "remote": false,
   "hybrid": false,
-  "scores": "{'score': 1001.1885535029571, 'matchScore': 0, 'ageScore': 0.9885535029571759, 'richnessScore': 2}",
+  "scores": "{'score': 1001.1754613315992, 'matchScore': 0, 'ageScore': 0.9754613315991513, 'richnessScore': 2}",
   "atsJobs": [],
   "matchingTalent": "{'count': 0, 'matches': []}",
   "jobSeniorities": [
