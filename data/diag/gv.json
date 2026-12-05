@@ -1,6 +1,6 @@
 {
  "board": "gv",
- "run": "2026-12-04T19:18:13Z",
+ "run": "2026-12-05T01:55:58Z",
  "homepage": {
   "status": 200,
   "bytes": 26319
@@ -29,12 +29,12 @@
    "slug": "gv",
    "csrf_header": "x-csrf-token",
    "status": 200,
-   "body_head": "{\"version\":{\"client\":{\"git\":\"582237bdb21f0f11b7318c1015566e8497259680\",\"date\":\"2026-12-03T23:13:43.641Z\"},\"server\":{\"git\":\"582237bdb21f0f11b7318c1015566e8497259680\",\"date\":\"2026-12-03T23:13:43.641Z\"}}"
+   "body_head": "{\"version\":{\"client\":{\"git\":\"0f982daf55aa31cf93af55fe720162c63006f01b\",\"date\":\"2026-12-05T00:01:46.806Z\"},\"server\":{\"git\":\"0f982daf55aa31cf93af55fe720162c63006f01b\",\"date\":\"2026-12-05T00:01:46.806Z\"}}"
   }
  ],
  "cookies": {
   "session": "eyJmbGFzaC\u2026",
-  "session.sig": "Cj2MeyP-cS\u2026",
+  "session.sig": "1YoILMCCPf\u2026",
   "AWSALBAPP-0": "AAAAAAAAAA\u2026",
   "AWSALBAPP-1": "_remove_",
   "AWSALBAPP-2": "_remove_",
@@ -119,7 +119,7 @@
   ],
   "meta": {
    "size": 100,
-   "sequence": "eyJfaWQiOiAiZGIzZWE3MTExNzYxMWI1NWY4NWQ0NDFmOTdlYmZkOWYiLCAic2NvcmUiOiAxLjEyMjA4OTI4OTUzODE5NDR9"
+   "sequence": "eyJfaWQiOiAiNGI4NzA5ZWViYWVhZWJjZmMxZjkyZTBlMzVmNTBkN2QiLCAic2NvcmUiOiAxLjE0NzQ5MjE3Nzk1NDg2MX0="
   },
   "job_keys": [
    "applicationWindow",
@@ -136,147 +136,126 @@
    "consultant",
    "contractor",
    "departments",
+   "fundingLV",
    "hybrid",
    "isFeatured",
    "jobFunctions",
    "jobId",
-   "jobSeniorities",
-   "jobSeniorityIds"
+   "jobSeniorities"
   ],
   "job_count": 100
  },
  "sample_job": {
   "applicationWindow": "{'status': 'accepting'}",
-  "applyUrl": "https://job-boards.greenhouse.io/primemedicine/jobs/6280645004",
-  "companyDomain": "primemedicine.com",
-  "companyLogos": "{'manual': {'height': 160, 'src': 'https://dzh2zima160vx.cloudfront.net/logo/164ae10f2c3a7806b9c36016dbc47373_320_160?Expires=1861920000&Signature=J7LCNOUOs99Tp1sFzCWMOKTeWsO9~7St4PAoO~VqB5FUCcIj3DCjJ",
-  "companyId": "Prime Medicine",
-  "companySlug": "prime-medicine",
-  "companyName": "Prime Medicine",
-  "companyStaffCount": 187,
+  "applyUrl": "https://lovevery.breezy.hr/p/9a23f49b6e3d-staff-accountant",
+  "companyDomain": "lovevery.com",
+  "companyLogos": "{'manual': {'height': 160, 'src': 'https://dzh2zima160vx.cloudfront.net/logo/ad8cfe3390ef08ace54fe027e2c9e869_320_160?Expires=1861920000&Signature=f9g2ph8iHU4NXSd-GNcW-KYxt22xXRO0QNjgQffhSvbETWeN8sH1o",
+  "companyId": "Lovevery",
+  "companySlug": "lovevery",
+  "companyName": "Lovevery",
+  "companyStaffCount": 292,
   "considerHosted": false,
-  "departments": [
-   "Process Chemistry"
-  ],
+  "departments": [],
   "jobTypes": [
    {
-    "id": "people-manager",
-    "label": "People Manager",
-    "value": "people-manager"
+    "id": "accountant",
+    "label": "Accountant",
+    "value": "accountant"
    }
   ],
-  "jobFunctions": [],
+  "jobFunctions": [
+   {
+    "id": "Accounting",
+    "label": "Accounting",
+    "value": "Accounting"
+   }
+  ],
   "locations": [
-   "Watertown, Ma"
+   "United States"
   ],
   "normalizedLocations": [
    {
-    "id": "Massachusetts",
-    "label": "Massachusetts",
-    "value": "Massachusetts"
+    "id": "United States",
+    "label": "United States",
+    "value": "United States"
    }
   ],
-  "salary": "{'period': {'label': 'Year', 'value': 'year'}, 'minValue': 162000, 'maxValue': 172000, 'currency': {'label': 'USD', 'value': 'USD'}, 'isOriginal': True}",
+  "salary": "{'period': {'label': 'Year', 'value': 'year'}, 'minValue': 60000, 'maxValue': 75000, 'currency': {'label': 'USD', 'value': 'USD'}, 'isOriginal': True}",
   "skills": [
    {
-    "id": "resume:IND",
-    "label": "IND",
-    "value": "resume:IND"
+    "id": "resume:NetSuite",
+    "label": "NetSuite",
+    "value": "resume:NetSuite"
    },
    {
-    "id": "resume:CMC",
-    "label": "CMC",
-    "value": "resume:CMC"
+    "id": "resume:Taxes",
+    "label": "Taxes",
+    "value": "resume:Taxes"
    },
    {
-    "id": "resume:Chemical Engineering",
-    "label": "Chemical Engineering",
-    "value": "resume:Chemical Engineering"
+    "id": "resume:Compliance",
+    "label": "Compliance",
+    "value": "resume:Compliance"
    },
    {
-    "id": "resume:Mentorship",
-    "label": "Mentorship",
-    "value": "resume:Mentorship"
+    "id": "resume:Accounting Operations",
+    "label": "Accounting Operations",
+    "value": "resume:Accounting Operations"
    },
    {
-    "id": "resume:Oligonucleotide Synthesis",
-    "label": "Oligonucleotide Synthesis",
-    "value": "resume:Oligonucleotide Synthesis"
+    "id": "resume:E-commerce",
+    "label": "E-commerce",
+    "value": "resume:E-commerce"
    }
   ],
   "requiredSkills": [
    {
-    "id": "resume:IND",
-    "label": "IND",
-    "value": "resume:IND"
+    "id": "resume:NetSuite",
+    "label": "NetSuite",
+    "value": "resume:NetSuite"
    },
    {
-    "id": "resume:CMC",
-    "label": "CMC",
-    "value": "resume:CMC"
+    "id": "resume:Taxes",
+    "label": "Taxes",
+    "value": "resume:Taxes"
    },
    {
-    "id": "resume:Chemical Engineering",
-    "label": "Chemical Engineering",
-    "value": "resume:Chemical Engineering"
+    "id": "resume:Compliance",
+    "label": "Compliance",
+    "value": "resume:Compliance"
    }
   ],
   "preferredSkills": [
    {
-    "id": "resume:Mentorship",
-    "label": "Mentorship",
-    "value": "resume:Mentorship"
+    "id": "resume:Accounting Operations",
+    "label": "Accounting Operations",
+    "value": "resume:Accounting Operations"
    },
    {
-    "id": "resume:Oligonucleotide Synthesis",
-    "label": "Oligonucleotide Synthesis",
-    "value": "resume:Oligonucleotide Synthesis"
+    "id": "resume:E-commerce",
+    "label": "E-commerce",
+    "value": "resume:E-commerce"
    },
    {
-    "id": "resume:RNA",
-    "label": "RNA",
-    "value": "resume:RNA"
+    "id": "resume:GAAP",
+    "label": "GAAP",
+    "value": "resume:GAAP"
    },
    {
-    "id": "resume:Characterization",
-    "label": "Characterization",
-    "value": "resume:Characterization"
-   },
-   {
-    "id": "resume:GMP",
-    "label": "GMP",
-    "value": "resume:GMP"
+    "id": "resume:Finance",
+    "label": "Finance",
+    "value": "resume:Finance"
    }
   ],
-  "manager": true,
+  "manager": false,
   "consultant": false,
   "contractor": false,
-  "considerLevels": [
-   [
-    3,
-    4
-   ],
-   [
-    5,
-    6
-   ]
-  ],
-  "minYearsExp": 6,
+  "considerLevels": [],
   "regions": [
-   {
-    "id": "Northeast",
-    "label": "Northeast",
-    "value": "Northeast"
-   },
    {
     "id": "North America",
     "label": "North America",
     "value": "North America"
-   },
-   {
-    "id": "East Coast",
-    "label": "East Coast",
-    "value": "East Coast"
    }
   ],
   "stages": [
@@ -284,33 +263,45 @@
     "id": "100-1000 employees",
     "label": "100-1000 employees",
     "value": "100-1000 employees"
+   },
+   {
+    "id": "Growth",
+    "label": "Growth",
+    "value": "Growth"
    }
   ],
+  "fundingLV": "{'id': 'Growth', 'label': 'Growth', 'value': 'Growth'}",
   "markets": [
    {
-    "id": "Biotech/Pharma",
-    "label": "Biotech/Pharma",
-    "value": "Biotech/Pharma"
+    "id": "E-Learning",
+    "label": "E-Learning",
+    "value": "E-Learning"
    }
   ],
-  "timeStamp": "2026-12-04T08:41:27Z",
-  "title": "Senior Manager, Guide RNA Chemistry",
-  "url": "https://job-boards.greenhouse.io/primemedicine/jobs/6280645004",
-  "jobId": "6280645004",
-  "remote": false,
+  "timeStamp": "2026-12-04T22:17:24.088000Z",
+  "title": "Staff Accountant",
+  "url": "https://lovevery.breezy.hr/p/9a23f49b6e3d-staff-accountant",
+  "jobId": "9a23f49b6e3d",
+  "remote": true,
   "hybrid": false,
-  "scores": "{'score': 1001.187598605125, 'matchScore': 0, 'ageScore': 0.987598605125, 'richnessScore': 2}",
+  "scores": "{'score': 1001.1987760648839, 'matchScore': 0, 'ageScore': 0.9987760648838735, 'richnessScore': 2}",
   "atsJobs": [],
   "matchingTalent": "{'count': 0, 'matches': []}",
   "jobSeniorities": [
    {
-    "id": "manager",
-    "label": "Manager/Senior Manager",
-    "value": "manager"
+    "id": "senior",
+    "label": "Senior",
+    "value": "senior"
+   },
+   {
+    "id": "mid",
+    "label": "Mid",
+    "value": "mid"
    }
   ],
   "jobSeniorityIds": [
-   "manager"
+   "senior",
+   "mid"
   ],
   "isFeatured": false
  },

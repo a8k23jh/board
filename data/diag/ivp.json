@@ -1,6 +1,6 @@
 {
  "board": "ivp",
- "run": "2026-12-04T19:18:13Z",
+ "run": "2026-12-05T01:55:58Z",
  "homepage": {
   "status": 200,
   "bytes": 19666
@@ -21,12 +21,12 @@
    "slug": "ivp",
    "csrf_header": "x-csrf-token",
    "status": 200,
-   "body_head": "{\"version\":{\"client\":{\"git\":\"582237bdb21f0f11b7318c1015566e8497259680\",\"date\":\"2026-12-03T23:13:43.641Z\"},\"server\":{\"git\":\"582237bdb21f0f11b7318c1015566e8497259680\",\"date\":\"2026-12-03T23:13:43.641Z\"}}"
+   "body_head": "{\"version\":{\"client\":{\"git\":\"0f982daf55aa31cf93af55fe720162c63006f01b\",\"date\":\"2026-12-05T00:01:46.806Z\"},\"server\":{\"git\":\"0f982daf55aa31cf93af55fe720162c63006f01b\",\"date\":\"2026-12-05T00:01:46.806Z\"}}"
   }
  ],
  "cookies": {
   "session": "eyJmbGFzaC\u2026",
-  "session.sig": "Sn-r9_oGQY\u2026",
+  "session.sig": "8XCbRgqJnN\u2026",
   "AWSALBAPP-0": "AAAAAAAAAA\u2026",
   "AWSALBAPP-1": "_remove_",
   "AWSALBAPP-2": "_remove_",
@@ -111,7 +111,7 @@
   ],
   "meta": {
    "size": 100,
-   "sequence": "eyJfaWQiOiAiOGYyYzdhM2ZhMjQ5ZWI4M2RjZTI1ZGRmNDhlNmJhMDYiLCAic2NvcmUiOiAxLjEyNzYyMjgyODgxMjg4NTh9"
+   "sequence": "eyJfaWQiOiAiOWY3ZTk4ZDcwNzUxNjUxMjMwMmIzZWEzNmM4YzRkOTIiLCAic2NvcmUiOiAxLjE1NTU1NTUzOTk5MDM1NX0="
   },
   "job_keys": [
    "applicationWindow",
@@ -139,7 +139,7 @@
  },
  "sample_job": {
   "applicationWindow": "{'status': 'accepting'}",
-  "applyUrl": "https://jobs.deel.com/klarna/job-details/f4ae7628-bca3-413d-bfcf-0d26eb4de565/overview",
+  "applyUrl": "https://jobs.deel.com/klarna/job-details/51b9877c-24fa-4f1c-804c-59e861b24535/overview",
   "companyDomain": "klarna.com",
   "companyLogos": "{'manual': {'height': 160, 'src': 'https://dzh2zima160vx.cloudfront.net/logo/73785c7ab0d22f7b707bd5dec79d235b_192_160?Expires=1861920000&Signature=ako7KvHdI8g4ubgIp3KmQ-LZSyakikQ0Rkyk9~L0kvyGoAA7pUAjC",
   "companyId": "Klarna",
@@ -150,109 +150,137 @@
   "departments": [],
   "jobTypes": [
    {
-    "id": "business-development",
-    "label": "Business Development Professional",
-    "value": "business-development"
+    "id": "engineering-manager",
+    "label": "Engineering Manager",
+    "value": "engineering-manager"
+   },
+   {
+    "id": "policy-professional",
+    "label": "Policy and Public Affairs",
+    "value": "policy-professional"
+   },
+   {
+    "id": "people-manager",
+    "label": "People Manager",
+    "value": "people-manager"
+   },
+   {
+    "id": "analytics-manager",
+    "label": "Analytics Manager",
+    "value": "analytics-manager"
    }
   ],
   "jobFunctions": [
    {
-    "id": "Sales",
-    "label": "Sales",
-    "value": "Sales"
-   },
-   {
-    "id": "Business Development",
-    "label": "Business Development",
-    "value": "Business Development"
+    "id": "Engineering",
+    "label": "Engineering",
+    "value": "Engineering"
    }
   ],
   "locations": [
-   "Nyk\u00f8bing Falster"
+   "London"
   ],
-  "normalizedLocations": [],
-  "salary": "{'period': {'label': 'Year', 'value': 'year'}, 'minValue': 465742, 'maxValue': 573794, 'currency': {'label': 'DKK', 'value': 'DKK'}, 'isOriginal': True}",
+  "normalizedLocations": [
+   {
+    "id": "London, Greater London, United Kingdom",
+    "label": "London",
+    "value": "London, Greater London, United Kingdom"
+   }
+  ],
+  "salary": "{'period': {'label': 'Year', 'value': 'year'}, 'minValue': 102331, 'maxValue': 118705, 'currency': {'label': 'GBP', 'value': 'GBP'}, 'isOriginal': True}",
   "skills": [
    {
-    "id": "resume:REST",
-    "label": "REST",
-    "value": "resume:REST"
+    "id": "resume:SQL",
+    "label": "SQL",
+    "value": "resume:SQL"
    },
    {
-    "id": "resume:Artificial Intelligence",
-    "label": "Artificial Intelligence",
-    "value": "resume:Artificial Intelligence"
+    "id": "resume:Risk Analysis",
+    "label": "Risk Analysis",
+    "value": "resume:Risk Analysis"
    },
    {
-    "id": "resume:Finance",
-    "label": "Finance",
-    "value": "resume:Finance"
+    "id": "resume:Team Leadership",
+    "label": "Team Leadership",
+    "value": "resume:Team Leadership"
    },
    {
-    "id": "resume:Business Development",
-    "label": "Business Development",
-    "value": "resume:Business Development"
+    "id": "resume:Credit Risk",
+    "label": "Credit Risk",
+    "value": "resume:Credit Risk"
    },
    {
-    "id": "resume:Sales Strategy",
-    "label": "Sales Strategy",
-    "value": "resume:Sales Strategy"
+    "id": "resume:Underwriting",
+    "label": "Underwriting",
+    "value": "resume:Underwriting"
    }
   ],
   "requiredSkills": [
    {
-    "id": "resume:REST",
-    "label": "REST",
-    "value": "resume:REST"
+    "id": "resume:SQL",
+    "label": "SQL",
+    "value": "resume:SQL"
    },
    {
-    "id": "resume:Artificial Intelligence",
-    "label": "Artificial Intelligence",
-    "value": "resume:Artificial Intelligence"
+    "id": "resume:Risk Analysis",
+    "label": "Risk Analysis",
+    "value": "resume:Risk Analysis"
+   },
+   {
+    "id": "resume:Team Leadership",
+    "label": "Team Leadership",
+    "value": "resume:Team Leadership"
+   }
+  ],
+  "preferredSkills": [
+   {
+    "id": "resume:Credit Risk",
+    "label": "Credit Risk",
+    "value": "resume:Credit Risk"
+   },
+   {
+    "id": "resume:Underwriting",
+    "label": "Underwriting",
+    "value": "resume:Underwriting"
+   },
+   {
+    "id": "resume:Analytics",
+    "label": "Analytics",
+    "value": "resume:Analytics"
    },
    {
     "id": "resume:Finance",
     "label": "Finance",
     "value": "resume:Finance"
+   },
+   {
+    "id": "resume:Act-On",
+    "label": "Act-On",
+    "value": "resume:Act-On"
    }
   ],
-  "preferredSkills": [
-   {
-    "id": "resume:Business Development",
-    "label": "Business Development",
-    "value": "resume:Business Development"
-   },
-   {
-    "id": "resume:Sales Strategy",
-    "label": "Sales Strategy",
-    "value": "resume:Sales Strategy"
-   },
-   {
-    "id": "resume:Sales Process",
-    "label": "Sales Process",
-    "value": "resume:Sales Process"
-   },
-   {
-    "id": "resume:English",
-    "label": "English",
-    "value": "resume:English"
-   }
-  ],
-  "manager": false,
+  "manager": true,
   "consultant": false,
   "contractor": false,
   "considerLevels": [
    [
-    1,
-    2
-   ],
-   [
-    3,
-    4
+    5,
+    6
    ]
   ],
-  "minYearsExp": 2,
-  "regions": [],
+  "minYearsExp": 7,
+  "regions": [
+   {
+    "id": "EMEA",
+    "label": "EMEA",
+    "value": "EMEA"
+   },
+   {
+    "id": "Western Europe",
+    "label": "Western Europe",
+    "value": "Western Europe"
+   }
+  ],
   "stages": [
    {
     "id": "1000+ employees",
@@ -272,24 +300,30 @@
     "value": "Fintech"
    }
   ],
-  "timeStamp": "2026-12-04T09:45:08.423000Z",
-  "title": "Business Development, Denmark",
-  "url": "https://jobs.deel.com/klarna/job-details/f4ae7628-bca3-413d-bfcf-0d26eb4de565/overview",
-  "jobId": "f4ae7628-bca3-413d-bfcf-0d26eb4de565",
+  "timeStamp": "2026-12-04T20:45:52.637000Z",
+  "title": "Senior Analytics Manager - Head of Credit Policy UK",
+  "url": "https://jobs.deel.com/klarna/job-details/51b9877c-24fa-4f1c-804c-59e861b24535/overview",
+  "jobId": "51b9877c-24fa-4f1c-804c-59e861b24535",
   "remote": false,
   "hybrid": false,
-  "scores": "{'score': 1001.1887279604664, 'matchScore': 0, 'ageScore': 0.9887279604664352, 'richnessScore': 2}",
+  "scores": "{'score': 1001.1957602507908, 'matchScore': 0, 'ageScore': 0.995760250790895, 'richnessScore': 2}",
   "atsJobs": [],
   "matchingTalent": "{'count': 0, 'matches': []}",
   "jobSeniorities": [
    {
-    "id": "mid",
-    "label": "Mid",
-    "value": "mid"
+    "id": "director",
+    "label": "Director/Senior Director",
+    "value": "director"
+   },
+   {
+    "id": "manager",
+    "label": "Manager/Senior Manager",
+    "value": "manager"
    }
   ],
   "jobSeniorityIds": [
-   "mid"
+   "director",
+   "manager"
   ],
   "isFeatured": false
  },

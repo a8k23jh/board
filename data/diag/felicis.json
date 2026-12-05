@@ -1,6 +1,6 @@
 {
  "board": "felicis",
- "run": "2026-12-04T19:18:13Z",
+ "run": "2026-12-05T01:55:58Z",
  "homepage": {
   "status": 200,
   "bytes": 25383
@@ -29,12 +29,12 @@
    "slug": "felicis",
    "csrf_header": "x-csrf-token",
    "status": 200,
-   "body_head": "{\"version\":{\"client\":{\"git\":\"582237bdb21f0f11b7318c1015566e8497259680\",\"date\":\"2026-12-03T23:13:43.641Z\"},\"server\":{\"git\":\"582237bdb21f0f11b7318c1015566e8497259680\",\"date\":\"2026-12-03T23:13:43.641Z\"}}"
+   "body_head": "{\"version\":{\"client\":{\"git\":\"0f982daf55aa31cf93af55fe720162c63006f01b\",\"date\":\"2026-12-05T00:01:46.806Z\"},\"server\":{\"git\":\"0f982daf55aa31cf93af55fe720162c63006f01b\",\"date\":\"2026-12-05T00:01:46.806Z\"}}"
   }
  ],
  "cookies": {
   "session": "eyJmbGFzaC\u2026",
-  "session.sig": "gnupsHad_X\u2026",
+  "session.sig": "AJ9DFyUH3b\u2026",
   "AWSALBAPP-0": "AAAAAAAAAA\u2026",
   "AWSALBAPP-1": "_remove_",
   "AWSALBAPP-2": "_remove_",
@@ -119,7 +119,7 @@
   ],
   "meta": {
    "size": 100,
-   "sequence": "eyJfaWQiOiAiNGE1OWYwYWQxYzUzNDMxZDYzZmQ2MTgwMGFjOGJiOTAiLCAic2NvcmUiOiAxLjA5NzI2ODg2MzYyMTE0Mn0="
+   "sequence": "eyJfaWQiOiAiZWUwNTZjZDA4MWU2ZTIzODYyMTFlZWIxNmU1ODM2YmUiLCAic2NvcmUiOiAxLjEwMDk3MzAyMjM1OTE4Mn0="
   },
   "job_keys": [
    "applicationWindow",
@@ -136,85 +136,112 @@
    "consultant",
    "contractor",
    "departments",
-   "fundingLV",
    "hybrid",
    "isFeatured",
    "jobFunctions",
    "jobId",
-   "jobSeniorities"
+   "jobSeniorities",
+   "jobSeniorityIds"
   ],
   "job_count": 100
  },
  "sample_job": {
   "applicationWindow": "{'status': 'accepting'}",
-  "applyUrl": "https://job-boards.greenhouse.io/tines/jobs/6278185004",
-  "companyDomain": "tines.io",
-  "companyLogos": "{'manual': {'height': 160, 'src': 'https://dzh2zima160vx.cloudfront.net/logo/19ec67f6906fdd5298537d1153468cc3_176_160?Expires=1861920000&Signature=smz68bJDswrKXLtUTXCcVMhW2Cb5fXsf4g746IuFsbRM8yfCnTi~q",
-  "companyId": "Tines",
-  "companySlug": "tines",
-  "companyName": "Tines",
-  "companyStaffCount": 634,
+  "applyUrl": "https://job-boards.greenhouse.io/pindropsecurity/jobs/8447465",
+  "companyDomain": "pindrop.com",
+  "companyLogos": "{'manual': {'height': 160, 'src': 'https://dzh2zima160vx.cloudfront.net/logo/66db7ca011dabe5ff29c157b56a4251f_288_160?Expires=1861920000&Signature=l7jCjYdBtd-x9~FoRb61NXvycjznIWMO3dSQ1QJItmzYDl9x~JFGj",
+  "companyId": "Pindrop Security",
+  "companySlug": "pindrop-security",
+  "companyName": "Pindrop Security",
+  "companyStaffCount": 374,
   "considerHosted": false,
   "departments": [
-   "Commercial Operations"
+   "Sales"
   ],
   "jobTypes": [
    {
-    "id": "revenue-enablement",
-    "label": "Revenue Enablement",
-    "value": "revenue-enablement"
+    "id": "partner-account-manager",
+    "label": "Partner Account Manager",
+    "value": "partner-account-manager"
+   },
+   {
+    "id": "partner",
+    "label": "Partner",
+    "value": "partner"
    }
   ],
   "jobFunctions": [
    {
-    "id": "Marketing",
-    "label": "Marketing",
-    "value": "Marketing"
+    "id": "Sales",
+    "label": "Sales",
+    "value": "Sales"
    }
   ],
   "locations": [
-   "Boston, MA (Hybrid)"
+   "US-Remote"
   ],
   "normalizedLocations": [
    {
-    "id": "Greater Boston Area",
-    "label": "Boston",
-    "value": "Greater Boston Area"
+    "id": "United States",
+    "label": "United States",
+    "value": "United States"
    }
   ],
-  "salary": "{'period': {'label': 'Year', 'value': 'year'}, 'minValue': 139000, 'maxValue': 160000, 'currency': {'label': 'USD', 'value': 'USD'}, 'isOriginal': True}",
+  "salary": "{'period': {'label': 'Year', 'value': 'year'}, 'minValue': 130000, 'maxValue': 160000, 'currency': {'label': 'USD', 'value': 'USD'}, 'isOriginal': True}",
   "skills": [
    {
-    "id": "resume:Project and Program Management",
-    "label": "Project and Program Management",
-    "value": "resume:Project and Program Management"
+    "id": "resume:Channel Program Management",
+    "label": "Channel Program Management",
+    "value": "resume:Channel Program Management"
    },
    {
-    "id": "resume:Enablement",
-    "label": "Enablement",
-    "value": "resume:Enablement"
+    "id": "resume:Conversational AI",
+    "label": "Conversational AI",
+    "value": "resume:Conversational AI"
    },
    {
-    "id": "resume:Follow through",
-    "label": "Follow through",
-    "value": "resume:Follow through"
+    "id": "resume:Strategic Partnerships",
+    "label": "Strategic Partnerships",
+    "value": "resume:Strategic Partnerships"
    },
    {
-    "id": "resume:Command of the Message",
-    "label": "Command of the Message",
-    "value": "resume:Command of the Message"
+    "id": "resume:Relationship Management",
+    "label": "Relationship Management",
+    "value": "resume:Relationship Management"
    },
    {
-    "id": "resume:Software Project Management",
-    "label": "Software Project Management",
-    "value": "resume:Software Project Management"
+    "id": "resume:Channel Sales",
+    "label": "Channel Sales",
+    "value": "resume:Channel Sales"
    }
   ],
   "requiredSkills": [
    {
-    "id": "resume:Project and Program Management",
-    "label": "Project and Program Management",
-    "value": "resume:Project and Program Management"
+    "id": "resume:Channel Program Management",
+    "label": "Channel Program Management",
+    "value": "resume:Channel Program Management"
+   },
+   {
+    "id": "resume:Conversational AI",
+    "label": "Conversational AI",
+    "value": "resume:Conversational AI"
+   },
+   {
+    "id": "resume:Strategic Partnerships",
+    "label": "Strategic Partnerships",
+    "value": "resume:Strategic Partnerships"
+   }
+  ],
+  "preferredSkills": [
+   {
+    "id": "resume:Relationship Management",
+    "label": "Relationship Management",
+    "value": "resume:Relationship Management"
+   },
+   {
+    "id": "resume:Channel Sales",
+    "label": "Channel Sales",
+    "value": "resume:Channel Sales"
    },
    {
     "id": "resume:Enablement",
@@ -222,36 +249,14 @@
     "value": "resume:Enablement"
    },
    {
-    "id": "resume:Follow through",
-    "label": "Follow through",
-    "value": "resume:Follow through"
-   }
-  ],
-  "preferredSkills": [
-   {
-    "id": "resume:Command of the Message",
-    "label": "Command of the Message",
-    "value": "resume:Command of the Message"
+    "id": "resume:Voter Targeting",
+    "label": "Voter Targeting/Outreach",
+    "value": "resume:Voter Targeting"
    },
    {
-    "id": "resume:Software Project Management",
-    "label": "Software Project Management",
-    "value": "resume:Software Project Management"
-   },
-   {
-    "id": "resume:Prioritization Skills",
-    "label": "Prioritization Skills",
-    "value": "resume:Prioritization Skills"
-   },
-   {
-    "id": "resume:Knowledge Management",
-    "label": "Knowledge Management",
-    "value": "resume:Knowledge Management"
-   },
-   {
-    "id": "resume:MEDDIC",
-    "label": "MEDDIC",
-    "value": "resume:MEDDIC"
+    "id": "resume:Fraud",
+    "label": "Fraud",
+    "value": "resume:Fraud"
    }
   ],
   "manager": false,
@@ -259,26 +264,20 @@
   "contractor": false,
   "considerLevels": [
    [
+    3,
+    4
+   ],
+   [
     5,
     6
    ]
   ],
-  "minYearsExp": 7,
+  "minYearsExp": 5,
   "regions": [
-   {
-    "id": "Northeast",
-    "label": "Northeast",
-    "value": "Northeast"
-   },
    {
     "id": "North America",
     "label": "North America",
     "value": "North America"
-   },
-   {
-    "id": "East Coast",
-    "label": "East Coast",
-    "value": "East Coast"
    }
   ],
   "stages": [
@@ -286,33 +285,22 @@
     "id": "100-1000 employees",
     "label": "100-1000 employees",
     "value": "100-1000 employees"
-   },
-   {
-    "id": "Growth",
-    "label": "Growth",
-    "value": "Growth"
    }
   ],
-  "fundingLV": "{'id': 'Growth', 'label': 'Growth', 'value': 'Growth'}",
   "markets": [
    {
-    "id": "Developer Tools",
-    "label": "Developer Tools",
-    "value": "Developer Tools"
-   },
-   {
-    "id": "Security",
-    "label": "Security",
-    "value": "Security"
+    "id": "Computer & Network Security",
+    "label": "Computer & Network Security",
+    "value": "Computer & Network Security"
    }
   ],
-  "timeStamp": "2026-12-04T03:47:39Z",
-  "title": "Revenue Enablement Manager",
-  "url": "https://job-boards.greenhouse.io/tines/jobs/6278185004",
-  "jobId": "6278185004",
-  "remote": false,
-  "hybrid": true,
-  "scores": "{'score': 1001.1805388031547, 'matchScore': 0, 'ageScore': 0.9805388031547068, 'richnessScore': 2}",
+  "timeStamp": "2026-12-04T16:44:22Z",
+  "title": "Partner Alliance Manager",
+  "url": "https://job-boards.greenhouse.io/pindropsecurity/jobs/8447465",
+  "jobId": "8447465",
+  "remote": true,
+  "hybrid": false,
+  "scores": "{'score': 1001.1910008427342, 'matchScore': 0, 'ageScore': 0.9910008427341821, 'richnessScore': 2}",
   "atsJobs": [],
   "matchingTalent": "{'count': 0, 'matches': []}",
   "jobSeniorities": [

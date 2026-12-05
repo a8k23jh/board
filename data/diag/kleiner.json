@@ -1,6 +1,6 @@
 {
  "board": "kleiner",
- "run": "2026-12-04T19:18:13Z",
+ "run": "2026-12-05T01:55:58Z",
  "homepage": {
   "status": 200,
   "bytes": 19528
@@ -37,12 +37,12 @@
    "slug": "kleiner-perkins",
    "csrf_header": "x-csrf-token",
    "status": 200,
-   "body_head": "{\"version\":{\"client\":{\"git\":\"582237bdb21f0f11b7318c1015566e8497259680\",\"date\":\"2026-12-03T23:13:43.641Z\"},\"server\":{\"git\":\"582237bdb21f0f11b7318c1015566e8497259680\",\"date\":\"2026-12-03T23:13:43.641Z\"}}"
+   "body_head": "{\"version\":{\"client\":{\"git\":\"0f982daf55aa31cf93af55fe720162c63006f01b\",\"date\":\"2026-12-05T00:01:46.806Z\"},\"server\":{\"git\":\"0f982daf55aa31cf93af55fe720162c63006f01b\",\"date\":\"2026-12-05T00:01:46.806Z\"}}"
   }
  ],
  "cookies": {
   "session": "eyJmbGFzaC\u2026",
-  "session.sig": "_hM2G0a-_r\u2026",
+  "session.sig": "PX7_4oRIv-\u2026",
   "AWSALBAPP-0": "AAAAAAAAAA\u2026",
   "AWSALBAPP-1": "_remove_",
   "AWSALBAPP-2": "_remove_",
@@ -127,7 +127,7 @@
   ],
   "meta": {
    "size": 100,
-   "sequence": "eyJfaWQiOiAiY2NhODg0YTE4NjhkZTJmZjYyMGQ4YzU3YzUwNDJhMDEiLCAic2NvcmUiOiAxLjA0MzE2NDA1NTgwNjcxM30="
+   "sequence": "eyJfaWQiOiAiMjliYWE3Y2U3YmMzNTQzNGIwZmIwZGIyODc2ZTgwZTYiLCAic2NvcmUiOiAxLjA4NDAzMTM1MTMzMDYzMjh9"
   },
   "job_keys": [
    "applicationWindow",
@@ -144,130 +144,122 @@
    "consultant",
    "contractor",
    "departments",
+   "fundingLV",
    "hybrid",
    "isFeatured",
    "jobFunctions",
    "jobId",
-   "jobSeniorities",
-   "jobSeniorityIds"
+   "jobSeniorities"
   ],
   "job_count": 100
  },
  "sample_job": {
   "applicationWindow": "{'status': 'accepting'}",
-  "applyUrl": "https://settle.applytojob.com/apply/7Ekft3jMUp/Account-Executive",
-  "companyDomain": "settle.com",
-  "companyLogos": "{'manual': {'height': 160, 'src': 'https://dzh2zima160vx.cloudfront.net/logo/8084d3507b9f743131d20f4c9a6e0124_208_160?Expires=1861920000&Signature=l5hVDR2ndhoG0Qk98YWk~iJm3HWi1RBDFjNAPYsDgS2IuQ~h~Qypf",
-  "companyId": "Settle",
-  "companySlug": "settle",
-  "companyName": "Settle",
-  "companyStaffCount": 67,
+  "applyUrl": "https://jobs.lever.co/CesiumAstro/8135d83f-bb50-4b11-807b-bbaf3123bfc8?lever-source%5B%5D=jobs.kleinerperkins.com",
+  "companyDomain": "cesiumastro.com",
+  "companyLogos": "{'manual': {'height': 160, 'src': 'https://dzh2zima160vx.cloudfront.net/logo/98c3070fe0afcf727ee268fe053151b4_320_160?Expires=1861920000&Signature=LJSh3YJOlwyMCD512xfY5~BJahvSYTIiwaNYysNjIuMhVLdBjPgak",
+  "companyId": "CesiumAstro",
+  "companySlug": "cesiumastro",
+  "companyName": "CesiumAstro",
+  "companyStaffCount": 587,
   "considerHosted": false,
-  "departments": [],
+  "departments": [
+   "Engineering"
+  ],
   "jobTypes": [
    {
-    "id": "sales-professional",
-    "label": "Sales Professional",
-    "value": "sales-professional"
-   },
-   {
-    "id": "account-executive",
-    "label": "Account Executive",
-    "value": "account-executive"
-   },
-   {
-    "id": "sales",
-    "label": "Sales",
-    "value": "sales"
+    "id": "hardware-engineer",
+    "label": "Hardware Engineer",
+    "value": "hardware-engineer"
    }
   ],
   "jobFunctions": [
    {
-    "id": "Sales",
-    "label": "Sales",
-    "value": "Sales"
+    "id": "Engineering",
+    "label": "Engineering",
+    "value": "Engineering"
    }
   ],
   "locations": [
-   "United States"
+   "El Segundo, CA"
   ],
   "normalizedLocations": [
    {
-    "id": "United States",
-    "label": "United States",
-    "value": "United States"
+    "id": "El Segundo, California",
+    "label": "El Segundo, California",
+    "value": "El Segundo, California"
    }
   ],
-  "salary": "{'period': {'label': 'Year', 'value': 'year'}, 'minValue': 120000, 'maxValue': 160000, 'currency': {'label': 'USD', 'value': 'USD'}, 'isOriginal': True}",
+  "salary": "{'period': {'label': 'Year', 'value': 'year'}, 'minValue': 165000, 'maxValue': 199000, 'currency': {'label': 'USD', 'value': 'USD'}, 'isOriginal': True}",
   "skills": [
    {
-    "id": "resume:Financial technology",
-    "label": "Financial technology",
-    "value": "resume:Financial technology"
+    "id": "resume:HDL",
+    "label": "HDL",
+    "value": "resume:HDL"
    },
    {
-    "id": "resume:Voter Targeting",
-    "label": "Voter Targeting/Outreach",
-    "value": "resume:Voter Targeting"
+    "id": "resume:Hardware Design",
+    "label": "Hardware Design",
+    "value": "resume:Hardware Design"
    },
    {
-    "id": "resume:Artificial Intelligence",
-    "label": "Artificial Intelligence",
-    "value": "resume:Artificial Intelligence"
+    "id": "resume:Embedded Systems",
+    "label": "Embedded Systems",
+    "value": "resume:Embedded Systems"
    },
    {
-    "id": "resume:B2B",
-    "label": "B2B",
-    "value": "resume:B2B"
+    "id": "resume:Finite Automata",
+    "label": "Finite Automata",
+    "value": "resume:Finite Automata"
    },
    {
-    "id": "resume:Exceeding Quotas",
-    "label": "Exceeding Quotas",
-    "value": "resume:Exceeding Quotas"
+    "id": "resume:Department of State",
+    "label": "Department of State",
+    "value": "resume:Department of State"
    }
   ],
   "requiredSkills": [
    {
-    "id": "resume:Financial technology",
-    "label": "Financial technology",
-    "value": "resume:Financial technology"
+    "id": "resume:HDL",
+    "label": "HDL",
+    "value": "resume:HDL"
    },
    {
-    "id": "resume:Voter Targeting",
-    "label": "Voter Targeting/Outreach",
-    "value": "resume:Voter Targeting"
+    "id": "resume:Hardware Design",
+    "label": "Hardware Design",
+    "value": "resume:Hardware Design"
    },
    {
-    "id": "resume:Artificial Intelligence",
-    "label": "Artificial Intelligence",
-    "value": "resume:Artificial Intelligence"
+    "id": "resume:Embedded Systems",
+    "label": "Embedded Systems",
+    "value": "resume:Embedded Systems"
    }
   ],
   "preferredSkills": [
    {
-    "id": "resume:B2B",
-    "label": "B2B",
-    "value": "resume:B2B"
+    "id": "resume:Finite Automata",
+    "label": "Finite Automata",
+    "value": "resume:Finite Automata"
    },
    {
-    "id": "resume:Exceeding Quotas",
-    "label": "Exceeding Quotas",
-    "value": "resume:Exceeding Quotas"
+    "id": "resume:Department of State",
+    "label": "Department of State",
+    "value": "resume:Department of State"
    },
    {
-    "id": "resume:SaaS",
-    "label": "Software as a Service",
-    "value": "resume:SaaS"
+    "id": "resume:Space Technology",
+    "label": "Space Technology",
+    "value": "resume:Space Technology"
    },
    {
-    "id": "resume:Sales Process",
-    "label": "Sales Process",
-    "value": "resume:Sales Process"
+    "id": "resume:Logic Design",
+    "label": "Logic Design",
+    "value": "resume:Logic Design"
    },
    {
-    "id": "resume:CPG Industry",
-    "label": "CPG Industry",
-    "value": "resume:CPG Industry"
+    "id": "resume:Register Transfer Level",
+    "label": "Register Transfer Level",
+    "value": "resume:Register Transfer Level"
    }
   ],
   "manager": false,
@@ -275,46 +267,73 @@
   "contractor": false,
   "considerLevels": [
    [
-    1,
-    2
+    5,
+    6
    ],
    [
-    3,
-    4
+    7,
+    8
    ]
   ],
-  "minYearsExp": 3,
+  "minYearsExp": 8,
+  "maxYearsExp": 12,
   "regions": [
+   {
+    "id": "West Coast",
+    "label": "West Coast",
+    "value": "West Coast"
+   },
    {
     "id": "North America",
     "label": "North America",
     "value": "North America"
+   },
+   {
+    "id": "Pacific States",
+    "label": "Pacific States",
+    "value": "Pacific States"
    }
   ],
   "stages": [
    {
-    "id": "10-100 employees",
-    "label": "10-100 employees",
-    "value": "10-100 employees"
+    "id": "100-1000 employees",
+    "label": "100-1000 employees",
+    "value": "100-1000 employees"
+   },
+   {
+    "id": "Growth",
+    "label": "Growth",
+    "value": "Growth"
    }
   ],
+  "fundingLV": "{'id': 'Growth', 'label': 'Growth', 'value': 'Growth'}",
   "markets": [
    {
-    "id": "Fintech",
-    "label": "FinTech",
-    "value": "Fintech"
+    "id": "Defense & Space",
+    "label": "Defense & Space",
+    "value": "Defense & Space"
+   },
+   {
+    "id": "Manufacturing",
+    "label": "Manufacturing",
+    "value": "Manufacturing"
    }
   ],
-  "timeStamp": "2026-12-03T23:57:45Z",
-  "title": "Account Executive",
-  "url": "https://settle.applytojob.com/apply/7Ekft3jMUp/Account-Executive",
-  "jobId": "job_20261203184549_HS0OZSOSCSZ1FQ5A",
-  "remote": true,
+  "timeStamp": "2026-12-04T22:34:59Z",
+  "title": "Staff FPGA Engineer",
+  "url": "https://jobs.lever.co/CesiumAstro/8135d83f-bb50-4b11-807b-bbaf3123bfc8",
+  "jobId": "8135d83f-bb50-4b11-807b-bbaf3123bfc8",
+  "remote": false,
   "hybrid": false,
-  "scores": "{'score': 1001.175206633123, 'matchScore': 0, 'ageScore': 0.975206633123071, 'richnessScore': 2}",
+  "scores": "{'score': 1001.1985650912962, 'matchScore': 0, 'ageScore': 0.9985650912962963, 'richnessScore': 2}",
   "atsJobs": [],
   "matchingTalent": "{'count': 0, 'matches': []}",
   "jobSeniorities": [
+   {
+    "id": "senior",
+    "label": "Senior",
+    "value": "senior"
+   },
    {
     "id": "mid",
     "label": "Mid",
@@ -322,6 +341,7 @@
    }
   ],
   "jobSeniorityIds": [
+   "senior",
    "mid"
   ],
   "isFeatured": false
