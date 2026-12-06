@@ -1,6 +1,6 @@
 {
  "board": "sequoia",
- "run": "2026-12-06T10:36:13Z",
+ "run": "2026-12-06T19:23:53Z",
  "homepage": {
   "status": 200,
   "bytes": 20385
@@ -42,7 +42,7 @@
  ],
  "cookies": {
   "session": "eyJmbGFzaC\u2026",
-  "session.sig": "16GHzeiept\u2026",
+  "session.sig": "zIAGaHP_oL\u2026",
   "AWSALBAPP-0": "AAAAAAAAAA\u2026",
   "AWSALBAPP-1": "_remove_",
   "AWSALBAPP-2": "_remove_",
@@ -127,7 +127,7 @@
   ],
   "meta": {
    "size": 100,
-   "sequence": "eyJfaWQiOiAiMGJkZGNjYzg3MzliMDk3ZTQ3NjA0M2MyYzI2NmZjNzkiLCAic2NvcmUiOiAxLjExNDQ0NzQwNzM2MTQ5N30="
+   "sequence": "eyJfaWQiOiAiOWIxZWJiZDNiMTU2MjFlY2U5OGJkNzQ5MzI5YjBjOGIiLCAic2NvcmUiOiAxLjEwMTc3OTE1MDMxNzEyOTd9"
   },
   "job_keys": [
    "applicationWindow",
@@ -168,14 +168,14 @@
   ],
   "jobTypes": [
    {
-    "id": "senior-product-manager",
-    "label": "Senior Product Manager",
-    "value": "senior-product-manager"
-   },
-   {
     "id": "product-manager",
     "label": "Product Manager",
     "value": "product-manager"
+   },
+   {
+    "id": "senior-product-manager",
+    "label": "Senior Product Manager",
+    "value": "senior-product-manager"
    }
   ],
   "jobFunctions": [
@@ -191,32 +191,22 @@
   ],
   "normalizedLocations": [
    {
-    "id": "San Francisco, California",
-    "label": "San Francisco, California",
-    "value": "San Francisco, California"
-   },
-   {
     "id": "United States",
     "label": "United States",
     "value": "United States"
+   },
+   {
+    "id": "San Francisco, California",
+    "label": "San Francisco, California",
+    "value": "San Francisco, California"
    }
   ],
   "salary": "{'period': {'label': 'Year', 'value': 'year'}, 'minValue': 187000, 'maxValue': 220000, 'currency': {'label': 'USD', 'value': 'USD'}, 'isOriginal': True}",
   "skills": [
    {
-    "id": "resume:Maven",
-    "label": "Maven",
-    "value": "resume:Maven"
-   },
-   {
-    "id": "resume:Artificial Intelligence",
-    "label": "Artificial Intelligence",
-    "value": "resume:Artificial Intelligence"
-   },
-   {
-    "id": "resume:Executive Management",
-    "label": "Executive Management",
-    "value": "resume:Executive Management"
+    "id": "resume:Conversion Optimization",
+    "label": "Conversion Optimization",
+    "value": "resume:Conversion Optimization"
    },
    {
     "id": "resume:Onboarding",
@@ -224,21 +214,31 @@
     "value": "resume:Onboarding"
    },
    {
-    "id": "resume:Follow through",
-    "label": "Follow through",
-    "value": "resume:Follow through"
-   }
-  ],
-  "requiredSkills": [
+    "id": "resume:Executive Management",
+    "label": "Executive Management",
+    "value": "resume:Executive Management"
+   },
    {
     "id": "resume:Maven",
     "label": "Maven",
     "value": "resume:Maven"
    },
    {
-    "id": "resume:Artificial Intelligence",
-    "label": "Artificial Intelligence",
-    "value": "resume:Artificial Intelligence"
+    "id": "resume:OKRs",
+    "label": "OKRs",
+    "value": "resume:OKRs"
+   }
+  ],
+  "requiredSkills": [
+   {
+    "id": "resume:Conversion Optimization",
+    "label": "Conversion Optimization",
+    "value": "resume:Conversion Optimization"
+   },
+   {
+    "id": "resume:Onboarding",
+    "label": "Onboarding",
+    "value": "resume:Onboarding"
    },
    {
     "id": "resume:Executive Management",
@@ -248,19 +248,9 @@
   ],
   "preferredSkills": [
    {
-    "id": "resume:Onboarding",
-    "label": "Onboarding",
-    "value": "resume:Onboarding"
-   },
-   {
-    "id": "resume:Follow through",
-    "label": "Follow through",
-    "value": "resume:Follow through"
-   },
-   {
-    "id": "resume:Conversion Optimization",
-    "label": "Conversion Optimization",
-    "value": "resume:Conversion Optimization"
+    "id": "resume:Maven",
+    "label": "Maven",
+    "value": "resume:Maven"
    },
    {
     "id": "resume:OKRs",
@@ -271,6 +261,16 @@
     "id": "resume:Scheduling",
     "label": "Scheduling",
     "value": "resume:Scheduling"
+   },
+   {
+    "id": "resume:Artificial Intelligence",
+    "label": "Artificial Intelligence",
+    "value": "resume:Artificial Intelligence"
+   },
+   {
+    "id": "resume:Follow through",
+    "label": "Follow through",
+    "value": "resume:Follow through"
    }
   ],
   "manager": false,
@@ -288,6 +288,11 @@
   ],
   "regions": [
    {
+    "id": "North America",
+    "label": "North America",
+    "value": "North America"
+   },
+   {
     "id": "Pacific States",
     "label": "Pacific States",
     "value": "Pacific States"
@@ -296,11 +301,6 @@
     "id": "West Coast",
     "label": "West Coast",
     "value": "West Coast"
-   },
-   {
-    "id": "North America",
-    "label": "North America",
-    "value": "North America"
    }
   ],
   "stages": [
@@ -329,7 +329,7 @@
   "jobId": "8973344002",
   "remote": true,
   "hybrid": false,
-  "scores": "{'score': 1001.1738140763858, 'matchScore': 0, 'ageScore': 0.9738140763858024, 'richnessScore': 2}",
+  "scores": "{'score': 1001.1618190310278, 'matchScore': 0, 'ageScore': 0.9618190310277778, 'richnessScore': 2}",
   "atsJobs": [],
   "matchingTalent": "{'count': 0, 'matches': []}",
   "jobSeniorities": [

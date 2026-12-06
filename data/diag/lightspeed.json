@@ -1,6 +1,6 @@
 {
  "board": "lightspeed",
- "run": "2026-12-06T10:36:13Z",
+ "run": "2026-12-06T19:23:53Z",
  "homepage": {
   "status": 200,
   "bytes": 21354
@@ -42,7 +42,7 @@
  ],
  "cookies": {
   "session": "eyJmbGFzaC\u2026",
-  "session.sig": "leTeCovECS\u2026",
+  "session.sig": "I8I7erdFhM\u2026",
   "AWSALBAPP-0": "AAAAAAAAAA\u2026",
   "AWSALBAPP-1": "_remove_",
   "AWSALBAPP-2": "_remove_",
@@ -127,7 +127,7 @@
   ],
   "meta": {
    "size": 100,
-   "sequence": "eyJfaWQiOiAiZjc0MTQyZmNmZGVhMDA3MzliYzdkMWVjNTM3NjFjMjIiLCAic2NvcmUiOiAxLjEzNzI2NjA0MDIzMzQxMDV9"
+   "sequence": "eyJfaWQiOiAiZDBkMzE5NzFjODk1NGNiMTQzMmFiZGU3MzQxZWJkMGIiLCAic2NvcmUiOiAxLjExOTU2MTE5NTM4NzM0NTd9"
   },
   "job_keys": [
    "applicationWindow",
@@ -155,7 +155,7 @@
  },
  "sample_job": {
   "applicationWindow": "{'status': 'accepting'}",
-  "applyUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5318030007?gh_jid=5318030007",
+  "applyUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5318029007?gh_jid=5318029007",
   "companyDomain": "anduril.com",
   "companyLogos": "{'manual': {'height': 160, 'src': 'https://dzh2zima160vx.cloudfront.net/logo/1d88ae975c1da94cefaeb3234d6fb00f_238_160?Expires=1861920000&Signature=nPYp1JlJZNMHspk2VuS1aXOsrIHWSiYZCa1mo5aQgLIbL2xCLdDD0",
   "companyId": "Anduril Industries",
@@ -168,12 +168,18 @@
   ],
   "jobTypes": [
    {
-    "id": "production-manager",
-    "label": "Production Manager",
-    "value": "production-manager"
+    "id": "operations-manager",
+    "label": "Operations Manager",
+    "value": "operations-manager"
    }
   ],
-  "jobFunctions": [],
+  "jobFunctions": [
+   {
+    "id": "Distribution",
+    "label": "Distribution",
+    "value": "Distribution"
+   }
+  ],
   "locations": [
    "Waltham, Massachusetts, United States"
   ],
@@ -187,6 +193,11 @@
   "salary": "{'period': {'label': 'Year', 'value': 'year'}, 'minValue': 167000, 'maxValue': 220000, 'currency': {'label': 'USD', 'value': 'USD'}, 'isOriginal': True}",
   "skills": [
    {
+    "id": "resume:Manufacturing Operations Management",
+    "label": "Manufacturing Operations Management",
+    "value": "resume:Manufacturing Operations Management"
+   },
+   {
     "id": "resume:Written Communication Skills",
     "label": "Written Communication Skills",
     "value": "resume:Written Communication Skills"
@@ -197,23 +208,23 @@
     "value": "resume:Change Management"
    },
    {
+    "id": "resume:Artificial Intelligence",
+    "label": "Artificial Intelligence",
+    "value": "resume:Artificial Intelligence"
+   },
+   {
     "id": "resume:Attention to Detail",
     "label": "Attention to Detail",
     "value": "resume:Attention to Detail"
-   },
-   {
-    "id": "resume:3D",
-    "label": "3D",
-    "value": "resume:3D"
-   },
-   {
-    "id": "resume:Lean Manufacturing",
-    "label": "Lean Manufacturing",
-    "value": "resume:Lean Manufacturing"
    }
   ],
   "requiredSkills": [
    {
+    "id": "resume:Manufacturing Operations Management",
+    "label": "Manufacturing Operations Management",
+    "value": "resume:Manufacturing Operations Management"
+   },
+   {
     "id": "resume:Written Communication Skills",
     "label": "Written Communication Skills",
     "value": "resume:Written Communication Skills"
@@ -222,38 +233,33 @@
     "id": "resume:Change Management",
     "label": "Change Management",
     "value": "resume:Change Management"
+   }
+  ],
+  "preferredSkills": [
+   {
+    "id": "resume:Artificial Intelligence",
+    "label": "Artificial Intelligence",
+    "value": "resume:Artificial Intelligence"
    },
    {
     "id": "resume:Attention to Detail",
     "label": "Attention to Detail",
     "value": "resume:Attention to Detail"
-   }
-  ],
-  "preferredSkills": [
+   },
+   {
+    "id": "resume:Networking",
+    "label": "Networking Technologies",
+    "value": "resume:Networking"
+   },
+   {
+    "id": "resume:Cross-functional Team Leadership",
+    "label": "Cross-functional Team Leadership",
+    "value": "resume:Cross-functional Team Leadership"
+   },
    {
     "id": "resume:3D",
     "label": "3D",
     "value": "resume:3D"
-   },
-   {
-    "id": "resume:Lean Manufacturing",
-    "label": "Lean Manufacturing",
-    "value": "resume:Lean Manufacturing"
-   },
-   {
-    "id": "resume:Equity",
-    "label": "Equity",
-    "value": "resume:Equity"
-   },
-   {
-    "id": "resume:Mentorship",
-    "label": "Mentorship",
-    "value": "resume:Mentorship"
-   },
-   {
-    "id": "resume:Grant Writing",
-    "label": "Grant Writing",
-    "value": "resume:Grant Writing"
    }
   ],
   "manager": false,
@@ -273,14 +279,14 @@
     "value": "Northeast"
    },
    {
-    "id": "East Coast",
-    "label": "East Coast",
-    "value": "East Coast"
-   },
-   {
     "id": "North America",
     "label": "North America",
     "value": "North America"
+   },
+   {
+    "id": "East Coast",
+    "label": "East Coast",
+    "value": "East Coast"
    }
   ],
   "stages": [
@@ -303,16 +309,21 @@
     "value": "Defense & Space"
    }
   ],
-  "timeStamp": "2026-12-05T13:36:39Z",
-  "title": "Senior Production Manager",
-  "url": "https://boards.greenhouse.io/andurilindustries/jobs/5318030007?gh_jid=5318030007",
-  "jobId": "5318030007",
+  "timeStamp": "2026-12-05T13:35:47Z",
+  "title": "Senior Manufacturing Operations Manager",
+  "url": "https://boards.greenhouse.io/andurilindustries/jobs/5318029007?gh_jid=5318029007",
+  "jobId": "5318029007",
   "remote": false,
   "hybrid": false,
-  "scores": "{'score': 1001.1741855855737, 'matchScore': 0, 'ageScore': 0.9741855855736883, 'richnessScore': 2}",
+  "scores": "{'score': 1001.1613487041362, 'matchScore': 0, 'ageScore': 0.9613487041361882, 'richnessScore': 2}",
   "atsJobs": [],
   "matchingTalent": "{'count': 0, 'matches': []}",
   "jobSeniorities": [
+   {
+    "id": "manager",
+    "label": "Manager/Senior Manager",
+    "value": "manager"
+   },
    {
     "id": "senior",
     "label": "Senior",
@@ -320,6 +331,7 @@
    }
   ],
   "jobSeniorityIds": [
+   "manager",
    "senior"
   ],
   "isFeatured": false
