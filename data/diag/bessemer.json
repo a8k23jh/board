@@ -1,6 +1,6 @@
 {
  "board": "bessemer",
- "run": "2026-12-05T19:24:48Z",
+ "run": "2026-12-06T01:47:12Z",
  "homepage": {
   "status": 200,
   "bytes": 21538
@@ -50,7 +50,7 @@
  ],
  "cookies": {
   "session": "eyJmbGFzaC\u2026",
-  "session.sig": "dwVf_XupeU\u2026",
+  "session.sig": "3DFBTo4U6q\u2026",
   "AWSALBAPP-0": "AAAAAAAAAA\u2026",
   "AWSALBAPP-1": "_remove_",
   "AWSALBAPP-2": "_remove_",
@@ -135,7 +135,7 @@
   ],
   "meta": {
    "size": 100,
-   "sequence": "eyJfaWQiOiAiNzc5N2VhZWYzMGRkZTJkN2M3NTkyM2ViZDAwZTc1ZDQiLCAic2NvcmUiOiAxLjEwOTI5NzQ3NDUyMDgzMzN9"
+   "sequence": "eyJfaWQiOiAiZTM3YTU4NDU3MDg3N2QwMjUwNDFjMWEzYmU3MzU2NzkiLCAic2NvcmUiOiAxLjEwMDk5NzYzOTUyMTk5MDd9"
   },
   "job_keys": [
    "applicationWindow",
@@ -176,9 +176,9 @@
   ],
   "jobTypes": [
    {
-    "id": "marketing-product-marketing",
-    "label": "Marketing Product Marketing",
-    "value": "marketing-product-marketing"
+    "id": "people-manager",
+    "label": "People Manager",
+    "value": "people-manager"
    },
    {
     "id": "product-marketing",
@@ -186,9 +186,9 @@
     "value": "product-marketing"
    },
    {
-    "id": "people-manager",
-    "label": "People Manager",
-    "value": "people-manager"
+    "id": "marketing-product-marketing",
+    "label": "Marketing Product Marketing",
+    "value": "marketing-product-marketing"
    }
   ],
   "jobFunctions": [
@@ -204,27 +204,27 @@
   ],
   "normalizedLocations": [
    {
-    "id": "New York, New York",
-    "label": "New York, New York",
-    "value": "New York, New York"
-   },
-   {
     "id": "San Francisco, California",
     "label": "San Francisco, California",
     "value": "San Francisco, California"
+   },
+   {
+    "id": "New York, New York",
+    "label": "New York, New York",
+    "value": "New York, New York"
    }
   ],
   "salary": "{'period': {'label': 'Year', 'value': 'year'}, 'minValue': 320000, 'maxValue': 320000, 'currency': {'label': 'USD', 'value': 'USD'}, 'isOriginal': True}",
   "skills": [
    {
-    "id": "resume:B2B",
-    "label": "B2B",
-    "value": "resume:B2B"
-   },
-   {
     "id": "resume:Product Marketing",
     "label": "Product Marketing",
     "value": "resume:Product Marketing"
+   },
+   {
+    "id": "resume:Research",
+    "label": "Research",
+    "value": "resume:Research"
    },
    {
     "id": "resume:Marketing",
@@ -232,26 +232,26 @@
     "value": "resume:Marketing"
    },
    {
-    "id": "resume:Equity",
-    "label": "Equity",
-    "value": "resume:Equity"
+    "id": "resume:Physics",
+    "label": "Physics",
+    "value": "resume:Physics"
    },
    {
-    "id": "resume:Artificial Intelligence",
-    "label": "Artificial Intelligence",
-    "value": "resume:Artificial Intelligence"
+    "id": "resume:State & Local",
+    "label": "State & Local",
+    "value": "resume:State & Local"
    }
   ],
   "requiredSkills": [
    {
-    "id": "resume:B2B",
-    "label": "B2B",
-    "value": "resume:B2B"
-   },
-   {
     "id": "resume:Product Marketing",
     "label": "Product Marketing",
     "value": "resume:Product Marketing"
+   },
+   {
+    "id": "resume:Research",
+    "label": "Research",
+    "value": "resume:Research"
    },
    {
     "id": "resume:Marketing",
@@ -261,19 +261,19 @@
   ],
   "preferredSkills": [
    {
+    "id": "resume:Physics",
+    "label": "Physics",
+    "value": "resume:Physics"
+   },
+   {
+    "id": "resume:State & Local",
+    "label": "State & Local",
+    "value": "resume:State & Local"
+   },
+   {
     "id": "resume:Equity",
     "label": "Equity",
     "value": "resume:Equity"
-   },
-   {
-    "id": "resume:Artificial Intelligence",
-    "label": "Artificial Intelligence",
-    "value": "resume:Artificial Intelligence"
-   },
-   {
-    "id": "resume:Sales Commission",
-    "label": "Sales Commission",
-    "value": "resume:Sales Commission"
    },
    {
     "id": "resume:Partner Marketing",
@@ -281,9 +281,9 @@
     "value": "resume:Partner Marketing"
    },
    {
-    "id": "resume:State & Local",
-    "label": "State & Local",
-    "value": "resume:State & Local"
+    "id": "resume:B2B",
+    "label": "B2B",
+    "value": "resume:B2B"
    }
   ],
   "manager": true,
@@ -302,9 +302,19 @@
   "minYearsExp": 10,
   "regions": [
    {
-    "id": "East Coast",
-    "label": "East Coast",
-    "value": "East Coast"
+    "id": "Pacific States",
+    "label": "Pacific States",
+    "value": "Pacific States"
+   },
+   {
+    "id": "West Coast",
+    "label": "West Coast",
+    "value": "West Coast"
+   },
+   {
+    "id": "Northeast",
+    "label": "Northeast",
+    "value": "Northeast"
    },
    {
     "id": "Mid Atlantic",
@@ -312,19 +322,9 @@
     "value": "Mid Atlantic"
    },
    {
-    "id": "Pacific States",
-    "label": "Pacific States",
-    "value": "Pacific States"
-   },
-   {
     "id": "North America",
     "label": "North America",
     "value": "North America"
-   },
-   {
-    "id": "Northeast",
-    "label": "Northeast",
-    "value": "Northeast"
    }
   ],
   "stages": [
@@ -358,7 +358,7 @@
   "jobId": "5502425008",
   "remote": false,
   "hybrid": false,
-  "scores": "{'score': 1001.1754613315992, 'matchScore': 0, 'ageScore': 0.9754613315991513, 'richnessScore': 2}",
+  "scores": "{'score': 1001.1673357122894, 'matchScore': 0, 'ageScore': 0.9673357122893519, 'richnessScore': 2}",
   "atsJobs": [],
   "matchingTalent": "{'count': 0, 'matches': []}",
   "jobSeniorities": [
