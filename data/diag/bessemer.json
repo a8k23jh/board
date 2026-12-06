@@ -1,6 +1,6 @@
 {
  "board": "bessemer",
- "run": "2026-12-06T01:47:12Z",
+ "run": "2026-12-06T10:36:13Z",
  "homepage": {
   "status": 200,
   "bytes": 21538
@@ -50,7 +50,7 @@
  ],
  "cookies": {
   "session": "eyJmbGFzaC\u2026",
-  "session.sig": "3DFBTo4U6q\u2026",
+  "session.sig": "PzpyyuO5-I\u2026",
   "AWSALBAPP-0": "AAAAAAAAAA\u2026",
   "AWSALBAPP-1": "_remove_",
   "AWSALBAPP-2": "_remove_",
@@ -135,7 +135,7 @@
   ],
   "meta": {
    "size": 100,
-   "sequence": "eyJfaWQiOiAiZTM3YTU4NDU3MDg3N2QwMjUwNDFjMWEzYmU3MzU2NzkiLCAic2NvcmUiOiAxLjEwMDk5NzYzOTUyMTk5MDd9"
+   "sequence": "eyJfaWQiOiAiZWUzYTVjNjUzZGJjNzcxYTU5MWViODVkNDFhM2Y2NjkiLCAic2NvcmUiOiAxLjA4ODQ3MjU0NTA1MDkyNTh9"
   },
   "job_keys": [
    "applicationWindow",
@@ -176,11 +176,6 @@
   ],
   "jobTypes": [
    {
-    "id": "people-manager",
-    "label": "People Manager",
-    "value": "people-manager"
-   },
-   {
     "id": "product-marketing",
     "label": "Product Marketing",
     "value": "product-marketing"
@@ -189,6 +184,11 @@
     "id": "marketing-product-marketing",
     "label": "Marketing Product Marketing",
     "value": "marketing-product-marketing"
+   },
+   {
+    "id": "people-manager",
+    "label": "People Manager",
+    "value": "people-manager"
    }
   ],
   "jobFunctions": [
@@ -217,16 +217,6 @@
   "salary": "{'period': {'label': 'Year', 'value': 'year'}, 'minValue': 320000, 'maxValue': 320000, 'currency': {'label': 'USD', 'value': 'USD'}, 'isOriginal': True}",
   "skills": [
    {
-    "id": "resume:Product Marketing",
-    "label": "Product Marketing",
-    "value": "resume:Product Marketing"
-   },
-   {
-    "id": "resume:Research",
-    "label": "Research",
-    "value": "resume:Research"
-   },
-   {
     "id": "resume:Marketing",
     "label": "Marketing",
     "value": "resume:Marketing"
@@ -237,38 +227,43 @@
     "value": "resume:Physics"
    },
    {
-    "id": "resume:State & Local",
-    "label": "State & Local",
-    "value": "resume:State & Local"
+    "id": "resume:Product Marketing",
+    "label": "Product Marketing",
+    "value": "resume:Product Marketing"
+   },
+   {
+    "id": "resume:Biology",
+    "label": "Biology",
+    "value": "resume:Biology"
+   },
+   {
+    "id": "resume:Equity",
+    "label": "Equity",
+    "value": "resume:Equity"
    }
   ],
   "requiredSkills": [
    {
-    "id": "resume:Product Marketing",
-    "label": "Product Marketing",
-    "value": "resume:Product Marketing"
-   },
-   {
-    "id": "resume:Research",
-    "label": "Research",
-    "value": "resume:Research"
-   },
-   {
     "id": "resume:Marketing",
     "label": "Marketing",
     "value": "resume:Marketing"
-   }
-  ],
-  "preferredSkills": [
+   },
    {
     "id": "resume:Physics",
     "label": "Physics",
     "value": "resume:Physics"
    },
    {
-    "id": "resume:State & Local",
-    "label": "State & Local",
-    "value": "resume:State & Local"
+    "id": "resume:Product Marketing",
+    "label": "Product Marketing",
+    "value": "resume:Product Marketing"
+   }
+  ],
+  "preferredSkills": [
+   {
+    "id": "resume:Biology",
+    "label": "Biology",
+    "value": "resume:Biology"
    },
    {
     "id": "resume:Equity",
@@ -276,14 +271,19 @@
     "value": "resume:Equity"
    },
    {
-    "id": "resume:Partner Marketing",
-    "label": "Partner Marketing",
-    "value": "resume:Partner Marketing"
-   },
-   {
     "id": "resume:B2B",
     "label": "B2B",
     "value": "resume:B2B"
+   },
+   {
+    "id": "resume:Strategic Partnerships",
+    "label": "Strategic Partnerships",
+    "value": "resume:Strategic Partnerships"
+   },
+   {
+    "id": "resume:Research",
+    "label": "Research",
+    "value": "resume:Research"
    }
   ],
   "manager": true,
@@ -302,9 +302,9 @@
   "minYearsExp": 10,
   "regions": [
    {
-    "id": "Pacific States",
-    "label": "Pacific States",
-    "value": "Pacific States"
+    "id": "East Coast",
+    "label": "East Coast",
+    "value": "East Coast"
    },
    {
     "id": "West Coast",
@@ -312,19 +312,19 @@
     "value": "West Coast"
    },
    {
-    "id": "Northeast",
-    "label": "Northeast",
-    "value": "Northeast"
-   },
-   {
-    "id": "Mid Atlantic",
-    "label": "Mid Atlantic",
-    "value": "Mid Atlantic"
-   },
-   {
     "id": "North America",
     "label": "North America",
     "value": "North America"
+   },
+   {
+    "id": "Pacific States",
+    "label": "Pacific States",
+    "value": "Pacific States"
+   },
+   {
+    "id": "Northeast",
+    "label": "Northeast",
+    "value": "Northeast"
    }
   ],
   "stages": [
@@ -358,7 +358,7 @@
   "jobId": "5502425008",
   "remote": false,
   "hybrid": false,
-  "scores": "{'score': 1001.1673357122894, 'matchScore': 0, 'ageScore': 0.9673357122893519, 'richnessScore': 2}",
+  "scores": "{'score': 1001.1552015926864, 'matchScore': 0, 'ageScore': 0.9552015926863426, 'richnessScore': 2}",
   "atsJobs": [],
   "matchingTalent": "{'count': 0, 'matches': []}",
   "jobSeniorities": [
