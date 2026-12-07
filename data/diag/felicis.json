@@ -1,6 +1,6 @@
 {
  "board": "felicis",
- "run": "2026-12-06T19:23:53Z",
+ "run": "2026-12-07T01:56:34Z",
  "homepage": {
   "status": 200,
   "bytes": 25383
@@ -34,7 +34,7 @@
  ],
  "cookies": {
   "session": "eyJmbGFzaC\u2026",
-  "session.sig": "Kc_U6Tp1gg\u2026",
+  "session.sig": "jBGLQOESh9\u2026",
   "AWSALBAPP-0": "AAAAAAAAAA\u2026",
   "AWSALBAPP-1": "_remove_",
   "AWSALBAPP-2": "_remove_",
@@ -119,7 +119,7 @@
   ],
   "meta": {
    "size": 100,
-   "sequence": "eyJfaWQiOiAiMDAzNzA4ZGMyOGJiZTlhOTAxY2VlMzQzNWZjZjJjNjUiLCAic2NvcmUiOiAxLjA2NDA2MDE3OTcxOTUyMTd9"
+   "sequence": "eyJfaWQiOiAiMDAzNzA4ZGMyOGJiZTlhOTAxY2VlMzQzNWZjZjJjNjUiLCAic2NvcmUiOiAxLjA1NTM2OTg5MDc2OTY3Nn0="
   },
   "job_keys": [
    "applicationWindow",
@@ -147,7 +147,7 @@
  },
  "sample_job": {
   "applicationWindow": "{'status': 'accepting'}",
-  "applyUrl": "https://job-boards.greenhouse.io/flexport/jobs/8449043",
+  "applyUrl": "https://job-boards.greenhouse.io/flexport/jobs/8415577",
   "companyDomain": "flexport.com",
   "companyLogos": "{'manual': {'height': 160, 'src': 'https://dzh2zima160vx.cloudfront.net/logo/963204163cf1c12c9d559f5f59e9c8eb_224_160?Expires=1861920000&Signature=NM6Nr7rLbBQFOk7dzdWVeh8D-P634vODIBuXB~xQ4hsuyqEUajpSf",
   "companyId": "Flexport",
@@ -160,33 +160,43 @@
   ],
   "jobTypes": [
    {
-    "id": "people-manager",
-    "label": "People Manager",
-    "value": "people-manager"
-   },
-   {
     "id": "supervisor",
     "label": "Supervisor",
     "value": "supervisor"
+   },
+   {
+    "id": "people-manager",
+    "label": "People Manager",
+    "value": "people-manager"
    }
   ],
   "jobFunctions": [],
   "locations": [
-   "Los Angeles, California, United States"
+   "Chicago, Illinois, United States"
   ],
   "normalizedLocations": [
    {
-    "id": "Los Angeles, California",
-    "label": "Los Angeles, California",
-    "value": "Los Angeles, California"
+    "id": "Chicago, Illinois",
+    "label": "Chicago, Illinois",
+    "value": "Chicago, Illinois"
    }
   ],
-  "salary": "{'period': {'label': 'Year', 'value': 'year'}, 'minValue': 73600, 'maxValue': 92000, 'currency': {'label': 'USD', 'value': 'USD'}, 'isOriginal': True}",
+  "salary": "{'period': {'label': 'Year', 'value': 'year'}, 'minValue': 70400, 'maxValue': 88000, 'currency': {'label': 'USD', 'value': 'USD'}, 'isOriginal': True}",
   "skills": [
    {
-    "id": "resume:Process Improvement",
-    "label": "Process Improvement",
-    "value": "resume:Process Improvement"
+    "id": "resume:Prioritization Skills",
+    "label": "Prioritization Skills",
+    "value": "resume:Prioritization Skills"
+   },
+   {
+    "id": "resume:Data Privacy",
+    "label": "Data Privacy",
+    "value": "resume:Data Privacy"
+   },
+   {
+    "id": "resume:Artificial Intelligence",
+    "label": "Artificial Intelligence",
+    "value": "resume:Artificial Intelligence"
    },
    {
     "id": "resume:Equity",
@@ -194,63 +204,53 @@
     "value": "resume:Equity"
    },
    {
-    "id": "resume:Air Freight",
-    "label": "Air Freight",
-    "value": "resume:Air Freight"
-   },
-   {
-    "id": "resume:Supply Chain Management",
-    "label": "Supply Chain Management",
-    "value": "resume:Supply Chain Management"
-   },
-   {
-    "id": "resume:Valuation",
-    "label": "Valuation",
-    "value": "resume:Valuation"
+    "id": "resume:CCPA",
+    "label": "CCPA",
+    "value": "resume:CCPA"
    }
   ],
   "requiredSkills": [
    {
-    "id": "resume:Process Improvement",
-    "label": "Process Improvement",
-    "value": "resume:Process Improvement"
+    "id": "resume:Prioritization Skills",
+    "label": "Prioritization Skills",
+    "value": "resume:Prioritization Skills"
    },
+   {
+    "id": "resume:Data Privacy",
+    "label": "Data Privacy",
+    "value": "resume:Data Privacy"
+   },
+   {
+    "id": "resume:Artificial Intelligence",
+    "label": "Artificial Intelligence",
+    "value": "resume:Artificial Intelligence"
+   }
+  ],
+  "preferredSkills": [
    {
     "id": "resume:Equity",
     "label": "Equity",
     "value": "resume:Equity"
    },
    {
-    "id": "resume:Air Freight",
-    "label": "Air Freight",
-    "value": "resume:Air Freight"
-   }
-  ],
-  "preferredSkills": [
+    "id": "resume:CCPA",
+    "label": "CCPA",
+    "value": "resume:CCPA"
+   },
    {
     "id": "resume:Supply Chain Management",
     "label": "Supply Chain Management",
     "value": "resume:Supply Chain Management"
    },
    {
-    "id": "resume:Valuation",
-    "label": "Valuation",
-    "value": "resume:Valuation"
-   },
-   {
-    "id": "resume:Goods",
-    "label": "Goods",
-    "value": "resume:Goods"
+    "id": "resume:Automation Systems",
+    "label": "Automation Systems",
+    "value": "resume:Automation Systems"
    },
    {
     "id": "resume:Privacy",
     "label": "Privacy",
     "value": "resume:Privacy"
-   },
-   {
-    "id": "resume:English",
-    "label": "English",
-    "value": "resume:English"
    }
   ],
   "manager": true,
@@ -266,19 +266,24 @@
   "maxYearsExp": 6,
   "regions": [
    {
+    "id": "Midwest",
+    "label": "Midwest",
+    "value": "Midwest"
+   },
+   {
+    "id": "Rust Belt",
+    "label": "Great Lakes Region",
+    "value": "Rust Belt"
+   },
+   {
+    "id": "Central US",
+    "label": "Central US",
+    "value": "Central US"
+   },
+   {
     "id": "North America",
     "label": "North America",
     "value": "North America"
-   },
-   {
-    "id": "West Coast",
-    "label": "West Coast",
-    "value": "West Coast"
-   },
-   {
-    "id": "Pacific States",
-    "label": "Pacific States",
-    "value": "Pacific States"
    }
   ],
   "stages": [
@@ -306,13 +311,13 @@
     "value": "Logistics and Supply Chain"
    }
   ],
-  "timeStamp": "2026-12-04T21:11:28Z",
+  "timeStamp": "2026-12-04T21:07:17Z",
   "title": "Supervisor, North America Gateway Operations",
-  "url": "https://job-boards.greenhouse.io/flexport/jobs/8449043",
-  "jobId": "8449043",
+  "url": "https://job-boards.greenhouse.io/flexport/jobs/8415577",
+  "jobId": "8415577",
   "remote": false,
   "hybrid": false,
-  "scores": "{'score': 1001.1385056105524, 'matchScore': 0, 'ageScore': 0.9385056105524692, 'richnessScore': 2}",
+  "scores": "{'score': 1001.1305220074911, 'matchScore': 0, 'ageScore': 0.9305220074911266, 'richnessScore': 2}",
   "atsJobs": [],
   "matchingTalent": "{'count': 0, 'matches': []}",
   "jobSeniorities": [
