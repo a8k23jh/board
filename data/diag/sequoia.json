@@ -1,6 +1,6 @@
 {
  "board": "sequoia",
- "run": "2026-12-07T11:47:53Z",
+ "run": "2026-12-08T02:21:00Z",
  "homepage": {
   "status": 200,
   "bytes": 20385
@@ -37,12 +37,12 @@
    "slug": "sequoia-capital",
    "csrf_header": "x-csrf-token",
    "status": 200,
-   "body_head": "{\"version\":{\"client\":{\"git\":\"0f982daf55aa31cf93af55fe720162c63006f01b\",\"date\":\"2026-12-05T00:01:46.806Z\"},\"server\":{\"git\":\"0f982daf55aa31cf93af55fe720162c63006f01b\",\"date\":\"2026-12-05T00:01:46.806Z\"}}"
+   "body_head": "{\"version\":{\"client\":{\"git\":\"b4e34d811083d1fec9d8c0d77ed4bdc8fa8b86b0\",\"date\":\"2026-12-07T19:23:13.250Z\"},\"server\":{\"git\":\"b4e34d811083d1fec9d8c0d77ed4bdc8fa8b86b0\",\"date\":\"2026-12-07T19:23:13.250Z\"}}"
   }
  ],
  "cookies": {
   "session": "eyJmbGFzaC\u2026",
-  "session.sig": "re4FjCxlni\u2026",
+  "session.sig": "tCGG-eI6Ms\u2026",
   "AWSALBAPP-0": "AAAAAAAAAA\u2026",
   "AWSALBAPP-1": "_remove_",
   "AWSALBAPP-2": "_remove_",
@@ -127,7 +127,7 @@
   ],
   "meta": {
    "size": 100,
-   "sequence": "eyJfaWQiOiAiOTNmYTk2MjAyYzU2OGE0ZTliMWJjOTEyNDNjMmI0MjQiLCAic2NvcmUiOiAxLjA4MzE5Mjg2NjgzMDI0Njh9"
+   "sequence": "eyJfaWQiOiAiYjhmYjE2MDI3ZWI5MTc2Y2U1MGMzZjMxMGNhMDMwMjciLCAic2NvcmUiOiAxLjA4NTQyOTA3OTQzNDAyNzh9"
   },
   "job_keys": [
    "applicationWindow",
@@ -144,127 +144,150 @@
    "consultant",
    "contractor",
    "departments",
-   "fundingLV",
    "hybrid",
    "isFeatured",
    "jobFunctions",
    "jobId",
-   "jobSeniorities"
+   "jobSeniorities",
+   "jobSeniorityIds"
   ],
   "job_count": 100
  },
  "sample_job": {
   "applicationWindow": "{'status': 'accepting'}",
-  "applyUrl": "https://jobs.ashbyhq.com/harvey/17c2e1da-6d41-42b8-80c6-3043685209ee?utm_source=jobs.sequoiacap.com",
-  "companyDomain": "harvey.ai",
-  "companyLogos": "{'manual': {'height': 160, 'src': 'https://dzh2zima160vx.cloudfront.net/logo/c2be5d63be7354b540c94eee9efbb0fa_176_160?Expires=1861920000&Signature=gGuMg4b-uxV1b~F2mr~UsVNlbNUHUojHReeO1yQOzw09rnj8QM6i~",
-  "companyId": "Harvey",
-  "companySlug": "harvey",
-  "companyName": "Harvey",
-  "companyStaffCount": 2241,
+  "applyUrl": "https://job-boards.greenhouse.io/reddit/jobs/8411902",
+  "companyDomain": "reddit.com",
+  "companyLogos": "{'manual': {'height': 160, 'src': 'https://dzh2zima160vx.cloudfront.net/logo/6542503e452d62c1c7f3ad69792d85cc_232_160?Expires=1861920000&Signature=feDuh3wrlQse4R1g8WeYTt-KN2lxryJQ7LFmuZm-SzXAvSUdFzRLX",
+  "companyId": "Reddit",
+  "companySlug": "reddit",
+  "companyName": "reddit",
+  "companyStaffCount": 4495,
   "considerHosted": false,
   "departments": [
-   "Security"
+   "Sales"
   ],
   "jobTypes": [
    {
-    "id": "security-professional",
-    "label": "Security Professional",
-    "value": "security-professional"
+    "id": "learning-development",
+    "label": "Learning & Development",
+    "value": "learning-development"
    },
    {
-    "id": "security-engineer",
-    "label": "Security Engineer",
-    "value": "security-engineer"
+    "id": "program-manager",
+    "label": "Program Manager",
+    "value": "program-manager"
    }
   ],
   "jobFunctions": [
    {
-    "id": "Engineering",
-    "label": "Engineering",
-    "value": "Engineering"
+    "id": "Project Management",
+    "label": "Project Management",
+    "value": "Project Management"
+   },
+   {
+    "id": "Education",
+    "label": "Education",
+    "value": "Education"
    }
   ],
   "locations": [
-   "New York, New York, USA"
+   "Chicago, IL",
+   "Los Angeles, CA",
+   "New York City, NY",
+   "San Francisco, CA"
   ],
   "normalizedLocations": [
+   {
+    "id": "Chicago, Illinois",
+    "label": "Chicago, Illinois",
+    "value": "Chicago, Illinois"
+   },
    {
     "id": "New York, New York",
     "label": "New York, New York",
     "value": "New York, New York"
+   },
+   {
+    "id": "Greater Los Angeles Area",
+    "label": "Greater Los Angeles Area",
+    "value": "Greater Los Angeles Area"
+   },
+   {
+    "id": "San Francisco, California",
+    "label": "San Francisco, California",
+    "value": "San Francisco, California"
    }
   ],
-  "salary": "{'period': {'label': 'Year', 'value': 'year'}, 'minValue': 220000, 'maxValue': 330000, 'currency': {'label': 'USD', 'value': 'USD'}, 'isOriginal': True}",
+  "salary": "{'period': {'label': 'Year', 'value': 'year'}, 'minValue': 123200, 'maxValue': 172500, 'currency': {'label': 'USD', 'value': 'USD'}, 'isOriginal': True}",
   "skills": [
    {
-    "id": "resume:Web Application Security",
-    "label": "Application Security",
-    "value": "resume:Web Application Security"
+    "id": "resume:Analytical Skills",
+    "label": "Analytical Skills",
+    "value": "resume:Analytical Skills"
    },
    {
-    "id": "resume:Cross-functional Team Leadership",
-    "label": "Cross-functional Team Leadership",
-    "value": "resume:Cross-functional Team Leadership"
+    "id": "resume:Governance",
+    "label": "Governance",
+    "value": "resume:Governance"
    },
    {
-    "id": "resume:Mentorship",
-    "label": "Mentorship",
-    "value": "resume:Mentorship"
+    "id": "resume:Enablement",
+    "label": "Enablement",
+    "value": "resume:Enablement"
    },
    {
-    "id": "resume:Machine Learning",
-    "label": "Machine Learning",
-    "value": "resume:Machine Learning"
+    "id": "resume:User Interface Design",
+    "label": "User Interface Design",
+    "value": "resume:User Interface Design"
    },
    {
-    "id": "resume:Artificial Intelligence",
-    "label": "Artificial Intelligence",
-    "value": "resume:Artificial Intelligence"
+    "id": "resume:Operational Excellence",
+    "label": "Operational Excellence",
+    "value": "resume:Operational Excellence"
    }
   ],
   "requiredSkills": [
    {
-    "id": "resume:Web Application Security",
-    "label": "Application Security",
-    "value": "resume:Web Application Security"
+    "id": "resume:Analytical Skills",
+    "label": "Analytical Skills",
+    "value": "resume:Analytical Skills"
    },
    {
-    "id": "resume:Cross-functional Team Leadership",
-    "label": "Cross-functional Team Leadership",
-    "value": "resume:Cross-functional Team Leadership"
+    "id": "resume:Governance",
+    "label": "Governance",
+    "value": "resume:Governance"
    },
    {
-    "id": "resume:Mentorship",
-    "label": "Mentorship",
-    "value": "resume:Mentorship"
+    "id": "resume:Enablement",
+    "label": "Enablement",
+    "value": "resume:Enablement"
    }
   ],
   "preferredSkills": [
    {
-    "id": "resume:Machine Learning",
-    "label": "Machine Learning",
-    "value": "resume:Machine Learning"
+    "id": "resume:User Interface Design",
+    "label": "User Interface Design",
+    "value": "resume:User Interface Design"
    },
    {
-    "id": "resume:Artificial Intelligence",
-    "label": "Artificial Intelligence",
-    "value": "resume:Artificial Intelligence"
+    "id": "resume:Operational Excellence",
+    "label": "Operational Excellence",
+    "value": "resume:Operational Excellence"
    },
    {
-    "id": "resume:Product Security",
-    "label": "Product Security",
-    "value": "resume:Product Security"
+    "id": "resume:Product Marketing",
+    "label": "Product Marketing",
+    "value": "resume:Product Marketing"
    },
    {
-    "id": "resume:Professional Services",
-    "label": "Professional Services",
-    "value": "resume:Professional Services"
+    "id": "resume:Attention to Detail",
+    "label": "Attention to Detail",
+    "value": "resume:Attention to Detail"
    },
    {
-    "id": "resume:Prioritization Skills",
-    "label": "Prioritization Skills",
-    "value": "resume:Prioritization Skills"
+    "id": "resume:Automation",
+    "label": "Automation",
+    "value": "resume:Automation"
    }
   ],
   "manager": false,
@@ -272,35 +295,39 @@
   "contractor": false,
   "considerLevels": [
    [
-    5,
-    6
+    3,
+    4
    ],
    [
-    7,
-    8
+    5,
+    6
    ]
   ],
-  "minYearsExp": 8,
   "regions": [
    {
-    "id": "Northeast",
-    "label": "Northeast",
-    "value": "Northeast"
+    "id": "Central US",
+    "label": "Central US",
+    "value": "Central US"
    },
    {
-    "id": "East Coast",
-    "label": "East Coast",
-    "value": "East Coast"
-   },
-   {
-    "id": "North America",
-    "label": "North America",
-    "value": "North America"
+    "id": "Midwest",
+    "label": "Midwest",
+    "value": "Midwest"
    },
    {
     "id": "Mid Atlantic",
     "label": "Mid Atlantic",
     "value": "Mid Atlantic"
+   },
+   {
+    "id": "West Coast",
+    "label": "West Coast",
+    "value": "West Coast"
+   },
+   {
+    "id": "Northeast",
+    "label": "Northeast",
+    "value": "Northeast"
    }
   ],
   "stages": [
@@ -308,51 +335,30 @@
     "id": "1000+ employees",
     "label": "1000+ employees",
     "value": "1000+ employees"
-   },
-   {
-    "id": "Growth",
-    "label": "Growth",
-    "value": "Growth"
    }
   ],
-  "fundingLV": "{'id': 'Growth', 'label': 'Growth', 'value': 'Growth'}",
   "markets": [
    {
-    "id": "AI",
-    "label": "AI",
-    "value": "AI"
+    "id": "Consumer",
+    "label": "Consumer",
+    "value": "Consumer"
    },
    {
-    "id": "Enterprise Software",
-    "label": "Enterprise Software",
-    "value": "Enterprise Software"
-   },
-   {
-    "id": "Legal Services",
-    "label": "Legal Services",
-    "value": "Legal Services"
-   },
-   {
-    "id": "SaaS",
-    "label": "SaaS",
-    "value": "SaaS"
+    "id": "Social Networking",
+    "label": "Social Networking",
+    "value": "Social Networking"
    }
   ],
-  "timeStamp": "2026-12-07T00:00:00Z",
-  "title": "Staff Product Security Engineer",
-  "url": "https://jobs.ashbyhq.com/harvey/17c2e1da-6d41-42b8-80c6-3043685209ee",
-  "jobId": "17c2e1da-6d41-42b8-80c6-3043685209ee",
+  "timeStamp": "2026-12-07T17:51:49Z",
+  "title": "Program Manager, Learning Management Systems (LMS)",
+  "url": "https://job-boards.greenhouse.io/reddit/jobs/8411902",
+  "jobId": "8411902",
   "remote": false,
   "hybrid": false,
-  "scores": "{'score': 1001.1886902246616, 'matchScore': 0, 'ageScore': 0.9886902246616512, 'richnessScore': 2}",
+  "scores": "{'score': 1001.192280232172, 'matchScore': 0, 'ageScore': 0.992280232172068, 'richnessScore': 2}",
   "atsJobs": [],
   "matchingTalent": "{'count': 0, 'matches': []}",
   "jobSeniorities": [
-   {
-    "id": "senior",
-    "label": "Senior",
-    "value": "senior"
-   },
    {
     "id": "mid",
     "label": "Mid",
@@ -360,7 +366,6 @@
    }
   ],
   "jobSeniorityIds": [
-   "senior",
    "mid"
   ],
   "isFeatured": false

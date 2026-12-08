@@ -1,7 +1,6 @@
 {
  "board": "kleiner",
- "run": "2026-12-07T11:47:53Z",
- "first_attempt_error": "HTTPSConnectionPool(host='jobs.kleinerperkins.com', port=443): Max retries exceeded with url: /jobs (Caused by ProtocolError('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'",
+ "run": "2026-12-08T02:21:00Z",
  "homepage": {
   "status": 200,
   "bytes": 19528
@@ -38,12 +37,12 @@
    "slug": "kleiner-perkins",
    "csrf_header": "x-csrf-token",
    "status": 200,
-   "body_head": "{\"version\":{\"client\":{\"git\":\"0f982daf55aa31cf93af55fe720162c63006f01b\",\"date\":\"2026-12-05T00:01:46.806Z\"},\"server\":{\"git\":\"0f982daf55aa31cf93af55fe720162c63006f01b\",\"date\":\"2026-12-05T00:01:46.806Z\"}}"
+   "body_head": "{\"version\":{\"client\":{\"git\":\"b4e34d811083d1fec9d8c0d77ed4bdc8fa8b86b0\",\"date\":\"2026-12-07T19:23:13.250Z\"},\"server\":{\"git\":\"b4e34d811083d1fec9d8c0d77ed4bdc8fa8b86b0\",\"date\":\"2026-12-07T19:23:13.250Z\"}}"
   }
  ],
  "cookies": {
   "session": "eyJmbGFzaC\u2026",
-  "session.sig": "ASpHlmmKxu\u2026",
+  "session.sig": "tyMX3dKbMA\u2026",
   "AWSALBAPP-0": "AAAAAAAAAA\u2026",
   "AWSALBAPP-1": "_remove_",
   "AWSALBAPP-2": "_remove_",
@@ -128,7 +127,7 @@
   ],
   "meta": {
    "size": 100,
-   "sequence": "eyJfaWQiOiAiZjA4NjdjNzlhYWQyN2Q2ODA0OTM2ODkzN2RhZDEwNjYiLCAic2NvcmUiOiAxLjAyMTM5NDYyNzA1NTk0MTN9"
+   "sequence": "eyJfaWQiOiAiMjk1Y2IzMjQxOTczNjBlZDE5ZGI2MWQyN2U5ODIxOTUiLCAic2NvcmUiOiAxLjA1ODQ2NjAzOTMwNTk0MTN9"
   },
   "job_keys": [
    "applicationWindow",
@@ -156,116 +155,111 @@
  },
  "sample_job": {
   "applicationWindow": "{'status': 'accepting'}",
-  "applyUrl": "https://jobs.ashbyhq.com/harvey/17c2e1da-6d41-42b8-80c6-3043685209ee?utm_source=jobs.kleinerperkins.com",
-  "companyDomain": "harvey.ai",
-  "companyLogos": "{'manual': {'height': 160, 'src': 'https://dzh2zima160vx.cloudfront.net/logo/c2be5d63be7354b540c94eee9efbb0fa_176_160?Expires=1861920000&Signature=gGuMg4b-uxV1b~F2mr~UsVNlbNUHUojHReeO1yQOzw09rnj8QM6i~",
-  "companyId": "Harvey",
-  "companySlug": "harvey",
-  "companyName": "Harvey",
-  "companyStaffCount": 2241,
+  "applyUrl": "https://jobs.lever.co/CesiumAstro/6ec3db1a-f8bf-45ca-aaeb-8c602a1b055c?lever-source%5B%5D=jobs.kleinerperkins.com",
+  "companyDomain": "cesiumastro.com",
+  "companyLogos": "{'manual': {'height': 160, 'src': 'https://dzh2zima160vx.cloudfront.net/logo/98c3070fe0afcf727ee268fe053151b4_320_160?Expires=1861920000&Signature=LJSh3YJOlwyMCD512xfY5~BJahvSYTIiwaNYysNjIuMhVLdBjPgak",
+  "companyId": "CesiumAstro",
+  "companySlug": "cesiumastro",
+  "companyName": "CesiumAstro",
+  "companyStaffCount": 587,
   "considerHosted": false,
   "departments": [
-   "Security"
+   "Quality"
   ],
   "jobTypes": [
    {
-    "id": "security-professional",
-    "label": "Security Professional",
-    "value": "security-professional"
-   },
-   {
-    "id": "security-engineer",
-    "label": "Security Engineer",
-    "value": "security-engineer"
+    "id": "technician",
+    "label": "Technician",
+    "value": "technician"
    }
   ],
   "jobFunctions": [
    {
-    "id": "Engineering",
-    "label": "Engineering",
-    "value": "Engineering"
+    "id": "Technician",
+    "label": "Technician",
+    "value": "Technician"
    }
   ],
   "locations": [
-   "New York, New York, USA"
+   "Westminster, CO"
   ],
   "normalizedLocations": [
    {
-    "id": "New York, New York",
-    "label": "New York, New York",
-    "value": "New York, New York"
+    "id": "Westminster, Colorado",
+    "label": "Westminster, Colorado",
+    "value": "Westminster, Colorado"
    }
   ],
-  "salary": "{'period': {'label': 'Year', 'value': 'year'}, 'minValue': 220000, 'maxValue': 330000, 'currency': {'label': 'USD', 'value': 'USD'}, 'isOriginal': True}",
+  "salary": "{'period': {'label': 'Hour', 'value': 'hour'}, 'minValue': 34.39, 'maxValue': 40.64, 'currency': {'label': 'USD', 'value': 'USD'}, 'isOriginal': True}",
   "skills": [
    {
-    "id": "resume:Web Application Security",
-    "label": "Application Security",
-    "value": "resume:Web Application Security"
+    "id": "resume:Quality Control",
+    "label": "Quality Control",
+    "value": "resume:Quality Control"
    },
    {
-    "id": "resume:Cross-functional Team Leadership",
-    "label": "Cross-functional Team Leadership",
-    "value": "resume:Cross-functional Team Leadership"
+    "id": "resume:Department of State",
+    "label": "Department of State",
+    "value": "resume:Department of State"
    },
    {
-    "id": "resume:Mentorship",
-    "label": "Mentorship",
-    "value": "resume:Mentorship"
+    "id": "resume:Finite Automata",
+    "label": "Finite Automata",
+    "value": "resume:Finite Automata"
    },
    {
-    "id": "resume:Machine Learning",
-    "label": "Machine Learning",
-    "value": "resume:Machine Learning"
+    "id": "resume:Aerospace",
+    "label": "Aerospace",
+    "value": "resume:Aerospace"
    },
    {
-    "id": "resume:Artificial Intelligence",
-    "label": "Artificial Intelligence",
-    "value": "resume:Artificial Intelligence"
+    "id": "resume:Troubleshooting",
+    "label": "Troubleshooting",
+    "value": "resume:Troubleshooting"
    }
   ],
   "requiredSkills": [
    {
-    "id": "resume:Web Application Security",
-    "label": "Application Security",
-    "value": "resume:Web Application Security"
+    "id": "resume:Quality Control",
+    "label": "Quality Control",
+    "value": "resume:Quality Control"
    },
    {
-    "id": "resume:Cross-functional Team Leadership",
-    "label": "Cross-functional Team Leadership",
-    "value": "resume:Cross-functional Team Leadership"
+    "id": "resume:Department of State",
+    "label": "Department of State",
+    "value": "resume:Department of State"
    },
    {
-    "id": "resume:Mentorship",
-    "label": "Mentorship",
-    "value": "resume:Mentorship"
+    "id": "resume:Finite Automata",
+    "label": "Finite Automata",
+    "value": "resume:Finite Automata"
    }
   ],
   "preferredSkills": [
    {
-    "id": "resume:Machine Learning",
-    "label": "Machine Learning",
-    "value": "resume:Machine Learning"
+    "id": "resume:Aerospace",
+    "label": "Aerospace",
+    "value": "resume:Aerospace"
    },
    {
-    "id": "resume:Artificial Intelligence",
-    "label": "Artificial Intelligence",
-    "value": "resume:Artificial Intelligence"
+    "id": "resume:Troubleshooting",
+    "label": "Troubleshooting",
+    "value": "resume:Troubleshooting"
    },
    {
-    "id": "resume:Product Security",
-    "label": "Product Security",
-    "value": "resume:Product Security"
+    "id": "resume:Quality Assurance",
+    "label": "Quality Assurance",
+    "value": "resume:Quality Assurance"
    },
    {
-    "id": "resume:Professional Services",
-    "label": "Professional Services",
-    "value": "resume:Professional Services"
+    "id": "resume:Test Equipment",
+    "label": "Test Equipment",
+    "value": "resume:Test Equipment"
    },
    {
-    "id": "resume:Prioritization Skills",
-    "label": "Prioritization Skills",
-    "value": "resume:Prioritization Skills"
+    "id": "resume:Data Collection",
+    "label": "Data Collection",
+    "value": "resume:Data Collection"
    }
   ],
   "manager": false,
@@ -273,42 +267,28 @@
   "contractor": false,
   "considerLevels": [
    [
-    5,
-    6
+    1,
+    2
    ],
    [
-    7,
-    8
+    3,
+    4
    ]
   ],
-  "minYearsExp": 8,
+  "minYearsExp": 3,
+  "maxYearsExp": 5,
   "regions": [
-   {
-    "id": "Northeast",
-    "label": "Northeast",
-    "value": "Northeast"
-   },
-   {
-    "id": "East Coast",
-    "label": "East Coast",
-    "value": "East Coast"
-   },
    {
     "id": "North America",
     "label": "North America",
     "value": "North America"
-   },
-   {
-    "id": "Mid Atlantic",
-    "label": "Mid Atlantic",
-    "value": "Mid Atlantic"
    }
   ],
   "stages": [
    {
-    "id": "1000+ employees",
-    "label": "1000+ employees",
-    "value": "1000+ employees"
+    "id": "100-1000 employees",
+    "label": "100-1000 employees",
+    "value": "100-1000 employees"
    },
    {
     "id": "Growth",
@@ -319,41 +299,26 @@
   "fundingLV": "{'id': 'Growth', 'label': 'Growth', 'value': 'Growth'}",
   "markets": [
    {
-    "id": "AI",
-    "label": "AI",
-    "value": "AI"
+    "id": "Defense & Space",
+    "label": "Defense & Space",
+    "value": "Defense & Space"
    },
    {
-    "id": "Enterprise Software",
-    "label": "Enterprise Software",
-    "value": "Enterprise Software"
-   },
-   {
-    "id": "Legal Services",
-    "label": "Legal Services",
-    "value": "Legal Services"
-   },
-   {
-    "id": "SaaS",
-    "label": "SaaS",
-    "value": "SaaS"
+    "id": "Manufacturing",
+    "label": "Manufacturing",
+    "value": "Manufacturing"
    }
   ],
-  "timeStamp": "2026-12-07T00:00:00Z",
-  "title": "Staff Product Security Engineer",
-  "url": "https://jobs.ashbyhq.com/harvey/17c2e1da-6d41-42b8-80c6-3043685209ee",
-  "jobId": "17c2e1da-6d41-42b8-80c6-3043685209ee",
+  "timeStamp": "2026-12-07T21:25:11Z",
+  "title": "Calibration Technician III",
+  "url": "https://jobs.lever.co/CesiumAstro/6ec3db1a-f8bf-45ca-aaeb-8c602a1b055c",
+  "jobId": "6ec3db1a-f8bf-45ca-aaeb-8c602a1b055c",
   "remote": false,
   "hybrid": false,
-  "scores": "{'score': 1001.1886902246616, 'matchScore': 0, 'ageScore': 0.9886902246616512, 'richnessScore': 2}",
+  "scores": "{'score': 1001.1968964402693, 'matchScore': 0, 'ageScore': 0.9968964402692901, 'richnessScore': 2}",
   "atsJobs": [],
   "matchingTalent": "{'count': 0, 'matches': []}",
   "jobSeniorities": [
-   {
-    "id": "senior",
-    "label": "Senior",
-    "value": "senior"
-   },
    {
     "id": "mid",
     "label": "Mid",
@@ -361,13 +326,11 @@
    }
   ],
   "jobSeniorityIds": [
-   "senior",
    "mid"
   ],
   "isFeatured": false
  },
  "search_mode": {
   "variant": "cursor:meta.sequence"
- },
- "succeeded_on_retry": true
+ }
 }
