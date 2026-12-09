@@ -1,6 +1,6 @@
 {
  "board": "lightspeed",
- "run": "2026-12-09T00:51:06Z",
+ "run": "2026-12-09T12:57:28Z",
  "homepage": {
   "status": 200,
   "bytes": 21354
@@ -42,7 +42,7 @@
  ],
  "cookies": {
   "session": "eyJmbGFzaC\u2026",
-  "session.sig": "LJAGgRM8K1\u2026",
+  "session.sig": "MB1JgFAtpN\u2026",
   "AWSALBAPP-0": "AAAAAAAAAA\u2026",
   "AWSALBAPP-1": "_remove_",
   "AWSALBAPP-2": "_remove_",
@@ -127,7 +127,7 @@
   ],
   "meta": {
    "size": 100,
-   "sequence": "eyJfaWQiOiAiNGZiZTgwNjhkNDViZGUzZTNjMzdjNzNjNjYxZTQ1NTIiLCAic2NvcmUiOiAxLjE1MDMzMzEwMzAxNzM2MTF9"
+   "sequence": "eyJfaWQiOiAiODMwM2Q4MWQ0OTc0ZDVkYjI5ODA1ZjRiYTU5OThmNGMiLCAic2NvcmUiOiAxLjE0NjMwMjkzMzA1NzA5ODh9"
   },
   "job_keys": [
    "applicationWindow",
@@ -138,203 +138,171 @@
    "companyLogos",
    "companyName",
    "companySlug",
-   "companyStaffCount",
    "considerHosted",
    "considerLevels",
    "consultant",
    "contractor",
    "departments",
-   "fundingLV",
    "hybrid",
    "isFeatured",
    "jobFunctions",
    "jobId",
-   "jobSeniorities"
+   "jobSeniorities",
+   "jobSeniorityIds",
+   "jobTypes"
   ],
   "job_count": 100
  },
  "sample_job": {
   "applicationWindow": "{'status': 'accepting'}",
-  "applyUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5307344007?gh_jid=5307344007",
-  "companyDomain": "anduril.com",
-  "companyLogos": "{'manual': {'height': 160, 'src': 'https://dzh2zima160vx.cloudfront.net/logo/1d88ae975c1da94cefaeb3234d6fb00f_238_160?Expires=1861920000&Signature=nPYp1JlJZNMHspk2VuS1aXOsrIHWSiYZCa1mo5aQgLIbL2xCLdDD0",
-  "companyId": "Anduril Industries",
-  "companySlug": "anduril-industries",
-  "companyName": "Anduril Industries",
-  "companyStaffCount": 10148,
+  "applyUrl": "https://unirewards.keka.com/careers/jobdetails/1187",
+  "companyDomain": "uni.club",
+  "companyLogos": "{'manual': {'height': 160, 'src': 'https://dzh2zima160vx.cloudfront.net/logo/99dbea94e1dcfcf4802a12bf56506a75_128_160?Expires=1861920000&Signature=SV1DJaXlpaLw6N3vva3GvFoCPcsIph8U0CvuN0gVuBP7gtw8Js8AD",
+  "companyId": "Uni Club",
+  "companySlug": "uni-club",
+  "companyName": "Uni Club",
   "considerHosted": false,
   "departments": [
-   "Hardware Operations : Supply Chain : Warehousing & Transportation"
+   "Program"
   ],
   "jobTypes": [
    {
-    "id": "people-manager",
-    "label": "People Manager",
-    "value": "people-manager"
-   },
-   {
-    "id": "inventory-specialist",
-    "label": "Inventory Specialist",
-    "value": "inventory-specialist"
+    "id": "program-manager",
+    "label": "Program Manager",
+    "value": "program-manager"
    }
   ],
-  "jobFunctions": [],
+  "jobFunctions": [
+   {
+    "id": "Project Management",
+    "label": "Project Management",
+    "value": "Project Management"
+   }
+  ],
   "locations": [
-   "Ashville, Ohio, United States"
+   "Bengaluru, KA, India"
   ],
   "normalizedLocations": [
    {
-    "id": "Ohio",
-    "label": "Ohio",
-    "value": "Ohio"
+    "id": "Bengaluru Area, India",
+    "label": "Bangalore",
+    "value": "Bengaluru Area, India"
    }
   ],
-  "salary": "{'period': {'label': 'Year', 'value': 'year'}, 'minValue': 82000, 'maxValue': 108000, 'currency': {'label': 'USD', 'value': 'USD'}, 'isOriginal': True}",
+  "salary": "{'period': {'label': 'Year', 'value': 'year'}, 'minValue': 30, 'maxValue': 38, 'currency': {'label': 'INR', 'value': 'INR'}, 'isOriginal': True}",
   "skills": [
    {
-    "id": "resume:Root Cause Analysis",
-    "label": "Root Cause Analysis",
-    "value": "resume:Root Cause Analysis"
+    "id": "resume:KPI Dashboards",
+    "label": "KPI Dashboards",
+    "value": "resume:KPI Dashboards"
    },
    {
-    "id": "resume:Team Leadership",
-    "label": "Team Leadership",
-    "value": "resume:Team Leadership"
+    "id": "resume:Zepto",
+    "label": "Zepto",
+    "value": "resume:Zepto"
    },
    {
-    "id": "resume:Power BI",
-    "label": "Power BI",
-    "value": "resume:Power BI"
+    "id": "resume:Data Driven",
+    "label": "Data Driven",
+    "value": "resume:Data Driven"
    },
    {
-    "id": "resume:Cross-functional Team Leadership",
-    "label": "Cross-functional Team Leadership",
-    "value": "resume:Cross-functional Team Leadership"
+    "id": "resume:Product Operations",
+    "label": "Product Operations",
+    "value": "resume:Product Operations"
    },
    {
-    "id": "resume:Business Intelligence Tools",
-    "label": "Business Intelligence Tools",
-    "value": "resume:Business Intelligence Tools"
+    "id": "resume:Strategic Alliances",
+    "label": "Strategic Alliances",
+    "value": "resume:Strategic Alliances"
    }
   ],
   "requiredSkills": [
    {
-    "id": "resume:Root Cause Analysis",
-    "label": "Root Cause Analysis",
-    "value": "resume:Root Cause Analysis"
+    "id": "resume:KPI Dashboards",
+    "label": "KPI Dashboards",
+    "value": "resume:KPI Dashboards"
    },
    {
-    "id": "resume:Team Leadership",
-    "label": "Team Leadership",
-    "value": "resume:Team Leadership"
+    "id": "resume:Zepto",
+    "label": "Zepto",
+    "value": "resume:Zepto"
    },
    {
-    "id": "resume:Power BI",
-    "label": "Power BI",
-    "value": "resume:Power BI"
+    "id": "resume:Data Driven",
+    "label": "Data Driven",
+    "value": "resume:Data Driven"
    }
   ],
   "preferredSkills": [
    {
-    "id": "resume:Cross-functional Team Leadership",
-    "label": "Cross-functional Team Leadership",
-    "value": "resume:Cross-functional Team Leadership"
+    "id": "resume:Product Operations",
+    "label": "Product Operations",
+    "value": "resume:Product Operations"
    },
    {
-    "id": "resume:Business Intelligence Tools",
-    "label": "Business Intelligence Tools",
-    "value": "resume:Business Intelligence Tools"
+    "id": "resume:Strategic Alliances",
+    "label": "Strategic Alliances",
+    "value": "resume:Strategic Alliances"
    },
    {
-    "id": "resume:Aerospace",
-    "label": "Aerospace",
-    "value": "resume:Aerospace"
+    "id": "resume:Program Management",
+    "label": "Program Management",
+    "value": "resume:Program Management"
    },
    {
-    "id": "resume:Analytics",
-    "label": "Analytics",
-    "value": "resume:Analytics"
-   },
-   {
-    "id": "resume:NetSuite",
-    "label": "NetSuite",
-    "value": "resume:NetSuite"
+    "id": "resume:Strategic Partnerships",
+    "label": "Strategic Partnerships",
+    "value": "resume:Strategic Partnerships"
    }
   ],
-  "manager": true,
+  "manager": false,
   "consultant": false,
   "contractor": false,
   "considerLevels": [
    [
-    3,
-    4
+    1,
+    2
    ],
    [
-    5,
-    6
+    3,
+    4
    ]
   ],
-  "minYearsExp": 5,
+  "minYearsExp": 2,
   "regions": [
    {
-    "id": "North America",
-    "label": "North America",
-    "value": "North America"
-   },
-   {
-    "id": "Rust Belt",
-    "label": "Great Lakes Region",
-    "value": "Rust Belt"
-   },
-   {
-    "id": "Central US",
-    "label": "Central US",
-    "value": "Central US"
-   },
-   {
-    "id": "Midwest",
-    "label": "Midwest",
-    "value": "Midwest"
+    "id": "Asia Pacific",
+    "label": "Asia Pacific",
+    "value": "Asia Pacific"
    }
   ],
-  "stages": [
-   {
-    "id": "1000+ employees",
-    "label": "1000+ employees",
-    "value": "1000+ employees"
-   },
-   {
-    "id": "Growth",
-    "label": "Growth",
-    "value": "Growth"
-   }
-  ],
-  "fundingLV": "{'id': 'Growth', 'label': 'Growth', 'value': 'Growth'}",
-  "markets": [
-   {
-    "id": "Defense & Space",
-    "label": "Defense & Space",
-    "value": "Defense & Space"
-   }
-  ],
-  "timeStamp": "2026-12-08T09:50:12Z",
-  "title": "Manager, Inventory Control and Integrity",
-  "url": "https://boards.greenhouse.io/andurilindustries/jobs/5307344007?gh_jid=5307344007",
-  "jobId": "5307344007",
+  "stages": [],
+  "markets": [],
+  "timeStamp": "2026-12-09T08:56:31Z",
+  "title": "Program Manager - 2",
+  "url": "https://unirewards.keka.com/careers/jobdetails/1187",
+  "jobId": "1187",
   "remote": false,
   "hybrid": false,
-  "scores": "{'score': 1001.1809000510398, 'matchScore': 0, 'ageScore': 0.9809000510397377, 'richnessScore': 2}",
+  "scores": "{'score': 1001.1967808661864, 'matchScore': 0, 'ageScore': 0.9967808661863425, 'richnessScore': 2}",
   "atsJobs": [],
   "matchingTalent": "{'count': 0, 'matches': []}",
   "jobSeniorities": [
    {
-    "id": "manager",
-    "label": "Manager/Senior Manager",
-    "value": "manager"
+    "id": "mid",
+    "label": "Mid",
+    "value": "mid"
+   },
+   {
+    "id": "junior",
+    "label": "Junior",
+    "value": "junior"
    }
   ],
   "jobSeniorityIds": [
-   "manager"
+   "mid",
+   "junior"
   ],
   "isFeatured": false
  },
