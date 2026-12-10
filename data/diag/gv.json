@@ -1,9 +1,9 @@
 {
  "board": "gv",
- "run": "2026-12-09T12:57:28Z",
+ "run": "2026-12-10T04:19:47Z",
  "homepage": {
   "status": 200,
-  "bytes": 26319
+  "bytes": 26344
  },
  "slugs_tried": [
   "gv",
@@ -29,12 +29,12 @@
    "slug": "gv",
    "csrf_header": "x-csrf-token",
    "status": 200,
-   "body_head": "{\"version\":{\"client\":{\"git\":\"33fabf2dc1852500116c5277679920f759a1f536\",\"date\":\"2026-12-08T23:53:49.306Z\"},\"server\":{\"git\":\"33fabf2dc1852500116c5277679920f759a1f536\",\"date\":\"2026-12-08T23:53:49.306Z\"}}"
+   "body_head": "{\"version\":{\"client\":{\"git\":\"e33f709195efea1db93f461ce3940819e71d6009\",\"date\":\"2026-12-09T22:31:07.576Z\"},\"server\":{\"git\":\"e33f709195efea1db93f461ce3940819e71d6009\",\"date\":\"2026-12-09T22:31:07.576Z\"}}"
   }
  ],
  "cookies": {
   "session": "eyJmbGFzaC\u2026",
-  "session.sig": "8a7GOny211\u2026",
+  "session.sig": "hkg3kP2msF\u2026",
   "AWSALBAPP-0": "AAAAAAAAAA\u2026",
   "AWSALBAPP-1": "_remove_",
   "AWSALBAPP-2": "_remove_",
@@ -74,37 +74,37 @@
   {
    "variant": "query.searchQuery+promote",
    "jobs": 100,
-   "kw_hit_rate": 0.0
+   "kw_hit_rate": 0.01
   },
   {
    "variant": "query.searchQuery",
    "jobs": 100,
-   "kw_hit_rate": 0.0
+   "kw_hit_rate": 0.01
   },
   {
    "variant": "query.search",
    "jobs": 100,
-   "kw_hit_rate": 0.0
+   "kw_hit_rate": 0.01
   },
   {
    "variant": "query.text",
    "jobs": 100,
-   "kw_hit_rate": 0.0
+   "kw_hit_rate": 0.01
   },
   {
    "variant": "query.q",
    "jobs": 100,
-   "kw_hit_rate": 0.0
+   "kw_hit_rate": 0.01
   },
   {
    "variant": "top.searchQuery",
    "jobs": 100,
-   "kw_hit_rate": 0.0
+   "kw_hit_rate": 0.01
   },
   {
    "variant": "query.keywords",
    "jobs": 100,
-   "kw_hit_rate": 0.0
+   "kw_hit_rate": 0.01
   }
  ],
  "response_shape": {
@@ -119,7 +119,7 @@
   ],
   "meta": {
    "size": 100,
-   "sequence": "eyJfaWQiOiAiOTVkZDIzMjQzNzhjMzMxMTA1ODQ5Y2IwM2QxNDdjN2QiLCAic2NvcmUiOiAxLjA4NDA0MTU1ODA2ODI4N30="
+   "sequence": "eyJfaWQiOiAiNTMwMDZkZTM5YjAyMGE2OGE5NjY5ZmFmY2EzNTQ5NTgiLCAic2NvcmUiOiAxLjExODk1MzU1NDgyNzU0NjJ9"
   },
   "job_keys": [
    "applicationWindow",
@@ -136,128 +136,110 @@
    "consultant",
    "contractor",
    "departments",
-   "fundingLV",
    "hybrid",
    "isFeatured",
    "jobFunctions",
    "jobId",
-   "jobSeniorities"
+   "jobSeniorities",
+   "jobSeniorityIds"
   ],
   "job_count": 100
  },
  "sample_job": {
   "applicationWindow": "{'status': 'accepting'}",
-  "applyUrl": "https://job-boards.greenhouse.io/flexport/jobs/8457943",
-  "companyDomain": "flexport.com",
-  "companyLogos": "{'manual': {'height': 160, 'src': 'https://dzh2zima160vx.cloudfront.net/logo/963204163cf1c12c9d559f5f59e9c8eb_224_160?Expires=1861920000&Signature=NM6Nr7rLbBQFOk7dzdWVeh8D-P634vODIBuXB~xQ4hsuyqEUajpSf",
-  "companyId": "Flexport",
-  "companySlug": "flexport",
-  "companyName": "Flexport",
-  "companyStaffCount": 3055,
+  "applyUrl": "https://jobs.lever.co/grailbio/e633a8f9-3935-4c04-8f10-ca57bedc4f2b?lever-source%5B%5D=jobs.gv.com",
+  "companyDomain": "grail.com",
+  "companyLogos": "{'manual': {'height': 160, 'src': 'https://dzh2zima160vx.cloudfront.net/logo/0575d317c21657d9520701f38a7b1553_201_160?Expires=1861920000&Signature=PlCGJ6A0jzGvFowrlqGk-edrJ8VOxcf9r6dOeiwyHxqK9kRUKrDEb",
+  "companyId": "Grail",
+  "companySlug": "grail",
+  "companyName": "Grail",
+  "companyStaffCount": 1077,
   "considerHosted": false,
   "departments": [
-   "Legal & Compliance"
+   "General & Administration"
   ],
-  "jobTypes": [
-   {
-    "id": "legal-counsel",
-    "label": "Legal Counsel",
-    "value": "legal-counsel"
-   }
-  ],
-  "jobFunctions": [
-   {
-    "id": "Legal",
-    "label": "Legal",
-    "value": "Legal"
-   }
-  ],
+  "jobTypes": [],
+  "jobFunctions": [],
   "locations": [
-   "Bellevue, Washington, United States",
-   "New York City, New York, United States"
+   "Durham, NC"
   ],
   "normalizedLocations": [
    {
-    "id": "Bellevue, Washington",
-    "label": "Bellevue, Washington",
-    "value": "Bellevue, Washington"
-   },
-   {
-    "id": "New York, New York",
-    "label": "New York, New York",
-    "value": "New York, New York"
+    "id": "Durham, North Carolina",
+    "label": "Durham, North Carolina",
+    "value": "Durham, North Carolina"
    }
   ],
-  "salary": "{'period': {'label': 'Year', 'value': 'year'}, 'minValue': 175680, 'maxValue': 241560, 'currency': {'label': 'USD', 'value': 'USD'}, 'isOriginal': True}",
+  "salary": "{'period': {'label': 'Year', 'value': 'year'}, 'minValue': 59000, 'maxValue': 69000, 'currency': {'label': 'USD', 'value': 'USD'}, 'isOriginal': True}",
   "skills": [
    {
-    "id": "resume:Data Privacy",
-    "label": "Data Privacy",
-    "value": "resume:Data Privacy"
+    "id": "resume:Payment Systems",
+    "label": "Payment Systems",
+    "value": "resume:Payment Systems"
    },
    {
-    "id": "resume:HR Compliance",
-    "label": "HR Compliance",
-    "value": "resume:HR Compliance"
+    "id": "resume:Google Sheets",
+    "label": "Google Sheets",
+    "value": "resume:Google Sheets"
    },
    {
-    "id": "resume:Budgeting",
-    "label": "Budgeting",
-    "value": "resume:Budgeting"
+    "id": "resume:Partner Management",
+    "label": "Partner Management",
+    "value": "resume:Partner Management"
    },
    {
-    "id": "resume:Omnichannel",
-    "label": "Omnichannel",
-    "value": "resume:Omnichannel"
+    "id": "resume:Decision-Making",
+    "label": "Decision-Making",
+    "value": "resume:Decision-Making"
    },
    {
-    "id": "resume:Executive Management",
-    "label": "Executive Management",
-    "value": "resume:Executive Management"
+    "id": "resume:Front-end Development",
+    "label": "Frontend Web Development",
+    "value": "resume:Front-end Development"
    }
   ],
   "requiredSkills": [
    {
-    "id": "resume:Data Privacy",
-    "label": "Data Privacy",
-    "value": "resume:Data Privacy"
+    "id": "resume:Payment Systems",
+    "label": "Payment Systems",
+    "value": "resume:Payment Systems"
    },
    {
-    "id": "resume:HR Compliance",
-    "label": "HR Compliance",
-    "value": "resume:HR Compliance"
+    "id": "resume:Google Sheets",
+    "label": "Google Sheets",
+    "value": "resume:Google Sheets"
    },
    {
-    "id": "resume:Budgeting",
-    "label": "Budgeting",
-    "value": "resume:Budgeting"
+    "id": "resume:Partner Management",
+    "label": "Partner Management",
+    "value": "resume:Partner Management"
    }
   ],
   "preferredSkills": [
    {
-    "id": "resume:Omnichannel",
-    "label": "Omnichannel",
-    "value": "resume:Omnichannel"
+    "id": "resume:Decision-Making",
+    "label": "Decision-Making",
+    "value": "resume:Decision-Making"
    },
    {
-    "id": "resume:Executive Management",
-    "label": "Executive Management",
-    "value": "resume:Executive Management"
+    "id": "resume:Front-end Development",
+    "label": "Frontend Web Development",
+    "value": "resume:Front-end Development"
    },
    {
-    "id": "resume:Litigation",
-    "label": "Litigation",
-    "value": "resume:Litigation"
+    "id": "resume:Voter Targeting",
+    "label": "Voter Targeting/Outreach",
+    "value": "resume:Voter Targeting"
    },
    {
-    "id": "resume:Risk Management",
-    "label": "Risk Management",
-    "value": "resume:Risk Management"
+    "id": "resume:Finance",
+    "label": "Finance",
+    "value": "resume:Finance"
    },
    {
-    "id": "resume:Data Protection",
-    "label": "Data Protection",
-    "value": "resume:Data Protection"
+    "id": "resume:Driving Results",
+    "label": "Driving Results",
+    "value": "resume:Driving Results"
    }
   ],
   "manager": false,
@@ -265,40 +247,25 @@
   "contractor": false,
   "considerLevels": [
    [
-    3,
-    4
+    1,
+    2
    ],
    [
-    5,
-    6
+    3,
+    4
    ]
   ],
-  "minYearsExp": 5,
+  "minYearsExp": 2,
   "regions": [
    {
-    "id": "West Coast",
-    "label": "West Coast",
-    "value": "West Coast"
+    "id": "South Atlantic",
+    "label": "South Atlantic",
+    "value": "South Atlantic"
    },
    {
-    "id": "Pacific States",
-    "label": "Pacific States",
-    "value": "Pacific States"
-   },
-   {
-    "id": "Northeast",
-    "label": "Northeast",
-    "value": "Northeast"
-   },
-   {
-    "id": "Northwest",
-    "label": "Northwest",
-    "value": "Northwest"
-   },
-   {
-    "id": "East Coast",
-    "label": "East Coast",
-    "value": "East Coast"
+    "id": "North America",
+    "label": "North America",
+    "value": "North America"
    }
   ],
   "stages": [
@@ -306,33 +273,22 @@
     "id": "1000+ employees",
     "label": "1000+ employees",
     "value": "1000+ employees"
-   },
-   {
-    "id": "Growth",
-    "label": "Growth",
-    "value": "Growth"
    }
   ],
-  "fundingLV": "{'id': 'Growth', 'label': 'Growth', 'value': 'Growth'}",
   "markets": [
    {
-    "id": "Enterprise Software",
-    "label": "Enterprise Software",
-    "value": "Enterprise Software"
-   },
-   {
-    "id": "Logistics and Supply Chain",
-    "label": "Logistics and Supply Chain",
-    "value": "Logistics and Supply Chain"
+    "id": "Biotech/Pharma",
+    "label": "Biotech/Pharma",
+    "value": "Biotech/Pharma"
    }
   ],
-  "timeStamp": "2026-12-08T23:25:33Z",
-  "title": "Employment Counsel",
-  "url": "https://job-boards.greenhouse.io/flexport/jobs/8457943",
-  "jobId": "8457943",
+  "timeStamp": "2026-12-09T20:21:38Z",
+  "title": "Insurance Benefits Specialist #5054",
+  "url": "https://jobs.lever.co/grailbio/e633a8f9-3935-4c04-8f10-ca57bedc4f2b",
+  "jobId": "e633a8f9-3935-4c04-8f10-ca57bedc4f2b",
   "remote": false,
   "hybrid": false,
-  "scores": "{'score': 1001.183632215405, 'matchScore': 0, 'ageScore': 0.9836322154050926, 'richnessScore': 2}",
+  "scores": "{'score': 1001.1954892358148, 'matchScore': 0, 'ageScore': 0.9954892358148149, 'richnessScore': 2}",
   "atsJobs": [],
   "matchingTalent": "{'count': 0, 'matches': []}",
   "jobSeniorities": [
