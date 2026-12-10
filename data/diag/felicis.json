@@ -1,6 +1,6 @@
 {
  "board": "felicis",
- "run": "2026-12-10T04:19:47Z",
+ "run": "2026-12-10T19:56:06Z",
  "homepage": {
   "status": 200,
   "bytes": 25408
@@ -29,12 +29,12 @@
    "slug": "felicis",
    "csrf_header": "x-csrf-token",
    "status": 200,
-   "body_head": "{\"version\":{\"client\":{\"git\":\"e33f709195efea1db93f461ce3940819e71d6009\",\"date\":\"2026-12-09T22:31:07.576Z\"},\"server\":{\"git\":\"e33f709195efea1db93f461ce3940819e71d6009\",\"date\":\"2026-12-09T22:31:07.576Z\"}}"
+   "body_head": "{\"version\":{\"client\":{\"git\":\"13d6bf5ed7487491ede7adc40cc9636a778bcfc3\",\"date\":\"2026-12-10T18:55:16.109Z\"},\"server\":{\"git\":\"13d6bf5ed7487491ede7adc40cc9636a778bcfc3\",\"date\":\"2026-12-10T18:55:16.109Z\"}}"
   }
  ],
  "cookies": {
   "session": "eyJmbGFzaC\u2026",
-  "session.sig": "7SYX8ObZTV\u2026",
+  "session.sig": "SrYi0K7Bz3\u2026",
   "AWSALBAPP-0": "AAAAAAAAAA\u2026",
   "AWSALBAPP-1": "_remove_",
   "AWSALBAPP-2": "_remove_",
@@ -119,7 +119,7 @@
   ],
   "meta": {
    "size": 100,
-   "sequence": "eyJfaWQiOiAiMDI3NDE5YWI2OGIyM2M0MTk5M2FiNTZkMmE4ZGY5OGIiLCAic2NvcmUiOiAxLjA4MTgxMzYwOTUzNTQ5Mzh9"
+   "sequence": "eyJfaWQiOiAiMWI4MTYzN2Q4Mzc1MTE0NWE4ZTQ1MmQ3MGY5ODk4YmQiLCAic2NvcmUiOiAxLjA5NDQ3NDQwNjY3Nzg1NX0="
   },
   "job_keys": [
    "applicationWindow",
@@ -136,102 +136,129 @@
    "consultant",
    "contractor",
    "departments",
-   "fundingLV",
    "hybrid",
    "isFeatured",
    "jobFunctions",
    "jobId",
-   "jobSeniorities"
+   "jobSeniorities",
+   "jobSeniorityIds"
   ],
   "job_count": 100
  },
  "sample_job": {
   "applicationWindow": "{'status': 'accepting'}",
-  "applyUrl": "https://job-boards.greenhouse.io/verkada/jobs/5213832007",
-  "companyDomain": "verkada.com",
-  "companyLogos": "{'manual': {'height': 160, 'src': 'https://dzh2zima160vx.cloudfront.net/logo/8fef24f24d7f5794eed4923eb25b16ff_304_160?Expires=1861920000&Signature=GrVmnkwsr5pViGdcRkXENC1~-cN3J7WMdPab~Q947Jpu8OsXzdwLQ",
-  "companyId": "Verkada",
-  "companySlug": "verkada",
-  "companyName": "Verkada",
-  "companyStaffCount": 2877,
+  "applyUrl": "https://jobs.ashbyhq.com/Crusoe/2729de87-1483-4ed3-9cab-4557e57f2aaf?utm_source=jobs.felicis.com",
+  "companyDomain": "crusoe.ai",
+  "companyLogos": "{'manual': {'height': 160, 'src': 'https://dzh2zima160vx.cloudfront.net/logo/83e047ed53d48955e1e39bdd6f3f660f_256_160?Expires=1861920000&Signature=r2eU4jRX2uOXV1AaZbtY7Z5mnhoWhTY0I1PFAYujsp5lQ9CiX1iiB",
+  "companyId": "Crusoe",
+  "companySlug": "crusoe",
+  "companyName": "Crusoe",
+  "companyStaffCount": 1693,
   "considerHosted": false,
   "departments": [
-   "Solutions Engineering"
+   "Product and Design"
   ],
   "jobTypes": [
    {
-    "id": "manager-solutions-architect",
-    "label": "Manager Solutions Architects",
-    "value": "manager-solutions-architect"
+    "id": "vp-product-mamangement",
+    "label": "VP, Product Management",
+    "value": "vp-product-mamangement"
    }
   ],
   "jobFunctions": [
    {
-    "id": "Engineering",
-    "label": "Engineering",
-    "value": "Engineering"
+    "id": "Product Management",
+    "label": "Product Management",
+    "value": "Product Management"
    }
   ],
   "locations": [
-   "New England, United States"
+   "Sunnyvale, California, United States",
+   "Seattle, WA, US",
+   "San Francisco, California, USA"
   ],
   "normalizedLocations": [
    {
-    "id": "United States",
-    "label": "United States",
-    "value": "United States"
+    "id": "Seattle, Washington",
+    "label": "Seattle, Washington",
+    "value": "Seattle, Washington"
+   },
+   {
+    "id": "Sunnyvale, California",
+    "label": "Sunnyvale, California",
+    "value": "Sunnyvale, California"
+   },
+   {
+    "id": "San Francisco, California",
+    "label": "San Francisco, California",
+    "value": "San Francisco, California"
    }
   ],
-  "salary": "{'period': {'label': 'Year', 'value': 'year'}, 'minValue': 210000, 'maxValue': 280000, 'currency': {'label': 'USD', 'value': 'USD'}, 'isOriginal': True}",
+  "salary": "{'period': {'label': 'Year', 'value': 'year'}, 'minValue': 340000, 'maxValue': 395000, 'currency': {'label': 'USD', 'value': 'USD'}, 'isOriginal': True}",
   "skills": [
    {
-    "id": "resume:Technical Presales",
-    "label": "Technical Presales",
-    "value": "resume:Technical Presales"
+    "id": "resume:Containers",
+    "label": "Containers",
+    "value": "resume:Containers"
    },
    {
-    "id": "resume:Network Infrastructure",
-    "label": "Network Infrastructure",
-    "value": "resume:Network Infrastructure"
+    "id": "resume:Cloud Services",
+    "label": "Cloud Services",
+    "value": "resume:Cloud Services"
    },
    {
-    "id": "resume:Sales Engineering",
-    "label": "Sales Engineering",
-    "value": "resume:Sales Engineering"
+    "id": "resume:Distributed Systems",
+    "label": "Distributed Systems",
+    "value": "resume:Distributed Systems"
    },
    {
-    "id": "resume:Computer Security",
-    "label": "Computer Security",
-    "value": "resume:Computer Security"
+    "id": "resume:Equity",
+    "label": "Equity",
+    "value": "resume:Equity"
    },
    {
-    "id": "resume:Networking",
-    "label": "Networking Technologies",
-    "value": "resume:Networking"
+    "id": "resume:Artificial Intelligence",
+    "label": "Artificial Intelligence",
+    "value": "resume:Artificial Intelligence"
    }
   ],
   "requiredSkills": [
    {
-    "id": "resume:Technical Presales",
-    "label": "Technical Presales",
-    "value": "resume:Technical Presales"
+    "id": "resume:Containers",
+    "label": "Containers",
+    "value": "resume:Containers"
    },
    {
-    "id": "resume:Network Infrastructure",
-    "label": "Network Infrastructure",
-    "value": "resume:Network Infrastructure"
+    "id": "resume:Cloud Services",
+    "label": "Cloud Services",
+    "value": "resume:Cloud Services"
    },
    {
-    "id": "resume:Sales Engineering",
-    "label": "Sales Engineering",
-    "value": "resume:Sales Engineering"
+    "id": "resume:Distributed Systems",
+    "label": "Distributed Systems",
+    "value": "resume:Distributed Systems"
    }
   ],
   "preferredSkills": [
    {
-    "id": "resume:Computer Security",
-    "label": "Computer Security",
-    "value": "resume:Computer Security"
+    "id": "resume:Equity",
+    "label": "Equity",
+    "value": "resume:Equity"
+   },
+   {
+    "id": "resume:Artificial Intelligence",
+    "label": "Artificial Intelligence",
+    "value": "resume:Artificial Intelligence"
+   },
+   {
+    "id": "resume:Market Data",
+    "label": "Market Data",
+    "value": "resume:Market Data"
+   },
+   {
+    "id": "resume:REST",
+    "label": "REST",
+    "value": "resume:REST"
    },
    {
     "id": "resume:Networking",
@@ -244,20 +271,40 @@
   "contractor": false,
   "considerLevels": [
    [
-    1,
-    2
+    5,
+    6
    ],
    [
-    3,
-    4
+    7,
+    8
+   ],
+   [
+    9,
+    10,
+    11,
+    12
    ]
   ],
-  "minYearsExp": 3,
   "regions": [
    {
     "id": "North America",
     "label": "North America",
     "value": "North America"
+   },
+   {
+    "id": "West Coast",
+    "label": "West Coast",
+    "value": "West Coast"
+   },
+   {
+    "id": "Northwest",
+    "label": "Northwest",
+    "value": "Northwest"
+   },
+   {
+    "id": "Pacific States",
+    "label": "Pacific States",
+    "value": "Pacific States"
    }
   ],
   "stages": [
@@ -265,44 +312,38 @@
     "id": "1000+ employees",
     "label": "1000+ employees",
     "value": "1000+ employees"
-   },
-   {
-    "id": "Growth",
-    "label": "Growth",
-    "value": "Growth"
    }
   ],
-  "fundingLV": "{'id': 'Growth', 'label': 'Growth', 'value': 'Growth'}",
   "markets": [
    {
-    "id": "Consumer Electronics",
-    "label": "Consumer Electronics",
-    "value": "Consumer Electronics"
+    "id": "AI",
+    "label": "AI",
+    "value": "AI"
    },
    {
-    "id": "Hardware",
-    "label": "Hardware",
-    "value": "Hardware"
+    "id": "Energy",
+    "label": "Energy",
+    "value": "Energy"
    }
   ],
-  "timeStamp": "2026-12-09T16:51:42Z",
-  "title": "Enterprise Solutions Engineering Manager, US East",
-  "url": "https://job-boards.greenhouse.io/verkada/jobs/5213832007",
-  "jobId": "5213832007",
+  "timeStamp": "2026-12-10T00:00:00Z",
+  "title": "Vice President of Product Management, Infrastructure as a Service (IaaS)",
+  "url": "https://jobs.ashbyhq.com/Crusoe/2729de87-1483-4ed3-9cab-4557e57f2aaf",
+  "jobId": "2729de87-1483-4ed3-9cab-4557e57f2aaf",
   "remote": false,
   "hybrid": false,
-  "scores": "{'score': 1001.1909184620274, 'matchScore': 0, 'ageScore': 0.990918462027392, 'richnessScore': 2}",
+  "scores": "{'score': 1001.1758841623295, 'matchScore': 0, 'ageScore': 0.9758841623294753, 'richnessScore': 2}",
   "atsJobs": [],
   "matchingTalent": "{'count': 0, 'matches': []}",
   "jobSeniorities": [
    {
-    "id": "manager",
-    "label": "Manager/Senior Manager",
-    "value": "manager"
+    "id": "vp",
+    "label": "VP/SVP",
+    "value": "vp"
    }
   ],
   "jobSeniorityIds": [
-   "manager"
+   "vp"
   ],
   "isFeatured": false
  },

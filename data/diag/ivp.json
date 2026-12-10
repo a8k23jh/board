@@ -1,6 +1,6 @@
 {
  "board": "ivp",
- "run": "2026-12-10T04:19:47Z",
+ "run": "2026-12-10T19:56:06Z",
  "homepage": {
   "status": 200,
   "bytes": 19670
@@ -21,12 +21,12 @@
    "slug": "ivp",
    "csrf_header": "x-csrf-token",
    "status": 200,
-   "body_head": "{\"version\":{\"client\":{\"git\":\"e33f709195efea1db93f461ce3940819e71d6009\",\"date\":\"2026-12-09T22:31:07.576Z\"},\"server\":{\"git\":\"e33f709195efea1db93f461ce3940819e71d6009\",\"date\":\"2026-12-09T22:31:07.576Z\"}}"
+   "body_head": "{\"version\":{\"client\":{\"git\":\"13d6bf5ed7487491ede7adc40cc9636a778bcfc3\",\"date\":\"2026-12-10T18:55:16.109Z\"},\"server\":{\"git\":\"13d6bf5ed7487491ede7adc40cc9636a778bcfc3\",\"date\":\"2026-12-10T18:55:16.109Z\"}}"
   }
  ],
  "cookies": {
   "session": "eyJmbGFzaC\u2026",
-  "session.sig": "-oCqXAoNYy\u2026",
+  "session.sig": "hj4ym3rQSk\u2026",
   "AWSALBAPP-0": "AAAAAAAAAA\u2026",
   "AWSALBAPP-1": "_remove_",
   "AWSALBAPP-2": "_remove_",
@@ -111,7 +111,7 @@
   ],
   "meta": {
    "size": 100,
-   "sequence": "eyJfaWQiOiAiZTMyNDc0N2RmNjUzNjUxOGViYzY2NTVjZGUwMGVlMTIiLCAic2NvcmUiOiAxLjEyODEzMjc0NTcwNjc5MDJ9"
+   "sequence": "eyJfaWQiOiAiOGQzNDBmM2I0NGZkZGI2YzRmZWI1NzU4ZGYwODI4MzgiLCAic2NvcmUiOiAxLjEyOTI0OTU4MTk0OTQ2fQ=="
   },
   "job_keys": [
    "applicationWindow",
@@ -128,121 +128,120 @@
    "consultant",
    "contractor",
    "departments",
-   "fundingLV",
    "hybrid",
    "isFeatured",
    "jobFunctions",
    "jobId",
-   "jobSeniorities"
+   "jobSeniorities",
+   "jobSeniorityIds"
   ],
   "job_count": 100
  },
  "sample_job": {
   "applicationWindow": "{'status': 'accepting'}",
-  "applyUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5506885008",
-  "companyDomain": "anthropic.com",
-  "companyLogos": "{'manual': {'height': 160, 'src': 'https://dzh2zima160vx.cloudfront.net/logo/55fc5f77dff7f0e2dfe40423100d146b_272_160?Expires=1861920000&Signature=kGZPUyCnBlXeK8DK15OAIuXkSfAoDgEPiYc6gakA4nKV18j3V9X0S",
-  "companyId": "Anthropic",
-  "companySlug": "anthropic",
-  "companyName": "Anthropic",
-  "companyStaffCount": 6584,
+  "applyUrl": "https://jobs.deel.com/klarna/job-details/b4495460-fa74-4282-8a00-43760a00d516/overview",
+  "companyDomain": "klarna.com",
+  "companyLogos": "{'manual': {'height': 160, 'src': 'https://dzh2zima160vx.cloudfront.net/logo/73785c7ab0d22f7b707bd5dec79d235b_192_160?Expires=1861920000&Signature=ako7KvHdI8g4ubgIp3KmQ-LZSyakikQ0Rkyk9~L0kvyGoAA7pUAjC",
+  "companyId": "Klarna",
+  "companySlug": "klarna",
+  "companyName": "Klarna",
+  "companyStaffCount": 3705,
   "considerHosted": false,
-  "departments": [
-   "Public Policy"
-  ],
+  "departments": [],
   "jobTypes": [
    {
-    "id": "policy-professional",
-    "label": "Policy and Public Affairs",
-    "value": "policy-professional"
-   },
-   {
-    "id": "lead",
-    "label": "Lead",
-    "value": "lead"
+    "id": "tech-lead",
+    "label": "Tech Lead",
+    "value": "tech-lead"
    }
   ],
-  "jobFunctions": [],
+  "jobFunctions": [
+   {
+    "id": "Engineering",
+    "label": "Engineering",
+    "value": "Engineering"
+   }
+  ],
   "locations": [
-   "London, UK"
+   "Warsaw"
   ],
   "normalizedLocations": [
    {
-    "id": "London, Greater London, United Kingdom",
-    "label": "London",
-    "value": "London, Greater London, United Kingdom"
+    "id": "Warsaw, Masovian District, Poland",
+    "label": "Warsaw, Poland",
+    "value": "Warsaw, Masovian District, Poland"
    }
   ],
-  "salary": "{'period': {'label': 'Year', 'value': 'year'}, 'minValue': 165000, 'maxValue': 165000, 'currency': {'label': 'GBP', 'value': 'GBP'}, 'isOriginal': True}",
+  "salary": "{'period': {'label': 'Year', 'value': 'year'}, 'minValue': 391465, 'maxValue': 461928, 'currency': {'label': 'PLN', 'value': 'PLN'}, 'isOriginal': True}",
   "skills": [
    {
-    "id": "resume:Biology",
-    "label": "Biology",
-    "value": "resume:Biology"
+    "id": "resume:Windows Server",
+    "label": "Windows Server",
+    "value": "resume:Windows Server"
    },
    {
-    "id": "resume:Research",
-    "label": "Research",
-    "value": "resume:Research"
+    "id": "resume:Vendor Management",
+    "label": "Vendor Management",
+    "value": "resume:Vendor Management"
    },
    {
-    "id": "resume:Strategic Partnerships",
-    "label": "Strategic Partnerships",
-    "value": "resume:Strategic Partnerships"
-   },
-   {
-    "id": "resume:Physics",
-    "label": "Physics",
-    "value": "resume:Physics"
+    "id": "resume:Audit",
+    "label": "Audit",
+    "value": "resume:Audit"
    },
    {
     "id": "resume:Artificial Intelligence",
     "label": "Artificial Intelligence",
     "value": "resume:Artificial Intelligence"
+   },
+   {
+    "id": "resume:Amazon Redshift",
+    "label": "Amazon Redshift",
+    "value": "resume:Amazon Redshift"
    }
   ],
   "requiredSkills": [
    {
-    "id": "resume:Biology",
-    "label": "Biology",
-    "value": "resume:Biology"
+    "id": "resume:Windows Server",
+    "label": "Windows Server",
+    "value": "resume:Windows Server"
    },
    {
-    "id": "resume:Research",
-    "label": "Research",
-    "value": "resume:Research"
+    "id": "resume:Vendor Management",
+    "label": "Vendor Management",
+    "value": "resume:Vendor Management"
    },
    {
-    "id": "resume:Strategic Partnerships",
-    "label": "Strategic Partnerships",
-    "value": "resume:Strategic Partnerships"
+    "id": "resume:Audit",
+    "label": "Audit",
+    "value": "resume:Audit"
    }
   ],
   "preferredSkills": [
-   {
-    "id": "resume:Physics",
-    "label": "Physics",
-    "value": "resume:Physics"
-   },
    {
     "id": "resume:Artificial Intelligence",
     "label": "Artificial Intelligence",
     "value": "resume:Artificial Intelligence"
    },
    {
-    "id": "resume:Quality Assurance",
-    "label": "Quality Assurance",
-    "value": "resume:Quality Assurance"
+    "id": "resume:Amazon Redshift",
+    "label": "Amazon Redshift",
+    "value": "resume:Amazon Redshift"
    },
    {
-    "id": "resume:Act-On",
-    "label": "Act-On",
-    "value": "resume:Act-On"
+    "id": "resume:Amazon EC2",
+    "label": "Amazon EC2",
+    "value": "resume:Amazon EC2"
    },
    {
-    "id": "resume:Equity",
-    "label": "Equity",
-    "value": "resume:Equity"
+    "id": "resume:Data Management",
+    "label": "Data Engineering",
+    "value": "resume:Data Management"
+   },
+   {
+    "id": "resume:Release",
+    "label": "Release",
+    "value": "resume:Release"
    }
   ],
   "manager": false,
@@ -260,11 +259,6 @@
   ],
   "regions": [
    {
-    "id": "Western Europe",
-    "label": "Western Europe",
-    "value": "Western Europe"
-   },
-   {
     "id": "EMEA",
     "label": "EMEA",
     "value": "EMEA"
@@ -275,33 +269,27 @@
     "id": "1000+ employees",
     "label": "1000+ employees",
     "value": "1000+ employees"
-   },
-   {
-    "id": "Growth",
-    "label": "Growth",
-    "value": "Growth"
    }
   ],
-  "fundingLV": "{'id': 'Growth', 'label': 'Growth', 'value': 'Growth'}",
   "markets": [
    {
-    "id": "AI",
-    "label": "AI",
-    "value": "AI"
+    "id": "ECommerce",
+    "label": "eCommerce",
+    "value": "ECommerce"
    },
    {
-    "id": "Research",
-    "label": "Research",
-    "value": "Research"
+    "id": "Fintech",
+    "label": "FinTech",
+    "value": "Fintech"
    }
   ],
-  "timeStamp": "2026-12-09T16:24:19Z",
-  "title": "International Policy Lead, Technical Government Partnerships",
-  "url": "https://job-boards.greenhouse.io/anthropic/jobs/5506885008",
-  "jobId": "5506885008",
+  "timeStamp": "2026-12-10T10:22:13.817000Z",
+  "title": "Lead Engineer \u2014 Treasury Technology",
+  "url": "https://jobs.deel.com/klarna/job-details/b4495460-fa74-4282-8a00-43760a00d516/overview",
+  "jobId": "b4495460-fa74-4282-8a00-43760a00d516",
   "remote": false,
   "hybrid": false,
-  "scores": "{'score': 1001.1898641944263, 'matchScore': 0, 'ageScore': 0.9898641944263117, 'richnessScore': 2}",
+  "scores": "{'score': 1001.190546339243, 'matchScore': 0, 'ageScore': 0.9905463392430556, 'richnessScore': 2}",
   "atsJobs": [],
   "matchingTalent": "{'count': 0, 'matches': []}",
   "jobSeniorities": [
