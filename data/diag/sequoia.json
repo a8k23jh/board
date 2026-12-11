@@ -1,6 +1,6 @@
 {
  "board": "sequoia",
- "run": "2026-12-10T19:56:06Z",
+ "run": "2026-12-11T10:25:27Z",
  "homepage": {
   "status": 200,
   "bytes": 20389
@@ -37,12 +37,12 @@
    "slug": "sequoia-capital",
    "csrf_header": "x-csrf-token",
    "status": 200,
-   "body_head": "{\"version\":{\"client\":{\"git\":\"13d6bf5ed7487491ede7adc40cc9636a778bcfc3\",\"date\":\"2026-12-10T18:55:16.109Z\"},\"server\":{\"git\":\"13d6bf5ed7487491ede7adc40cc9636a778bcfc3\",\"date\":\"2026-12-10T18:55:16.109Z\"}}"
+   "body_head": "{\"version\":{\"client\":{\"git\":\"3af075a493b6ce2256062ce4915bab127300876f\",\"date\":\"2026-12-10T20:16:36.808Z\"},\"server\":{\"git\":\"3af075a493b6ce2256062ce4915bab127300876f\",\"date\":\"2026-12-10T20:16:36.808Z\"}}"
   }
  ],
  "cookies": {
   "session": "eyJmbGFzaC\u2026",
-  "session.sig": "nxC6ANWtfT\u2026",
+  "session.sig": "5Y9LC8Puzz\u2026",
   "AWSALBAPP-0": "AAAAAAAAAA\u2026",
   "AWSALBAPP-1": "_remove_",
   "AWSALBAPP-2": "_remove_",
@@ -127,7 +127,7 @@
   ],
   "meta": {
    "size": 100,
-   "sequence": "eyJfaWQiOiAiMTA2MzU4MjhkYWM0ZjNhYjM0NTNkNGM3M2FkZDc4ZGMiLCAic2NvcmUiOiAxLjE2MjI2MTk2Njc3MTYwNX0="
+   "sequence": "eyJfaWQiOiAiNzI4YTE1MDVhMmNmOTE0MjgzNzgzM2VkNzdkMzAwY2QiLCAic2NvcmUiOiAxLjE1MDEwNjc5MTA5OTE1MTF9"
   },
   "job_keys": [
    "applicationWindow",
@@ -144,31 +144,38 @@
    "consultant",
    "contractor",
    "departments",
+   "fundingLV",
    "hybrid",
    "isFeatured",
    "jobFunctions",
    "jobId",
-   "jobSeniorities",
-   "jobSeniorityIds"
+   "jobSeniorities"
   ],
   "job_count": 100
  },
  "sample_job": {
   "applicationWindow": "{'status': 'accepting'}",
-  "applyUrl": "https://jobs.deel.com/klarna/job-details/b4495460-fa74-4282-8a00-43760a00d516/overview",
-  "companyDomain": "klarna.com",
-  "companyLogos": "{'manual': {'height': 160, 'src': 'https://dzh2zima160vx.cloudfront.net/logo/73785c7ab0d22f7b707bd5dec79d235b_192_160?Expires=1861920000&Signature=ako7KvHdI8g4ubgIp3KmQ-LZSyakikQ0Rkyk9~L0kvyGoAA7pUAjC",
-  "companyId": "Klarna",
-  "companySlug": "klarna",
-  "companyName": "Klarna",
-  "companyStaffCount": 3705,
+  "applyUrl": "https://jobs.ashbyhq.com/aurora-operations-inc/f018add0-acb1-42cc-ab24-ec058250a7cd?utm_source=jobs.sequoiacap.com",
+  "companyDomain": "aurora.tech",
+  "companyLogos": "{'manual': {'height': 160, 'src': 'https://dzh2zima160vx.cloudfront.net/logo/0960d475a457c8ac30bd8cc048ff1647_208_160?Expires=1861920000&Signature=DAxCQtvaBqiCAUQp-jItzdKhOLM5dDj9uyZzRT7VVpWV2F2BytyKG",
+  "companyId": "Aurora Innovation",
+  "companySlug": "aurora-innovation",
+  "companyName": "Aurora Innovation",
+  "companyStaffCount": 2630,
   "considerHosted": false,
-  "departments": [],
+  "departments": [
+   "Enterprise IT & Security"
+  ],
   "jobTypes": [
    {
-    "id": "tech-lead",
-    "label": "Tech Lead",
-    "value": "tech-lead"
+    "id": "security-engineer",
+    "label": "Security Engineer",
+    "value": "security-engineer"
+   },
+   {
+    "id": "security-professional",
+    "label": "Security Professional",
+    "value": "security-professional"
    }
   ],
   "jobFunctions": [
@@ -179,85 +186,85 @@
    }
   ],
   "locations": [
-   "Warsaw"
+   "Mountain View, California, United States"
   ],
   "normalizedLocations": [
    {
-    "id": "Warsaw, Masovian District, Poland",
-    "label": "Warsaw, Poland",
-    "value": "Warsaw, Masovian District, Poland"
+    "id": "Mountain View, California",
+    "label": "Mountain View, California",
+    "value": "Mountain View, California"
    }
   ],
-  "salary": "{'period': {'label': 'Year', 'value': 'year'}, 'minValue': 391465, 'maxValue': 461928, 'currency': {'label': 'PLN', 'value': 'PLN'}, 'isOriginal': True}",
+  "salary": "{'period': {'label': 'Year', 'value': 'year'}, 'minValue': 146000, 'maxValue': 260000, 'currency': {'label': 'USD', 'value': 'USD'}, 'isOriginal': True}",
   "skills": [
    {
-    "id": "resume:Windows Server",
-    "label": "Windows Server",
-    "value": "resume:Windows Server"
+    "id": "resume:LinkedIn",
+    "label": "LinkedIn",
+    "value": "resume:LinkedIn"
    },
    {
-    "id": "resume:Vendor Management",
-    "label": "Vendor Management",
-    "value": "resume:Vendor Management"
+    "id": "resume:Autonomous Vehicles",
+    "label": "Autonomous Vehicles",
+    "value": "resume:Autonomous Vehicles"
    },
    {
-    "id": "resume:Audit",
-    "label": "Audit",
-    "value": "resume:Audit"
+    "id": "resume:Goods",
+    "label": "Goods",
+    "value": "resume:Goods"
    },
    {
-    "id": "resume:Artificial Intelligence",
-    "label": "Artificial Intelligence",
-    "value": "resume:Artificial Intelligence"
+    "id": "resume:Vulnerability Management",
+    "label": "Vulnerability Management",
+    "value": "resume:Vulnerability Management"
    },
    {
-    "id": "resume:Amazon Redshift",
-    "label": "Amazon Redshift",
-    "value": "resume:Amazon Redshift"
+    "id": "resume:Technical Leadership",
+    "label": "Technical Leadership",
+    "value": "resume:Technical Leadership"
    }
   ],
   "requiredSkills": [
    {
-    "id": "resume:Windows Server",
-    "label": "Windows Server",
-    "value": "resume:Windows Server"
+    "id": "resume:LinkedIn",
+    "label": "LinkedIn",
+    "value": "resume:LinkedIn"
    },
    {
-    "id": "resume:Vendor Management",
-    "label": "Vendor Management",
-    "value": "resume:Vendor Management"
+    "id": "resume:Autonomous Vehicles",
+    "label": "Autonomous Vehicles",
+    "value": "resume:Autonomous Vehicles"
    },
    {
-    "id": "resume:Audit",
-    "label": "Audit",
-    "value": "resume:Audit"
+    "id": "resume:Goods",
+    "label": "Goods",
+    "value": "resume:Goods"
    }
   ],
   "preferredSkills": [
    {
-    "id": "resume:Artificial Intelligence",
-    "label": "Artificial Intelligence",
-    "value": "resume:Artificial Intelligence"
+    "id": "resume:Vulnerability Management",
+    "label": "Vulnerability Management",
+    "value": "resume:Vulnerability Management"
    },
    {
-    "id": "resume:Amazon Redshift",
-    "label": "Amazon Redshift",
-    "value": "resume:Amazon Redshift"
+    "id": "resume:Technical Leadership",
+    "label": "Technical Leadership",
+    "value": "resume:Technical Leadership"
    },
    {
-    "id": "resume:Amazon EC2",
-    "label": "Amazon EC2",
-    "value": "resume:Amazon EC2"
+    "id": "resume:Operating Systems",
+    "label": "Operating Systems",
+    "value": "resume:Operating Systems"
    },
    {
-    "id": "resume:Data Management",
-    "label": "Data Engineering",
-    "value": "resume:Data Management"
+    "id": "resume:EDR",
+    "label": "EDR",
+    "value": "resume:EDR"
    },
    {
-    "id": "resume:Release",
-    "label": "Release",
-    "value": "resume:Release"
+    "id": "resume:REST",
+    "label": "REST",
+    "value": "resume:REST"
    }
   ],
   "manager": false,
@@ -265,19 +272,26 @@
   "contractor": false,
   "considerLevels": [
    [
-    3,
-    4
-   ],
-   [
     5,
     6
    ]
   ],
+  "minYearsExp": 7,
   "regions": [
    {
-    "id": "EMEA",
-    "label": "EMEA",
-    "value": "EMEA"
+    "id": "Pacific States",
+    "label": "Pacific States",
+    "value": "Pacific States"
+   },
+   {
+    "id": "North America",
+    "label": "North America",
+    "value": "North America"
+   },
+   {
+    "id": "West Coast",
+    "label": "West Coast",
+    "value": "West Coast"
    }
   ],
   "stages": [
@@ -285,35 +299,31 @@
     "id": "1000+ employees",
     "label": "1000+ employees",
     "value": "1000+ employees"
-   }
-  ],
-  "markets": [
-   {
-    "id": "ECommerce",
-    "label": "eCommerce",
-    "value": "ECommerce"
    },
    {
-    "id": "Fintech",
-    "label": "FinTech",
-    "value": "Fintech"
+    "id": "Public",
+    "label": "Public",
+    "value": "Public"
    }
   ],
-  "timeStamp": "2026-12-10T10:22:13.817000Z",
-  "title": "Lead Engineer \u2014 Treasury Technology",
-  "url": "https://jobs.deel.com/klarna/job-details/b4495460-fa74-4282-8a00-43760a00d516/overview",
-  "jobId": "b4495460-fa74-4282-8a00-43760a00d516",
-  "remote": false,
+  "fundingLV": "{'id': 'Public', 'label': 'Public', 'value': 'Public'}",
+  "markets": [
+   {
+    "id": "Autonomous Vehicles",
+    "label": "Autonomous Vehicles",
+    "value": "Autonomous Vehicles"
+   }
+  ],
+  "timeStamp": "2026-12-11T00:00:00Z",
+  "title": "Senior Security Engineer, Enterprise Security",
+  "url": "https://jobs.ashbyhq.com/aurora-operations-inc/f018add0-acb1-42cc-ab24-ec058250a7cd",
+  "jobId": "f018add0-acb1-42cc-ab24-ec058250a7cd",
+  "remote": true,
   "hybrid": false,
-  "scores": "{'score': 1001.190546339243, 'matchScore': 0, 'ageScore': 0.9905463392430556, 'richnessScore': 2}",
+  "scores": "{'score': 1001.1885730712581, 'matchScore': 0, 'ageScore': 0.9885730712581019, 'richnessScore': 2}",
   "atsJobs": [],
   "matchingTalent": "{'count': 0, 'matches': []}",
   "jobSeniorities": [
-   {
-    "id": "mid",
-    "label": "Mid",
-    "value": "mid"
-   },
    {
     "id": "senior",
     "label": "Senior",
@@ -321,7 +331,6 @@
    }
   ],
   "jobSeniorityIds": [
-   "mid",
    "senior"
   ],
   "isFeatured": false

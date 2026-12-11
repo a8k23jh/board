@@ -1,6 +1,6 @@
 {
  "board": "bcv",
- "run": "2026-12-10T19:56:06Z",
+ "run": "2026-12-11T10:25:27Z",
  "homepage": {
   "status": 200,
   "bytes": 20865
@@ -45,12 +45,12 @@
    "slug": "bain-ventures",
    "csrf_header": "x-csrf-token",
    "status": 200,
-   "body_head": "{\"version\":{\"client\":{\"git\":\"13d6bf5ed7487491ede7adc40cc9636a778bcfc3\",\"date\":\"2026-12-10T18:55:16.109Z\"},\"server\":{\"git\":\"13d6bf5ed7487491ede7adc40cc9636a778bcfc3\",\"date\":\"2026-12-10T18:55:16.109Z\"}}"
+   "body_head": "{\"version\":{\"client\":{\"git\":\"3af075a493b6ce2256062ce4915bab127300876f\",\"date\":\"2026-12-10T20:16:36.808Z\"},\"server\":{\"git\":\"3af075a493b6ce2256062ce4915bab127300876f\",\"date\":\"2026-12-10T20:16:36.808Z\"}}"
   }
  ],
  "cookies": {
   "session": "eyJmbGFzaC\u2026",
-  "session.sig": "0DU_NcrAlU\u2026",
+  "session.sig": "c7L_4yIqNB\u2026",
   "AWSALBAPP-0": "AAAAAAAAAA\u2026",
   "AWSALBAPP-1": "_remove_",
   "AWSALBAPP-2": "_remove_",
@@ -135,7 +135,7 @@
   ],
   "meta": {
    "size": 100,
-   "sequence": "eyJfaWQiOiAiNzk1Y2EzYjg3NWM4NzU4YWEzNjc0NTVhYzM2MTAxZDYiLCAic2NvcmUiOiAxLjA5ODA1NTU2MTY4NDAyNzd9"
+   "sequence": "eyJfaWQiOiAiNmFkZjBhOWY2ZGRjOTdhNTAxZmY4MjA4ZDZjNGI5MGYiLCAic2NvcmUiOiAxLjExOTE5NzA2NjQxMDg3OTd9"
   },
   "job_keys": [
    "applicationWindow",
@@ -152,110 +152,132 @@
    "consultant",
    "contractor",
    "departments",
+   "fundingLV",
    "hybrid",
    "isFeatured",
    "jobFunctions",
    "jobId",
-   "jobSeniorities",
-   "jobSeniorityIds"
+   "jobSeniorities"
   ],
   "job_count": 100
  },
  "sample_job": {
   "applicationWindow": "{'status': 'accepting'}",
-  "applyUrl": "https://job-boards.greenhouse.io/bloomreach/jobs/8472767",
-  "companyDomain": "bloomreach.com",
-  "companyLogos": "{'manual': {'height': 160, 'src': 'https://dzh2zima160vx.cloudfront.net/logo/d7741186eb18e8aa34cdd123c13f7eb6_320_160?Expires=1861920000&Signature=cMHVbUag2A388MSkz7XFj0srfsz3QywQfHcDzrLrXfHxhmgtD96kd",
-  "companyId": "BloomReach",
-  "companySlug": "bloomreach",
-  "companyName": "BloomReach",
-  "companyStaffCount": 1156,
+  "applyUrl": "https://jobs.ashbyhq.com/hightouch-inc/12526709-eea9-4c92-b11a-26a8e2c4c9ce?utm_source=jobs.baincapitalventures.com",
+  "companyDomain": "hightouch.io",
+  "companyLogos": "{'manual': {'height': 160, 'src': 'https://dzh2zima160vx.cloudfront.net/logo/ea5c635c2e640c247963c11a243a80ba_288_160?Expires=1861920000&Signature=dzqtZyyzwQEhvXKXxKUZ9K0s0JOh~NsZ3Mg-piGUUeTtsO6sGeCFt",
+  "companyId": "Hightouch",
+  "companySlug": "hightouch",
+  "companyName": "Hightouch",
+  "companyStaffCount": 629,
   "considerHosted": false,
   "departments": [
-   "Marketing"
+   "Enterprise"
   ],
-  "jobTypes": [],
-  "jobFunctions": [],
+  "jobTypes": [
+   {
+    "id": "sales",
+    "label": "Sales",
+    "value": "sales"
+   },
+   {
+    "id": "sales-professional",
+    "label": "Sales Professional",
+    "value": "sales-professional"
+   },
+   {
+    "id": "account-executive",
+    "label": "Account Executive",
+    "value": "account-executive"
+   }
+  ],
+  "jobFunctions": [
+   {
+    "id": "Sales",
+    "label": "Sales",
+    "value": "Sales"
+   }
+  ],
   "locations": [
-   "Slovakia"
+   "Remote (Asia-Pacific)"
   ],
   "normalizedLocations": [
    {
-    "id": "Slovak Republic",
-    "label": "Slovakia",
-    "value": "Slovak Republic"
+    "id": "Asia Pacific",
+    "label": "Asia Pacific",
+    "value": "Asia Pacific"
    }
   ],
-  "salary": "{'period': {'label': 'Year', 'value': 'year'}, 'minValue': 25500, 'maxValue': 32000, 'currency': {'label': 'EUR', 'value': 'EUR'}, 'isOriginal': True}",
+  "salary": "{'period': {'label': 'Year', 'value': 'year'}, 'minValue': 270000, 'maxValue': 370000, 'currency': {'label': 'AUD', 'value': 'AUD'}, 'isOriginal': True}",
   "skills": [
    {
-    "id": "resume:Customer Marketing",
-    "label": "Customer Marketing",
-    "value": "resume:Customer Marketing"
+    "id": "resume:Marketing",
+    "label": "Marketing",
+    "value": "resume:Marketing"
    },
    {
-    "id": "resume:Pipeline Generation",
-    "label": "Pipeline Generation",
-    "value": "resume:Pipeline Generation"
+    "id": "resume:Command of the Message",
+    "label": "Command of the Message",
+    "value": "resume:Command of the Message"
    },
    {
-    "id": "resume:ROI",
-    "label": "ROI",
-    "value": "resume:ROI"
+    "id": "resume:Data Infrastructure",
+    "label": "Data Infrastructure",
+    "value": "resume:Data Infrastructure"
    },
    {
-    "id": "resume:Vendor Negotiation",
-    "label": "Vendor Negotiation",
-    "value": "resume:Vendor Negotiation"
+    "id": "resume:SaaS",
+    "label": "Software as a Service",
+    "value": "resume:SaaS"
    },
    {
-    "id": "resume:EMEA",
-    "label": "EMEA",
-    "value": "resume:EMEA"
+    "id": "resume:Full-cycle",
+    "label": "Full-cycle",
+    "value": "resume:Full-cycle"
    }
   ],
   "requiredSkills": [
    {
-    "id": "resume:Customer Marketing",
-    "label": "Customer Marketing",
-    "value": "resume:Customer Marketing"
+    "id": "resume:Marketing",
+    "label": "Marketing",
+    "value": "resume:Marketing"
    },
    {
-    "id": "resume:Pipeline Generation",
-    "label": "Pipeline Generation",
-    "value": "resume:Pipeline Generation"
+    "id": "resume:Command of the Message",
+    "label": "Command of the Message",
+    "value": "resume:Command of the Message"
    },
    {
-    "id": "resume:ROI",
-    "label": "ROI",
-    "value": "resume:ROI"
+    "id": "resume:Data Infrastructure",
+    "label": "Data Infrastructure",
+    "value": "resume:Data Infrastructure"
    }
   ],
   "preferredSkills": [
    {
-    "id": "resume:Vendor Negotiation",
-    "label": "Vendor Negotiation",
-    "value": "resume:Vendor Negotiation"
+    "id": "resume:SaaS",
+    "label": "Software as a Service",
+    "value": "resume:SaaS"
    },
    {
-    "id": "resume:EMEA",
-    "label": "EMEA",
-    "value": "resume:EMEA"
+    "id": "resume:Full-cycle",
+    "label": "Full-cycle",
+    "value": "resume:Full-cycle"
    },
    {
-    "id": "resume:Personalization",
-    "label": "Personalization",
-    "value": "resume:Personalization"
+    "id": "resume:IBM Domino",
+    "label": "IBM Domino",
+    "value": "resume:IBM Domino"
    },
    {
-    "id": "resume:Brand Awareness",
-    "label": "Brand Awareness",
-    "value": "resume:Brand Awareness"
+    "id": "resume:Artificial Intelligence",
+    "label": "Artificial Intelligence",
+    "value": "resume:Artificial Intelligence"
    },
    {
-    "id": "resume:Online Gaming",
-    "label": "Online Gaming",
-    "value": "resume:Online Gaming"
+    "id": "resume:B2B",
+    "label": "B2B",
+    "value": "resume:B2B"
    }
   ],
   "manager": false,
@@ -274,18 +296,24 @@
   "minYearsExp": 3,
   "regions": [
    {
-    "id": "EMEA",
-    "label": "EMEA",
-    "value": "EMEA"
+    "id": "Asia Pacific",
+    "label": "Asia Pacific",
+    "value": "Asia Pacific"
    }
   ],
   "stages": [
    {
-    "id": "1000+ employees",
-    "label": "1000+ employees",
-    "value": "1000+ employees"
+    "id": "100-1000 employees",
+    "label": "100-1000 employees",
+    "value": "100-1000 employees"
+   },
+   {
+    "id": "Growth",
+    "label": "Growth",
+    "value": "Growth"
    }
   ],
+  "fundingLV": "{'id': 'Growth', 'label': 'Growth', 'value': 'Growth'}",
   "markets": [
    {
     "id": "Marketing and Advertising",
@@ -293,24 +321,24 @@
     "value": "Marketing and Advertising"
    }
   ],
-  "timeStamp": "2026-12-10T06:05:14Z",
-  "title": "Senior Event Marketer, Northern Europe",
-  "url": "https://job-boards.greenhouse.io/bloomreach/jobs/8472767",
-  "jobId": "8472767",
+  "timeStamp": "2026-12-11T00:00:00Z",
+  "title": "Account Executive, Sydney, AUS",
+  "url": "https://jobs.ashbyhq.com/hightouch-inc/12526709-eea9-4c92-b11a-26a8e2c4c9ce",
+  "jobId": "12526709-eea9-4c92-b11a-26a8e2c4c9ce",
   "remote": true,
   "hybrid": false,
-  "scores": "{'score': 1001.1844017773927, 'matchScore': 0, 'ageScore': 0.9844017773927469, 'richnessScore': 2}",
+  "scores": "{'score': 1001.1879794011744, 'matchScore': 0, 'ageScore': 0.9879794011743828, 'richnessScore': 2}",
   "atsJobs": [],
   "matchingTalent": "{'count': 0, 'matches': []}",
   "jobSeniorities": [
    {
-    "id": "senior",
-    "label": "Senior",
-    "value": "senior"
+    "id": "mid",
+    "label": "Mid",
+    "value": "mid"
    }
   ],
   "jobSeniorityIds": [
-   "senior"
+   "mid"
   ],
   "isFeatured": false
  },

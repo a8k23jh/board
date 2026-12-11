@@ -1,6 +1,6 @@
 {
  "board": "felicis",
- "run": "2026-12-10T19:56:06Z",
+ "run": "2026-12-11T10:25:27Z",
  "homepage": {
   "status": 200,
   "bytes": 25408
@@ -29,12 +29,12 @@
    "slug": "felicis",
    "csrf_header": "x-csrf-token",
    "status": 200,
-   "body_head": "{\"version\":{\"client\":{\"git\":\"13d6bf5ed7487491ede7adc40cc9636a778bcfc3\",\"date\":\"2026-12-10T18:55:16.109Z\"},\"server\":{\"git\":\"13d6bf5ed7487491ede7adc40cc9636a778bcfc3\",\"date\":\"2026-12-10T18:55:16.109Z\"}}"
+   "body_head": "{\"version\":{\"client\":{\"git\":\"3af075a493b6ce2256062ce4915bab127300876f\",\"date\":\"2026-12-10T20:16:36.808Z\"},\"server\":{\"git\":\"3af075a493b6ce2256062ce4915bab127300876f\",\"date\":\"2026-12-10T20:16:36.808Z\"}}"
   }
  ],
  "cookies": {
   "session": "eyJmbGFzaC\u2026",
-  "session.sig": "SrYi0K7Bz3\u2026",
+  "session.sig": "ixMhSYVWUQ\u2026",
   "AWSALBAPP-0": "AAAAAAAAAA\u2026",
   "AWSALBAPP-1": "_remove_",
   "AWSALBAPP-2": "_remove_",
@@ -119,7 +119,7 @@
   ],
   "meta": {
    "size": 100,
-   "sequence": "eyJfaWQiOiAiMWI4MTYzN2Q4Mzc1MTE0NWE4ZTQ1MmQ3MGY5ODk4YmQiLCAic2NvcmUiOiAxLjA5NDQ3NDQwNjY3Nzg1NX0="
+   "sequence": "eyJfaWQiOiAiMDYxZjBjMDFiMmNhNWMzNDYyOWI4ZGMxODgxMTJjMTMiLCAic2NvcmUiOiAxLjEwNjQ4NjQxNjc0NDk4NDZ9"
   },
   "job_keys": [
    "applicationWindow",
@@ -136,114 +136,112 @@
    "consultant",
    "contractor",
    "departments",
+   "fundingLV",
    "hybrid",
    "isFeatured",
    "jobFunctions",
    "jobId",
-   "jobSeniorities",
-   "jobSeniorityIds"
+   "jobSeniorities"
   ],
   "job_count": 100
  },
  "sample_job": {
   "applicationWindow": "{'status': 'accepting'}",
-  "applyUrl": "https://jobs.ashbyhq.com/Crusoe/2729de87-1483-4ed3-9cab-4557e57f2aaf?utm_source=jobs.felicis.com",
-  "companyDomain": "crusoe.ai",
-  "companyLogos": "{'manual': {'height': 160, 'src': 'https://dzh2zima160vx.cloudfront.net/logo/83e047ed53d48955e1e39bdd6f3f660f_256_160?Expires=1861920000&Signature=r2eU4jRX2uOXV1AaZbtY7Z5mnhoWhTY0I1PFAYujsp5lQ9CiX1iiB",
-  "companyId": "Crusoe",
-  "companySlug": "crusoe",
-  "companyName": "Crusoe",
-  "companyStaffCount": 1693,
+  "applyUrl": "https://jobs.ashbyhq.com/periodic-labs/08f2c766-fdab-41d8-b261-cfb0190a8481?utm_source=jobs.felicis.com",
+  "companyDomain": "periodic.com",
+  "companyLogos": "{'manual': {'height': 160, 'src': 'https://dzh2zima160vx.cloudfront.net/logo/fc3fe21f50d8e60634dfe326decb68f0_320_160?Expires=1861920000&Signature=WCSgnXgr4hwNk3a4sd36nhU3K1p7K2lUiTqKZkoW9i8l2gxy6S9iS",
+  "companyId": "Periodic Labs",
+  "companySlug": "periodic-labs",
+  "companyName": "Periodic Labs",
+  "companyStaffCount": 90,
   "considerHosted": false,
   "departments": [
-   "Product and Design"
+   "Engineering"
   ],
   "jobTypes": [
    {
-    "id": "vp-product-mamangement",
-    "label": "VP, Product Management",
-    "value": "vp-product-mamangement"
+    "id": "software-engineer",
+    "label": "Software Engineer",
+    "value": "software-engineer"
    }
   ],
   "jobFunctions": [
    {
-    "id": "Product Management",
-    "label": "Product Management",
-    "value": "Product Management"
+    "id": "Engineering",
+    "label": "Engineering",
+    "value": "Engineering"
    }
   ],
   "locations": [
-   "Sunnyvale, California, United States",
-   "Seattle, WA, US",
-   "San Francisco, California, USA"
+   "Menlo Park, California, United States"
   ],
   "normalizedLocations": [
    {
-    "id": "Seattle, Washington",
-    "label": "Seattle, Washington",
-    "value": "Seattle, Washington"
-   },
-   {
-    "id": "Sunnyvale, California",
-    "label": "Sunnyvale, California",
-    "value": "Sunnyvale, California"
-   },
-   {
-    "id": "San Francisco, California",
-    "label": "San Francisco, California",
-    "value": "San Francisco, California"
+    "id": "Menlo Park, California",
+    "label": "Menlo Park, California",
+    "value": "Menlo Park, California"
    }
   ],
-  "salary": "{'period': {'label': 'Year', 'value': 'year'}, 'minValue': 340000, 'maxValue': 395000, 'currency': {'label': 'USD', 'value': 'USD'}, 'isOriginal': True}",
+  "salary": "{'period': {'label': 'Year', 'value': 'year'}, 'minValue': 300000, 'maxValue': 350000, 'currency': {'label': 'USD', 'value': 'USD'}, 'isOriginal': True}",
   "skills": [
    {
-    "id": "resume:Containers",
-    "label": "Containers",
-    "value": "resume:Containers"
+    "id": "resume:Mechanics",
+    "label": "Mechanics",
+    "value": "resume:Mechanics"
    },
    {
-    "id": "resume:Cloud Services",
-    "label": "Cloud Services",
-    "value": "resume:Cloud Services"
+    "id": "resume:LIMS",
+    "label": "LIMS",
+    "value": "resume:LIMS"
    },
    {
-    "id": "resume:Distributed Systems",
-    "label": "Distributed Systems",
-    "value": "resume:Distributed Systems"
+    "id": "resume:Materials Science",
+    "label": "Materials Science",
+    "value": "resume:Materials Science"
    },
    {
-    "id": "resume:Equity",
-    "label": "Equity",
-    "value": "resume:Equity"
+    "id": "resume:X-ray crystallography",
+    "label": "X-ray crystallography",
+    "value": "resume:X-ray crystallography"
    },
    {
-    "id": "resume:Artificial Intelligence",
-    "label": "Artificial Intelligence",
-    "value": "resume:Artificial Intelligence"
+    "id": "resume:Characterization",
+    "label": "Characterization",
+    "value": "resume:Characterization"
    }
   ],
   "requiredSkills": [
    {
-    "id": "resume:Containers",
-    "label": "Containers",
-    "value": "resume:Containers"
+    "id": "resume:Mechanics",
+    "label": "Mechanics",
+    "value": "resume:Mechanics"
    },
    {
-    "id": "resume:Cloud Services",
-    "label": "Cloud Services",
-    "value": "resume:Cloud Services"
+    "id": "resume:LIMS",
+    "label": "LIMS",
+    "value": "resume:LIMS"
    },
    {
-    "id": "resume:Distributed Systems",
-    "label": "Distributed Systems",
-    "value": "resume:Distributed Systems"
+    "id": "resume:Materials Science",
+    "label": "Materials Science",
+    "value": "resume:Materials Science"
    }
   ],
   "preferredSkills": [
    {
-    "id": "resume:Equity",
-    "label": "Equity",
-    "value": "resume:Equity"
+    "id": "resume:X-ray crystallography",
+    "label": "X-ray crystallography",
+    "value": "resume:X-ray crystallography"
+   },
+   {
+    "id": "resume:Characterization",
+    "label": "Characterization",
+    "value": "resume:Characterization"
+   },
+   {
+    "id": "resume:Modeling",
+    "label": "Modeling",
+    "value": "resume:Modeling"
    },
    {
     "id": "resume:Artificial Intelligence",
@@ -251,55 +249,38 @@
     "value": "resume:Artificial Intelligence"
    },
    {
-    "id": "resume:Market Data",
-    "label": "Market Data",
-    "value": "resume:Market Data"
-   },
-   {
-    "id": "resume:REST",
-    "label": "REST",
-    "value": "resume:REST"
-   },
-   {
-    "id": "resume:Networking",
-    "label": "Networking Technologies",
-    "value": "resume:Networking"
+    "id": "resume:Database Design",
+    "label": "Database Arch/Design",
+    "value": "resume:Database Design"
    }
   ],
-  "manager": true,
+  "manager": false,
   "consultant": false,
   "contractor": false,
   "considerLevels": [
    [
+    1,
+    2
+   ],
+   [
+    3,
+    4
+   ],
+   [
     5,
     6
-   ],
-   [
-    7,
-    8
-   ],
-   [
-    9,
-    10,
-    11,
-    12
    ]
   ],
   "regions": [
-   {
-    "id": "North America",
-    "label": "North America",
-    "value": "North America"
-   },
    {
     "id": "West Coast",
     "label": "West Coast",
     "value": "West Coast"
    },
    {
-    "id": "Northwest",
-    "label": "Northwest",
-    "value": "Northwest"
+    "id": "North America",
+    "label": "North America",
+    "value": "North America"
    },
    {
     "id": "Pacific States",
@@ -309,11 +290,17 @@
   ],
   "stages": [
    {
-    "id": "1000+ employees",
-    "label": "1000+ employees",
-    "value": "1000+ employees"
+    "id": "10-100 employees",
+    "label": "10-100 employees",
+    "value": "10-100 employees"
+   },
+   {
+    "id": "Seed funded",
+    "label": "Seed",
+    "value": "Seed funded"
    }
   ],
+  "fundingLV": "{'id': 'Seed funded', 'label': 'Seed', 'value': 'Seed funded'}",
   "markets": [
    {
     "id": "AI",
@@ -321,29 +308,29 @@
     "value": "AI"
    },
    {
-    "id": "Energy",
-    "label": "Energy",
-    "value": "Energy"
+    "id": "Research",
+    "label": "Research",
+    "value": "Research"
    }
   ],
-  "timeStamp": "2026-12-10T00:00:00Z",
-  "title": "Vice President of Product Management, Infrastructure as a Service (IaaS)",
-  "url": "https://jobs.ashbyhq.com/Crusoe/2729de87-1483-4ed3-9cab-4557e57f2aaf",
-  "jobId": "2729de87-1483-4ed3-9cab-4557e57f2aaf",
+  "timeStamp": "2026-12-11T00:00:00Z",
+  "title": "Software Engineer, Autonomous Lab",
+  "url": "https://jobs.ashbyhq.com/periodic-labs/08f2c766-fdab-41d8-b261-cfb0190a8481",
+  "jobId": "08f2c766-fdab-41d8-b261-cfb0190a8481",
   "remote": false,
   "hybrid": false,
-  "scores": "{'score': 1001.1758841623295, 'matchScore': 0, 'ageScore': 0.9758841623294753, 'richnessScore': 2}",
+  "scores": "{'score': 1001.1877115326455, 'matchScore': 0, 'ageScore': 0.9877115326454475, 'richnessScore': 2}",
   "atsJobs": [],
   "matchingTalent": "{'count': 0, 'matches': []}",
   "jobSeniorities": [
    {
-    "id": "vp",
-    "label": "VP/SVP",
-    "value": "vp"
+    "id": "mid",
+    "label": "Mid",
+    "value": "mid"
    }
   ],
   "jobSeniorityIds": [
-   "vp"
+   "mid"
   ],
   "isFeatured": false
  },

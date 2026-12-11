@@ -1,6 +1,6 @@
 {
  "board": "kleiner",
- "run": "2026-12-10T19:56:06Z",
+ "run": "2026-12-11T10:25:27Z",
  "homepage": {
   "status": 200,
   "bytes": 19532
@@ -37,12 +37,12 @@
    "slug": "kleiner-perkins",
    "csrf_header": "x-csrf-token",
    "status": 200,
-   "body_head": "{\"version\":{\"client\":{\"git\":\"13d6bf5ed7487491ede7adc40cc9636a778bcfc3\",\"date\":\"2026-12-10T18:55:16.109Z\"},\"server\":{\"git\":\"13d6bf5ed7487491ede7adc40cc9636a778bcfc3\",\"date\":\"2026-12-10T18:55:16.109Z\"}}"
+   "body_head": "{\"version\":{\"client\":{\"git\":\"3af075a493b6ce2256062ce4915bab127300876f\",\"date\":\"2026-12-10T20:16:36.808Z\"},\"server\":{\"git\":\"3af075a493b6ce2256062ce4915bab127300876f\",\"date\":\"2026-12-10T20:16:36.808Z\"}}"
   }
  ],
  "cookies": {
   "session": "eyJmbGFzaC\u2026",
-  "session.sig": "DS8EQzsTVb\u2026",
+  "session.sig": "I_FtPCsddj\u2026",
   "AWSALBAPP-0": "AAAAAAAAAA\u2026",
   "AWSALBAPP-1": "_remove_",
   "AWSALBAPP-2": "_remove_",
@@ -82,37 +82,37 @@
   {
    "variant": "query.searchQuery+promote",
    "jobs": 100,
-   "kw_hit_rate": 0.0
+   "kw_hit_rate": 0.02
   },
   {
    "variant": "query.searchQuery",
    "jobs": 100,
-   "kw_hit_rate": 0.0
+   "kw_hit_rate": 0.02
   },
   {
    "variant": "query.search",
    "jobs": 100,
-   "kw_hit_rate": 0.0
+   "kw_hit_rate": 0.02
   },
   {
    "variant": "query.text",
    "jobs": 100,
-   "kw_hit_rate": 0.0
+   "kw_hit_rate": 0.02
   },
   {
    "variant": "query.q",
    "jobs": 100,
-   "kw_hit_rate": 0.0
+   "kw_hit_rate": 0.02
   },
   {
    "variant": "top.searchQuery",
    "jobs": 100,
-   "kw_hit_rate": 0.0
+   "kw_hit_rate": 0.02
   },
   {
    "variant": "query.keywords",
    "jobs": 100,
-   "kw_hit_rate": 0.0
+   "kw_hit_rate": 0.02
   }
  ],
  "response_shape": {
@@ -127,7 +127,7 @@
   ],
   "meta": {
    "size": 100,
-   "sequence": "eyJfaWQiOiAiYWMxYmY4NGU0Nzk4OTkzZWJjOGFlNzQzOWFjNGZjYzkiLCAic2NvcmUiOiAxLjA1MTA2NDIwNjQzNTU3MX0="
+   "sequence": "eyJfaWQiOiAiN2RiMzkwM2Q4MTEwNjQ4Njk4YWUxN2JiMTc4OGFjNTEiLCAic2NvcmUiOiAxLjA1NTM0NjUxNjE0Nzc2MjR9"
   },
   "job_keys": [
    "applicationWindow",
@@ -155,105 +155,111 @@
  },
  "sample_job": {
   "applicationWindow": "{'status': 'accepting'}",
-  "applyUrl": "https://jobs.ashbyhq.com/secureframe/4df1e670-eb0d-4edb-8b96-c08165e8ce8b?utm_source=jobs.kleinerperkins.com",
-  "companyDomain": "secureframe.com",
-  "companyLogos": "{'manual': {'height': 160, 'src': 'https://dzh2zima160vx.cloudfront.net/logo/9f59ff2774381e68626fc87572a3133b_288_160?Expires=1861920000&Signature=Xp4uMRz8e5W8ZWVeaT502r-AxeOJ41pRgoSlhNPF2HgKLuwinJygE",
-  "companyId": "Secureframe",
-  "companySlug": "secureframe",
-  "companyName": "Secureframe",
-  "companyStaffCount": 126,
+  "applyUrl": "https://jobs.lever.co/CesiumAstro/76037ee3-83e2-40f8-84d2-065a89902e06?lever-source%5B%5D=jobs.kleinerperkins.com",
+  "companyDomain": "cesiumastro.com",
+  "companyLogos": "{'manual': {'height': 160, 'src': 'https://dzh2zima160vx.cloudfront.net/logo/98c3070fe0afcf727ee268fe053151b4_320_160?Expires=1861920000&Signature=LJSh3YJOlwyMCD512xfY5~BJahvSYTIiwaNYysNjIuMhVLdBjPgak",
+  "companyId": "CesiumAstro",
+  "companySlug": "cesiumastro",
+  "companyName": "CesiumAstro",
+  "companyStaffCount": 638,
   "considerHosted": false,
   "departments": [
-   "Product"
+   "Engineering"
   ],
   "jobTypes": [
    {
-    "id": "security-professional",
-    "label": "Security Professional",
-    "value": "security-professional"
+    "id": "electrical-engineer",
+    "label": "Electrical Engineer",
+    "value": "electrical-engineer"
    }
   ],
-  "jobFunctions": [],
+  "jobFunctions": [
+   {
+    "id": "Engineering",
+    "label": "Engineering",
+    "value": "Engineering"
+   }
+  ],
   "locations": [
-   "New York, New York, United States"
+   "Westminster, CO"
   ],
   "normalizedLocations": [
    {
-    "id": "New York, New York",
-    "label": "New York, New York",
-    "value": "New York, New York"
+    "id": "Westminster, Colorado",
+    "label": "Westminster, Colorado",
+    "value": "Westminster, Colorado"
    }
   ],
-  "salary": "{'period': {'label': 'Year', 'value': 'year'}, 'minValue': 140000, 'maxValue': 180000, 'currency': {'label': 'USD', 'value': 'USD'}, 'isOriginal': True}",
+  "salary": "{'period': {'label': 'Year', 'value': 'year'}, 'minValue': 158000, 'maxValue': 189000, 'currency': {'label': 'USD', 'value': 'USD'}, 'isOriginal': True}",
   "skills": [
    {
-    "id": "resume:Operational audits",
-    "label": "Operational Auditing",
-    "value": "resume:Operational audits"
+    "id": "resume:Processors",
+    "label": "Processors",
+    "value": "resume:Processors"
    },
    {
-    "id": "resume:Intune",
-    "label": "Intune",
-    "value": "resume:Intune"
+    "id": "resume:Budgeting",
+    "label": "Budgeting",
+    "value": "resume:Budgeting"
    },
    {
-    "id": "resume:Threat Hunting",
-    "label": "Threat Hunting",
-    "value": "resume:Threat Hunting"
+    "id": "resume:Signal Integrity",
+    "label": "Signal Integrity",
+    "value": "resume:Signal Integrity"
    },
    {
-    "id": "resume:Sentinel Log Manager",
-    "label": "Sentinel Log Manager",
-    "value": "resume:Sentinel Log Manager"
+    "id": "resume:Department of State",
+    "label": "Department of State",
+    "value": "resume:Department of State"
    },
    {
-    "id": "resume:Computer Security",
-    "label": "Computer Security",
-    "value": "resume:Computer Security"
+    "id": "resume:Hardware Design",
+    "label": "Hardware Design",
+    "value": "resume:Hardware Design"
    }
   ],
   "requiredSkills": [
    {
-    "id": "resume:Operational audits",
-    "label": "Operational Auditing",
-    "value": "resume:Operational audits"
+    "id": "resume:Processors",
+    "label": "Processors",
+    "value": "resume:Processors"
    },
    {
-    "id": "resume:Intune",
-    "label": "Intune",
-    "value": "resume:Intune"
+    "id": "resume:Budgeting",
+    "label": "Budgeting",
+    "value": "resume:Budgeting"
    },
    {
-    "id": "resume:Threat Hunting",
-    "label": "Threat Hunting",
-    "value": "resume:Threat Hunting"
+    "id": "resume:Signal Integrity",
+    "label": "Signal Integrity",
+    "value": "resume:Signal Integrity"
    }
   ],
   "preferredSkills": [
    {
-    "id": "resume:Sentinel Log Manager",
-    "label": "Sentinel Log Manager",
-    "value": "resume:Sentinel Log Manager"
+    "id": "resume:Department of State",
+    "label": "Department of State",
+    "value": "resume:Department of State"
    },
    {
-    "id": "resume:Computer Security",
-    "label": "Computer Security",
-    "value": "resume:Computer Security"
+    "id": "resume:Hardware Design",
+    "label": "Hardware Design",
+    "value": "resume:Hardware Design"
    },
    {
-    "id": "resume:Finance",
-    "label": "Finance",
-    "value": "resume:Finance"
+    "id": "resume:PCB design",
+    "label": "PCB design",
+    "value": "resume:PCB design"
    },
    {
-    "id": "resume:Security Operations",
-    "label": "Security Operations",
-    "value": "resume:Security Operations"
+    "id": "resume:Physics",
+    "label": "Physics",
+    "value": "resume:Physics"
    },
    {
-    "id": "resume:SMB",
-    "label": "SMB",
-    "value": "resume:SMB"
+    "id": "resume:Vehicles",
+    "label": "Vehicles",
+    "value": "resume:Vehicles"
    }
   ],
   "manager": false,
@@ -261,34 +267,21 @@
   "contractor": false,
   "considerLevels": [
    [
-    3,
-    4
-   ],
-   [
     5,
     6
+   ],
+   [
+    7,
+    8
    ]
   ],
+  "minYearsExp": 8,
+  "maxYearsExp": 12,
   "regions": [
    {
     "id": "North America",
     "label": "North America",
     "value": "North America"
-   },
-   {
-    "id": "Mid Atlantic",
-    "label": "Mid Atlantic",
-    "value": "Mid Atlantic"
-   },
-   {
-    "id": "Northeast",
-    "label": "Northeast",
-    "value": "Northeast"
-   },
-   {
-    "id": "East Coast",
-    "label": "East Coast",
-    "value": "East Coast"
    }
   ],
   "stages": [
@@ -306,23 +299,23 @@
   "fundingLV": "{'id': 'Growth', 'label': 'Growth', 'value': 'Growth'}",
   "markets": [
    {
-    "id": "Computer & Network Security",
-    "label": "Computer & Network Security",
-    "value": "Computer & Network Security"
+    "id": "Defense & Space",
+    "label": "Defense & Space",
+    "value": "Defense & Space"
    },
    {
-    "id": "Developer Tools",
-    "label": "Developer Tools",
-    "value": "Developer Tools"
+    "id": "Manufacturing",
+    "label": "Manufacturing",
+    "value": "Manufacturing"
    }
   ],
-  "timeStamp": "2026-12-10T00:00:00Z",
-  "title": "Product Manager, AI Security Operations",
-  "url": "https://jobs.ashbyhq.com/secureframe/4df1e670-eb0d-4edb-8b96-c08165e8ce8b",
-  "jobId": "4df1e670-eb0d-4edb-8b96-c08165e8ce8b",
-  "remote": true,
+  "timeStamp": "2026-12-10T23:45:30Z",
+  "title": "Staff Electrical Engineer \u2013 Command & Data Handling",
+  "url": "https://jobs.lever.co/CesiumAstro/76037ee3-83e2-40f8-84d2-065a89902e06",
+  "jobId": "76037ee3-83e2-40f8-84d2-065a89902e06",
+  "remote": false,
   "hybrid": false,
-  "scores": "{'score': 1001.1758053284422, 'matchScore': 0, 'ageScore': 0.9758053284421296, 'richnessScore': 2}",
+  "scores": "{'score': 1001.1881654267106, 'matchScore': 0, 'ageScore': 0.9881654267106481, 'richnessScore': 2}",
   "atsJobs": [],
   "matchingTalent": "{'count': 0, 'matches': []}",
   "jobSeniorities": [
@@ -330,10 +323,16 @@
     "id": "mid",
     "label": "Mid",
     "value": "mid"
+   },
+   {
+    "id": "senior",
+    "label": "Senior",
+    "value": "senior"
    }
   ],
   "jobSeniorityIds": [
-   "mid"
+   "mid",
+   "senior"
   ],
   "isFeatured": false
  },

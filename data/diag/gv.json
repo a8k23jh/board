@@ -1,6 +1,6 @@
 {
  "board": "gv",
- "run": "2026-12-10T19:56:06Z",
+ "run": "2026-12-11T10:25:27Z",
  "homepage": {
   "status": 200,
   "bytes": 26344
@@ -29,12 +29,12 @@
    "slug": "gv",
    "csrf_header": "x-csrf-token",
    "status": 200,
-   "body_head": "{\"version\":{\"client\":{\"git\":\"13d6bf5ed7487491ede7adc40cc9636a778bcfc3\",\"date\":\"2026-12-10T18:55:16.109Z\"},\"server\":{\"git\":\"13d6bf5ed7487491ede7adc40cc9636a778bcfc3\",\"date\":\"2026-12-10T18:55:16.109Z\"}}"
+   "body_head": "{\"version\":{\"client\":{\"git\":\"3af075a493b6ce2256062ce4915bab127300876f\",\"date\":\"2026-12-10T20:16:36.808Z\"},\"server\":{\"git\":\"3af075a493b6ce2256062ce4915bab127300876f\",\"date\":\"2026-12-10T20:16:36.808Z\"}}"
   }
  ],
  "cookies": {
   "session": "eyJmbGFzaC\u2026",
-  "session.sig": "ZbLmWPdyb9\u2026",
+  "session.sig": "YQ3D9sp_rv\u2026",
   "AWSALBAPP-0": "AAAAAAAAAA\u2026",
   "AWSALBAPP-1": "_remove_",
   "AWSALBAPP-2": "_remove_",
@@ -119,7 +119,7 @@
   ],
   "meta": {
    "size": 100,
-   "sequence": "eyJfaWQiOiAiZGE4MDYxYzBiODZlMjNmY2UwNDg2NTMyNWFjZWJjMzUiLCAic2NvcmUiOiAxLjEwMjMwNjE0OTEyNX0="
+   "sequence": "eyJfaWQiOiAiN2NkMTIxYWRhNWZhNDYxOTkyOWYyMjVkNzM2NDRlZGYiLCAic2NvcmUiOiAxLjEyMTkxMTE4OTAzMDg2NDJ9"
   },
   "job_keys": [
    "applicationWindow",
@@ -136,122 +136,127 @@
    "consultant",
    "contractor",
    "departments",
-   "fundingLV",
    "hybrid",
    "isFeatured",
    "jobFunctions",
    "jobId",
-   "jobSeniorities"
+   "jobSeniorities",
+   "jobSeniorityIds"
   ],
   "job_count": 100
  },
  "sample_job": {
   "applicationWindow": "{'status': 'accepting'}",
-  "applyUrl": "https://jobs.ashbyhq.com/dualentry/c1e1d8bb-4539-4b12-998f-3346b310dfe7?utm_source=jobs.gv.com",
-  "companyDomain": "dualentry.com",
-  "companyLogos": "{'manual': {'height': 160, 'src': 'https://dzh2zima160vx.cloudfront.net/logo/cde68db76bc23724e4cfd48b95a78f75_320_160?Expires=1861920000&Signature=qYdnt7QA48hgErpDzi~I4pZ097X7XcHW-adpZBHfZ1pesowvaXHBT",
-  "companyId": "DualEntry",
-  "companySlug": "dualentry",
-  "companyName": "DualEntry",
-  "companyStaffCount": 75,
+  "applyUrl": "https://jobs.lever.co/grailbio/8e7022e8-a5f3-484a-9311-5f0477fcd867?lever-source%5B%5D=jobs.gv.com",
+  "companyDomain": "grail.com",
+  "companyLogos": "{'manual': {'height': 160, 'src': 'https://dzh2zima160vx.cloudfront.net/logo/0575d317c21657d9520701f38a7b1553_201_160?Expires=1861920000&Signature=PlCGJ6A0jzGvFowrlqGk-edrJ8VOxcf9r6dOeiwyHxqK9kRUKrDEb",
+  "companyId": "Grail",
+  "companySlug": "grail",
+  "companyName": "Grail",
+  "companyStaffCount": 1077,
   "considerHosted": false,
   "departments": [
-   "Business Operations"
+   "Research & Development"
   ],
   "jobTypes": [
    {
-    "id": "product-manager",
-    "label": "Product Manager",
-    "value": "product-manager"
+    "id": "release-engineer",
+    "label": "DevOps",
+    "value": "release-engineer"
+   },
+   {
+    "id": "mechanical-engineer",
+    "label": "Mechanical Engineer",
+    "value": "mechanical-engineer"
    }
   ],
   "jobFunctions": [
    {
-    "id": "Product Management",
-    "label": "Product Management",
-    "value": "Product Management"
+    "id": "Engineering",
+    "label": "Engineering",
+    "value": "Engineering"
    }
   ],
   "locations": [
-   "USA"
+   "Durham, NC"
   ],
   "normalizedLocations": [
    {
-    "id": "United States",
-    "label": "United States",
-    "value": "United States"
+    "id": "Durham, North Carolina",
+    "label": "Durham, North Carolina",
+    "value": "Durham, North Carolina"
    }
   ],
-  "salary": "{'period': {'label': 'Year', 'value': 'year'}, 'minValue': 200000, 'maxValue': 200000, 'currency': {'label': 'USD', 'value': 'USD'}, 'isOriginal': True}",
+  "salary": "{'period': {'label': 'Year', 'value': 'year'}, 'minValue': 82000, 'maxValue': 102000, 'currency': {'label': 'USD', 'value': 'USD'}, 'isOriginal': True}",
   "skills": [
    {
-    "id": "resume:ERP",
-    "label": "ERP",
-    "value": "resume:ERP"
+    "id": "resume:Modeling",
+    "label": "Modeling",
+    "value": "resume:Modeling"
    },
    {
-    "id": "resume:B2B",
-    "label": "B2B",
-    "value": "resume:B2B"
+    "id": "resume:Quality Assurance",
+    "label": "Quality Assurance",
+    "value": "resume:Quality Assurance"
    },
    {
-    "id": "resume:Financial technology",
-    "label": "Financial technology",
-    "value": "resume:Financial technology"
+    "id": "resume:Process Engineering",
+    "label": "Process Engineering",
+    "value": "resume:Process Engineering"
    },
    {
-    "id": "resume:Finance",
-    "label": "Finance",
-    "value": "resume:Finance"
+    "id": "resume:Data Extraction",
+    "label": "Data Extraction",
+    "value": "resume:Data Extraction"
    },
    {
-    "id": "resume:Product Marketing",
-    "label": "Product Marketing",
-    "value": "resume:Product Marketing"
+    "id": "resume:Physics",
+    "label": "Physics",
+    "value": "resume:Physics"
    }
   ],
   "requiredSkills": [
    {
-    "id": "resume:ERP",
-    "label": "ERP",
-    "value": "resume:ERP"
+    "id": "resume:Modeling",
+    "label": "Modeling",
+    "value": "resume:Modeling"
    },
    {
-    "id": "resume:B2B",
-    "label": "B2B",
-    "value": "resume:B2B"
+    "id": "resume:Quality Assurance",
+    "label": "Quality Assurance",
+    "value": "resume:Quality Assurance"
    },
    {
-    "id": "resume:Financial technology",
-    "label": "Financial technology",
-    "value": "resume:Financial technology"
+    "id": "resume:Process Engineering",
+    "label": "Process Engineering",
+    "value": "resume:Process Engineering"
    }
   ],
   "preferredSkills": [
    {
-    "id": "resume:Finance",
-    "label": "Finance",
-    "value": "resume:Finance"
+    "id": "resume:Data Extraction",
+    "label": "Data Extraction",
+    "value": "resume:Data Extraction"
    },
    {
-    "id": "resume:Product Marketing",
-    "label": "Product Marketing",
-    "value": "resume:Product Marketing"
+    "id": "resume:Physics",
+    "label": "Physics",
+    "value": "resume:Physics"
    },
    {
-    "id": "resume:Marketing Strategy",
-    "label": "Marketing Strategy",
-    "value": "resume:Marketing Strategy"
+    "id": "resume:C#",
+    "label": "C#",
+    "value": "resume:C#"
    },
    {
-    "id": "resume:Operating Systems",
-    "label": "Operating Systems",
-    "value": "resume:Operating Systems"
+    "id": "resume:Regulatory Compliance",
+    "label": "Regulatory Compliance",
+    "value": "resume:Regulatory Compliance"
    },
    {
-    "id": "resume:Machine Learning",
-    "label": "Machine Learning",
-    "value": "resume:Machine Learning"
+    "id": "resume:Quantitative Analytics",
+    "label": "Quantitative Analytics",
+    "value": "resume:Quantitative Analytics"
    }
   ],
   "manager": false,
@@ -259,68 +264,48 @@
   "contractor": false,
   "considerLevels": [
    [
-    3,
-    4
+    1,
+    2
    ],
    [
-    5,
-    6
+    3,
+    4
    ]
   ],
+  "minYearsExp": 2,
   "regions": [
    {
     "id": "North America",
     "label": "North America",
     "value": "North America"
+   },
+   {
+    "id": "South Atlantic",
+    "label": "South Atlantic",
+    "value": "South Atlantic"
    }
   ],
   "stages": [
    {
-    "id": "10-100 employees",
-    "label": "10-100 employees",
-    "value": "10-100 employees"
-   },
-   {
-    "id": "Series A",
-    "label": "Series A",
-    "value": "Series A"
+    "id": "1000+ employees",
+    "label": "1000+ employees",
+    "value": "1000+ employees"
    }
   ],
-  "fundingLV": "{'id': 'Series A', 'label': 'Series A', 'value': 'Series A'}",
   "markets": [
    {
-    "id": "Accounting",
-    "label": "Accounting",
-    "value": "Accounting"
-   },
-   {
-    "id": "Enterprise Software",
-    "label": "Enterprise Software",
-    "value": "Enterprise Software"
-   },
-   {
-    "id": "Financial Services",
-    "label": "Financial Services",
-    "value": "Financial Services"
-   },
-   {
-    "id": "Fintech",
-    "label": "FinTech",
-    "value": "Fintech"
-   },
-   {
-    "id": "SaaS",
-    "label": "SaaS",
-    "value": "SaaS"
+    "id": "Biotech/Pharma",
+    "label": "Biotech/Pharma",
+    "value": "Biotech/Pharma"
    }
   ],
-  "timeStamp": "2026-12-10T00:00:00Z",
-  "title": "Special Projects Product Manager",
-  "url": "https://jobs.ashbyhq.com/dualentry/c1e1d8bb-4539-4b12-998f-3346b310dfe7",
-  "jobId": "c1e1d8bb-4539-4b12-998f-3346b310dfe7",
+  "timeStamp": "2026-12-11T03:51:15Z",
+  "title": "Automation Engineer 2 \u2013 Workflow Design & Modeling  #5000",
+  "url": "https://jobs.lever.co/grailbio/8e7022e8-a5f3-484a-9311-5f0477fcd867",
+  "jobId": "8e7022e8-a5f3-484a-9311-5f0477fcd867",
   "remote": false,
   "hybrid": false,
-  "scores": "{'score': 1001.1756073545513, 'matchScore': 0, 'ageScore': 0.9756073545513118, 'richnessScore': 2}",
+  "scores": "{'score': 1001.1932184887743, 'matchScore': 0, 'ageScore': 0.9932184887743055, 'richnessScore': 2}",
   "atsJobs": [],
   "matchingTalent": "{'count': 0, 'matches': []}",
   "jobSeniorities": [
