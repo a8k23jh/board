@@ -1,6 +1,6 @@
 {
  "board": "bessemer",
- "run": "2026-12-11T10:25:27Z",
+ "run": "2026-12-12T04:20:58Z",
  "homepage": {
   "status": 200,
   "bytes": 21542
@@ -45,12 +45,12 @@
    "slug": "bessemer-ventures",
    "csrf_header": "x-csrf-token",
    "status": 200,
-   "body_head": "{\"version\":{\"client\":{\"git\":\"3af075a493b6ce2256062ce4915bab127300876f\",\"date\":\"2026-12-10T20:16:36.808Z\"},\"server\":{\"git\":\"3af075a493b6ce2256062ce4915bab127300876f\",\"date\":\"2026-12-10T20:16:36.808Z\"}}"
+   "body_head": "{\"version\":{\"client\":{\"git\":\"9f9d64de0f5610e9ab8ca192a6d58447d68c7c3a\",\"date\":\"2026-12-11T22:03:55.544Z\"},\"server\":{\"git\":\"9f9d64de0f5610e9ab8ca192a6d58447d68c7c3a\",\"date\":\"2026-12-11T22:03:55.544Z\"}}"
   }
  ],
  "cookies": {
   "session": "eyJmbGFzaC\u2026",
-  "session.sig": "_jJJNv2eG2\u2026",
+  "session.sig": "5e-ZulCaU_\u2026",
   "AWSALBAPP-0": "AAAAAAAAAA\u2026",
   "AWSALBAPP-1": "_remove_",
   "AWSALBAPP-2": "_remove_",
@@ -135,7 +135,7 @@
   ],
   "meta": {
    "size": 100,
-   "sequence": "eyJfaWQiOiAiMDE0ZTQyYjZiYmU0NDUxOWJjYjg4NWMwN2UzNjY3ODciLCAic2NvcmUiOiAxLjEyMTYyOTQ2NTAzMzE3OX0="
+   "sequence": "eyJfaWQiOiAiZjZhYWQxZDJhNGZmYjYxMGYxYzk4N2QwNGIxMjEzYzkiLCAic2NvcmUiOiAxLjEzMzgyMjk5MDU4NjAzNH0="
   },
   "job_keys": [
    "applicationWindow",
@@ -152,33 +152,38 @@
    "consultant",
    "contractor",
    "departments",
-   "fundingLV",
    "hybrid",
    "isFeatured",
    "jobFunctions",
    "jobId",
-   "jobSeniorities"
+   "jobSeniorities",
+   "jobSeniorityIds"
   ],
   "job_count": 100
  },
  "sample_job": {
   "applicationWindow": "{'status': 'accepting'}",
-  "applyUrl": "https://jobs.ashbyhq.com/fal-ai/5f5efb14-ad35-4799-ab6b-ae7a8827681d?utm_source=jobs.bvp.com",
-  "companyDomain": "fal.ai",
-  "companyLogos": "{'manual': {'height': 160, 'src': 'https://dzh2zima160vx.cloudfront.net/logo/c557aab99bd1952bf1084e25f574bead_128_160?Expires=1861920000&Signature=qcWsN1DqjMzE1gbXZ8ylby-Ho5sleUSa2MbpPXo6oBLqLjsasCQl8",
-  "companyId": "Features and Labels",
-  "companySlug": "features-and-labels",
-  "companyName": "Fal",
-  "companyStaffCount": 162,
+  "applyUrl": "https://jobs.lever.co/luxurypresence/43581e0f-78cb-43ab-868a-566d2f670e39?lever-source%5B%5D=jobs.bvp.com",
+  "companyDomain": "luxurypresence.com",
+  "companyLogos": "{'manual': {'height': 160, 'src': 'https://dzh2zima160vx.cloudfront.net/logo/424eb3e37fb66a630c9d32c094fc61ca_240_160?Expires=1861920000&Signature=fSYTtnn23iqcoOJZzNYirZId9dUZkkwnb~4MnrzRI4y4YiuGpAjFW",
+  "companyId": "Luxury Presence",
+  "companySlug": "luxury-presence",
+  "companyName": "Luxury Presence",
+  "companyStaffCount": 906,
   "considerHosted": false,
   "departments": [
-   "Marketing"
+   "Operations"
   ],
   "jobTypes": [
    {
-    "id": "partner-marketing",
-    "label": "Partner Marketing Manager",
-    "value": "partner-marketing"
+    "id": "sales-enablement",
+    "label": "Sales Enablement",
+    "value": "sales-enablement"
+   },
+   {
+    "id": "people-manager",
+    "label": "People Manager",
+    "value": "people-manager"
    }
   ],
   "jobFunctions": [
@@ -186,105 +191,116 @@
     "id": "Marketing",
     "label": "Marketing",
     "value": "Marketing"
+   },
+   {
+    "id": "Sales",
+    "label": "Sales",
+    "value": "Sales"
    }
   ],
   "locations": [
-   "Remote - USA"
+   "Austin, TX"
   ],
   "normalizedLocations": [
    {
-    "id": "United States",
-    "label": "United States",
-    "value": "United States"
+    "id": "Austin, Texas",
+    "label": "Austin, Texas",
+    "value": "Austin, Texas"
    }
   ],
-  "salary": "{'period': {'label': 'Year', 'value': 'year'}, 'minValue': 200000, 'maxValue': 250000, 'currency': {'label': 'USD', 'value': 'USD'}, 'isOriginal': True}",
+  "salary": "{'period': {'label': 'Year', 'value': 'year'}, 'minValue': 200000, 'maxValue': 230000, 'currency': {'label': 'USD', 'value': 'USD'}, 'isOriginal': True}",
   "skills": [
    {
-    "id": "resume:Cloud Infrastructure",
-    "label": "Cloud Infrastructure",
-    "value": "resume:Cloud Infrastructure"
+    "id": "resume:Business Intelligence",
+    "label": "Business Intelligence",
+    "value": "resume:Business Intelligence"
    },
    {
-    "id": "resume:Marketing",
-    "label": "Marketing",
-    "value": "resume:Marketing"
+    "id": "resume:People Development",
+    "label": "People Development",
+    "value": "resume:People Development"
    },
    {
-    "id": "resume:Strategic Thinking",
-    "label": "Strategic Thinking",
-    "value": "resume:Strategic Thinking"
+    "id": "resume:SaaS",
+    "label": "Software as a Service",
+    "value": "resume:SaaS"
    },
    {
-    "id": "resume:Campaign Development",
-    "label": "Campaign Development",
-    "value": "resume:Campaign Development"
+    "id": "resume:Supply Chain Management",
+    "label": "Supply Chain Management",
+    "value": "resume:Supply Chain Management"
    },
    {
-    "id": "resume:Mandarin Chinese",
-    "label": "Mandarin Chinese",
-    "value": "resume:Mandarin Chinese"
+    "id": "resume:Learning Management Systems",
+    "label": "Learning Management Systems",
+    "value": "resume:Learning Management Systems"
    }
   ],
   "requiredSkills": [
    {
-    "id": "resume:Cloud Infrastructure",
-    "label": "Cloud Infrastructure",
-    "value": "resume:Cloud Infrastructure"
+    "id": "resume:Business Intelligence",
+    "label": "Business Intelligence",
+    "value": "resume:Business Intelligence"
    },
    {
-    "id": "resume:Marketing",
-    "label": "Marketing",
-    "value": "resume:Marketing"
+    "id": "resume:People Development",
+    "label": "People Development",
+    "value": "resume:People Development"
    },
    {
-    "id": "resume:Strategic Thinking",
-    "label": "Strategic Thinking",
-    "value": "resume:Strategic Thinking"
+    "id": "resume:SaaS",
+    "label": "Software as a Service",
+    "value": "resume:SaaS"
    }
   ],
   "preferredSkills": [
    {
-    "id": "resume:Campaign Development",
-    "label": "Campaign Development",
-    "value": "resume:Campaign Development"
+    "id": "resume:Supply Chain Management",
+    "label": "Supply Chain Management",
+    "value": "resume:Supply Chain Management"
    },
    {
-    "id": "resume:Mandarin Chinese",
-    "label": "Mandarin Chinese",
-    "value": "resume:Mandarin Chinese"
+    "id": "resume:Learning Management Systems",
+    "label": "Learning Management Systems",
+    "value": "resume:Learning Management Systems"
    },
    {
-    "id": "resume:Infrastructure",
-    "label": "Infrastructure",
-    "value": "resume:Infrastructure"
+    "id": "resume:Salesforce",
+    "label": "Salesforce",
+    "value": "resume:Salesforce"
    },
    {
-    "id": "resume:Relationship Management",
-    "label": "Relationship Management",
-    "value": "resume:Relationship Management"
+    "id": "resume:Analytics",
+    "label": "Analytics",
+    "value": "resume:Analytics"
    },
    {
-    "id": "resume:Ideation",
-    "label": "Ideation",
-    "value": "resume:Ideation"
+    "id": "resume:Management Training",
+    "label": "Management Training",
+    "value": "resume:Management Training"
    }
   ],
-  "manager": false,
+  "manager": true,
   "consultant": false,
   "contractor": false,
   "considerLevels": [
    [
     5,
     6
-   ],
-   [
-    7,
-    8
    ]
   ],
-  "minYearsExp": 8,
+  "minYearsExp": 7,
   "regions": [
+   {
+    "id": "West South",
+    "label": "Southwestern US",
+    "value": "West South"
+   },
+   {
+    "id": "Central US",
+    "label": "Central US",
+    "value": "Central US"
+   },
    {
     "id": "North America",
     "label": "North America",
@@ -296,32 +312,34 @@
     "id": "100-1000 employees",
     "label": "100-1000 employees",
     "value": "100-1000 employees"
-   },
-   {
-    "id": "Series A",
-    "label": "Series A",
-    "value": "Series A"
    }
   ],
-  "fundingLV": "{'id': 'Series A', 'label': 'Series A', 'value': 'Series A'}",
   "markets": [
    {
-    "id": "Developer Tools",
-    "label": "Developer Tools",
-    "value": "Developer Tools"
+    "id": "Marketing and Advertising",
+    "label": "Marketing and Advertising",
+    "value": "Marketing and Advertising"
    }
   ],
-  "timeStamp": "2026-12-11T00:00:00Z",
-  "title": "Partner Marketing",
-  "url": "https://jobs.ashbyhq.com/fal-ai/5f5efb14-ad35-4799-ab6b-ae7a8827681d",
-  "jobId": "5f5efb14-ad35-4799-ab6b-ae7a8827681d",
-  "remote": true,
+  "timeStamp": "2026-12-11T21:59:15Z",
+  "title": "Head of Training & Enablement - Austin, TX",
+  "url": "https://jobs.lever.co/luxurypresence/43581e0f-78cb-43ab-868a-566d2f670e39",
+  "jobId": "43581e0f-78cb-43ab-868a-566d2f670e39",
+  "remote": false,
   "hybrid": false,
-  "scores": "{'score': 1001.1878037910393, 'matchScore': 0, 'ageScore': 0.9878037910393519, 'richnessScore': 2}",
+  "scores": "{'score': 1001.197784190255, 'matchScore': 0, 'ageScore': 0.9977841902550154, 'richnessScore': 2}",
   "atsJobs": [],
   "matchingTalent": "{'count': 0, 'matches': []}",
-  "jobSeniorities": [],
-  "jobSeniorityIds": [],
+  "jobSeniorities": [
+   {
+    "id": "director",
+    "label": "Director/Senior Director",
+    "value": "director"
+   }
+  ],
+  "jobSeniorityIds": [
+   "director"
+  ],
   "isFeatured": false
  },
  "search_mode": {
