@@ -1,6 +1,6 @@
 {
  "board": "firstround",
- "run": "2026-12-12T19:54:34Z",
+ "run": "2026-12-13T08:44:41Z",
  "homepage": {
   "status": 200,
   "bytes": 17419
@@ -42,7 +42,7 @@
  ],
  "cookies": {
   "session": "eyJmbGFzaC\u2026",
-  "session.sig": "nTQXxcXwnY\u2026",
+  "session.sig": "NfyaMWJ3J9\u2026",
   "AWSALBAPP-0": "AAAAAAAAAA\u2026",
   "AWSALBAPP-1": "_remove_",
   "AWSALBAPP-2": "_remove_",
@@ -127,7 +127,7 @@
   ],
   "meta": {
    "size": 100,
-   "sequence": "eyJfaWQiOiAiM2FiYzE0NDI5YWI1NmJhNjMwNWI2NjM0YTE1ZTYxMDIiLCAic2NvcmUiOiAxLjA0MTcwMzQwNzYzNjU3NH0="
+   "sequence": "eyJfaWQiOiAiOGI4MGI0YzZjODVhMmI2ZDgyNGY2MWZjYmRjY2ExMzAiLCAic2NvcmUiOiAxLjAyMzY3ODY3OTMwMTY5NzZ9"
   },
   "job_keys": [
    "applicationWindow",
@@ -168,14 +168,14 @@
   ],
   "jobTypes": [
    {
-    "id": "mechatronics-engineer",
-    "label": "Mechatronics Engineer",
-    "value": "mechatronics-engineer"
-   },
-   {
     "id": "engineer",
     "label": "Engineer",
     "value": "engineer"
+   },
+   {
+    "id": "mechatronics-engineer",
+    "label": "Mechatronics Engineer",
+    "value": "mechatronics-engineer"
    },
    {
     "id": "mechanical-engineer",
@@ -203,63 +203,14 @@
   "salary": "{'period': {'label': 'Year', 'value': 'year'}, 'minValue': 150000, 'maxValue': 250000, 'currency': {'label': 'USD', 'value': 'USD'}, 'isOriginal': True}",
   "skills": [
    {
-    "id": "resume:Machine Learning",
-    "label": "Machine Learning",
-    "value": "resume:Machine Learning"
-   },
-   {
-    "id": "resume:Sensors",
-    "label": "Sensors",
-    "value": "resume:Sensors"
-   },
-   {
-    "id": "resume:Wearables",
-    "label": "Wearables",
-    "value": "resume:Wearables"
-   },
-   {
     "id": "resume:Research",
     "label": "Research",
     "value": "resume:Research"
    },
    {
-    "id": "resume:Electromechanics",
-    "label": "Electromechanics",
-    "value": "resume:Electromechanics"
-   }
-  ],
-  "requiredSkills": [
-   {
-    "id": "resume:Machine Learning",
-    "label": "Machine Learning",
-    "value": "resume:Machine Learning"
-   },
-   {
-    "id": "resume:Sensors",
-    "label": "Sensors",
-    "value": "resume:Sensors"
-   },
-   {
-    "id": "resume:Wearables",
-    "label": "Wearables",
-    "value": "resume:Wearables"
-   }
-  ],
-  "preferredSkills": [
-   {
-    "id": "resume:Research",
-    "label": "Research",
-    "value": "resume:Research"
-   },
-   {
-    "id": "resume:Electromechanics",
-    "label": "Electromechanics",
-    "value": "resume:Electromechanics"
-   },
-   {
-    "id": "resume:CAD",
-    "label": "CAD",
-    "value": "resume:CAD"
+    "id": "resume:Mechatronics",
+    "label": "Mechatronics",
+    "value": "resume:Mechatronics"
    },
    {
     "id": "resume:Artificial Intelligence",
@@ -267,9 +218,58 @@
     "value": "resume:Artificial Intelligence"
    },
    {
-    "id": "resume:Data Collection",
-    "label": "Data Collection",
-    "value": "resume:Data Collection"
+    "id": "resume:Machine Learning",
+    "label": "Machine Learning",
+    "value": "resume:Machine Learning"
+   },
+   {
+    "id": "resume:Wearables",
+    "label": "Wearables",
+    "value": "resume:Wearables"
+   }
+  ],
+  "requiredSkills": [
+   {
+    "id": "resume:Research",
+    "label": "Research",
+    "value": "resume:Research"
+   },
+   {
+    "id": "resume:Mechatronics",
+    "label": "Mechatronics",
+    "value": "resume:Mechatronics"
+   },
+   {
+    "id": "resume:Artificial Intelligence",
+    "label": "Artificial Intelligence",
+    "value": "resume:Artificial Intelligence"
+   }
+  ],
+  "preferredSkills": [
+   {
+    "id": "resume:Machine Learning",
+    "label": "Machine Learning",
+    "value": "resume:Machine Learning"
+   },
+   {
+    "id": "resume:Wearables",
+    "label": "Wearables",
+    "value": "resume:Wearables"
+   },
+   {
+    "id": "resume:Robotics",
+    "label": "Robotics",
+    "value": "resume:Robotics"
+   },
+   {
+    "id": "resume:Electromechanics",
+    "label": "Electromechanics",
+    "value": "resume:Electromechanics"
+   },
+   {
+    "id": "resume:Supply Chain Management",
+    "label": "Supply Chain Management",
+    "value": "resume:Supply Chain Management"
    }
   ],
   "manager": false,
@@ -289,14 +289,14 @@
   "maxYearsExp": 6,
   "regions": [
    {
-    "id": "North America",
-    "label": "North America",
-    "value": "North America"
-   },
-   {
     "id": "West Coast",
     "label": "West Coast",
     "value": "West Coast"
+   },
+   {
+    "id": "North America",
+    "label": "North America",
+    "value": "North America"
    },
    {
     "id": "Pacific States",
@@ -330,7 +330,7 @@
   "jobId": "8fd3c601-011b-46f8-8a57-33e877e95615",
   "remote": false,
   "hybrid": false,
-  "scores": "{'score': 1001.176167785598, 'matchScore': 0, 'ageScore': 0.9761677855979938, 'richnessScore': 2}",
+  "scores": "{'score': 1001.1595919812014, 'matchScore': 0, 'ageScore': 0.9595919812013889, 'richnessScore': 2}",
   "atsJobs": [],
   "matchingTalent": "{'count': 0, 'matches': []}",
   "jobSeniorities": [
