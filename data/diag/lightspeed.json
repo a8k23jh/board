@@ -1,6 +1,6 @@
 {
  "board": "lightspeed",
- "run": "2026-12-14T01:09:15Z",
+ "run": "2026-12-14T15:51:44Z",
  "homepage": {
   "status": 200,
   "bytes": 21358
@@ -42,7 +42,7 @@
  ],
  "cookies": {
   "session": "eyJmbGFzaC\u2026",
-  "session.sig": "HKMUYYuaqv\u2026",
+  "session.sig": "PkwWr2GcCi\u2026",
   "AWSALBAPP-0": "AAAAAAAAAA\u2026",
   "AWSALBAPP-1": "_remove_",
   "AWSALBAPP-2": "_remove_",
@@ -127,7 +127,7 @@
   ],
   "meta": {
    "size": 100,
-   "sequence": "eyJfaWQiOiAiZGQ1ZjYwYzQ0MDgxNDZiMzA4OWQzYzg2ZWQxNDFjN2MiLCAic2NvcmUiOiAxLjEwMDYwODg5ODM5MjM2MTJ9"
+   "sequence": "eyJfaWQiOiAiMmIyOWI2ZmE4MTE3OGQ2ZGQ5MTFkZmYwMDg5YzE3NDciLCAic2NvcmUiOiAxLjA4MDE3NDE3MDg5MTk3NTR9"
   },
   "job_keys": [
    "applicationWindow",
@@ -155,105 +155,131 @@
  },
  "sample_job": {
   "applicationWindow": "{'status': 'accepting'}",
-  "applyUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5323469007?gh_jid=5323469007",
-  "companyDomain": "anduril.com",
-  "companyLogos": "{'manual': {'height': 160, 'src': 'https://dzh2zima160vx.cloudfront.net/logo/1d88ae975c1da94cefaeb3234d6fb00f_238_160?Expires=1861920000&Signature=nPYp1JlJZNMHspk2VuS1aXOsrIHWSiYZCa1mo5aQgLIbL2xCLdDD0",
-  "companyId": "Anduril Industries",
-  "companySlug": "anduril-industries",
-  "companyName": "Anduril Industries",
-  "companyStaffCount": 10148,
+  "applyUrl": "https://www.comeet.com/jobs/cyera/17.008/sales-operations-manager-americas/FF.574",
+  "companyDomain": "cyera.io",
+  "companyLogos": "{'manual': {'height': 160, 'src': 'https://dzh2zima160vx.cloudfront.net/logo/ec6d92aec09bf6716dbbd9d50089a4ec_208_160?Expires=1861920000&Signature=hr9QoUI4iKYF8Hn~HoiixG3elVHvWPoII2QRBQjO8zeSQJpeGQNuP",
+  "companyId": "Cyera",
+  "companySlug": "cyera",
+  "companyName": "Cyera",
+  "companyStaffCount": 1776,
   "considerHosted": false,
   "departments": [
-   "Tech Maneuver Dominance Div Engineering : Tactical Effects Engineering : Technical Program Management"
+   "Sales"
   ],
   "jobTypes": [
    {
-    "id": "technical-program-manager",
-    "label": "Technical Program Manager",
-    "value": "technical-program-manager"
+    "id": "sales",
+    "label": "Sales",
+    "value": "sales"
+   },
+   {
+    "id": "operations-manager",
+    "label": "Operations Manager",
+    "value": "operations-manager"
+   },
+   {
+    "id": "sales-all",
+    "label": "Sales",
+    "value": "sales-all"
+   },
+   {
+    "id": "sales-professional",
+    "label": "Sales Professional",
+    "value": "sales-professional"
    }
   ],
-  "jobFunctions": [],
+  "jobFunctions": [
+   {
+    "id": "Sales",
+    "label": "Sales",
+    "value": "Sales"
+   },
+   {
+    "id": "Distribution",
+    "label": "Distribution",
+    "value": "Distribution"
+   }
+  ],
   "locations": [
-   "Costa Mesa, California, United States"
+   "US Remote"
   ],
   "normalizedLocations": [
    {
-    "id": "Costa Mesa, California",
-    "label": "Costa Mesa, California",
-    "value": "Costa Mesa, California"
+    "id": "United States",
+    "label": "United States",
+    "value": "United States"
    }
   ],
-  "salary": "{'period': {'label': 'Year', 'value': 'year'}, 'minValue': 167000, 'maxValue': 222000, 'currency': {'label': 'USD', 'value': 'USD'}, 'isOriginal': True}",
+  "salary": "{'period': {'label': 'Year', 'value': 'year'}, 'minValue': 195000, 'maxValue': 225000, 'currency': {'label': 'USD', 'value': 'USD'}, 'isOriginal': True}",
   "skills": [
    {
-    "id": "resume:3D",
-    "label": "3D",
-    "value": "resume:3D"
+    "id": "resume:Artificial Intelligence",
+    "label": "Artificial Intelligence",
+    "value": "resume:Artificial Intelligence"
    },
    {
-    "id": "resume:Risk Management",
-    "label": "Risk Management",
-    "value": "resume:Risk Management"
+    "id": "resume:B2B",
+    "label": "B2B",
+    "value": "resume:B2B"
    },
    {
-    "id": "resume:Jira",
-    "label": "Jira",
-    "value": "resume:Jira"
+    "id": "resume:Salesforce",
+    "label": "Salesforce",
+    "value": "resume:Salesforce"
    },
    {
-    "id": "resume:Robotics",
-    "label": "Robotics",
-    "value": "resume:Robotics"
+    "id": "resume:Team Leadership",
+    "label": "Team Leadership",
+    "value": "resume:Team Leadership"
    },
    {
-    "id": "resume:Drones",
-    "label": "Drones",
-    "value": "resume:Drones"
+    "id": "resume:SaaS",
+    "label": "Software as a Service",
+    "value": "resume:SaaS"
    }
   ],
   "requiredSkills": [
    {
-    "id": "resume:3D",
-    "label": "3D",
-    "value": "resume:3D"
+    "id": "resume:Artificial Intelligence",
+    "label": "Artificial Intelligence",
+    "value": "resume:Artificial Intelligence"
    },
    {
-    "id": "resume:Risk Management",
-    "label": "Risk Management",
-    "value": "resume:Risk Management"
+    "id": "resume:B2B",
+    "label": "B2B",
+    "value": "resume:B2B"
    },
    {
-    "id": "resume:Jira",
-    "label": "Jira",
-    "value": "resume:Jira"
+    "id": "resume:Salesforce",
+    "label": "Salesforce",
+    "value": "resume:Salesforce"
    }
   ],
   "preferredSkills": [
    {
-    "id": "resume:Robotics",
-    "label": "Robotics",
-    "value": "resume:Robotics"
+    "id": "resume:Team Leadership",
+    "label": "Team Leadership",
+    "value": "resume:Team Leadership"
    },
    {
-    "id": "resume:Drones",
-    "label": "Drones",
-    "value": "resume:Drones"
+    "id": "resume:SaaS",
+    "label": "Software as a Service",
+    "value": "resume:SaaS"
    },
    {
-    "id": "resume:Program Management",
-    "label": "Program Management",
-    "value": "resume:Program Management"
+    "id": "resume:Finance",
+    "label": "Finance",
+    "value": "resume:Finance"
    },
    {
-    "id": "resume:Computer Vision",
-    "label": "Computer Vision",
-    "value": "resume:Computer Vision"
+    "id": "resume:Revenue Operations",
+    "label": "Revenue Operations",
+    "value": "resume:Revenue Operations"
    },
    {
-    "id": "resume:Operating Systems",
-    "label": "Operating Systems",
-    "value": "resume:Operating Systems"
+    "id": "resume:Data Governance",
+    "label": "Data Governance",
+    "value": "resume:Data Governance"
    }
   ],
   "manager": false,
@@ -261,30 +287,21 @@
   "contractor": false,
   "considerLevels": [
    [
-    5,
-    6
+    3,
+    4
    ],
    [
-    7,
-    8
+    5,
+    6
    ]
   ],
-  "minYearsExp": 8,
+  "minYearsExp": 6,
+  "maxYearsExp": 9,
   "regions": [
-   {
-    "id": "Pacific States",
-    "label": "Pacific States",
-    "value": "Pacific States"
-   },
    {
     "id": "North America",
     "label": "North America",
     "value": "North America"
-   },
-   {
-    "id": "West Coast",
-    "label": "West Coast",
-    "value": "West Coast"
    }
   ],
   "stages": [
@@ -302,29 +319,29 @@
   "fundingLV": "{'id': 'Growth', 'label': 'Growth', 'value': 'Growth'}",
   "markets": [
    {
-    "id": "Defense & Space",
-    "label": "Defense & Space",
-    "value": "Defense & Space"
+    "id": "Computer & Network Security",
+    "label": "Computer & Network Security",
+    "value": "Computer & Network Security"
    }
   ],
-  "timeStamp": "2026-12-13T14:18:01Z",
-  "title": "Senior Technical Program Manager",
-  "url": "https://boards.greenhouse.io/andurilindustries/jobs/5323469007?gh_jid=5323469007",
-  "jobId": "5323469007",
-  "remote": false,
+  "timeStamp": "2026-12-14T02:28:56Z",
+  "title": "Sales Operations Manager, Americas",
+  "url": "https://www.comeet.com/jobs/cyera/17.008/sales-operations-manager-americas/FF.574",
+  "jobId": "FF.574",
+  "remote": true,
   "hybrid": false,
-  "scores": "{'score': 1001.187204166137, 'matchScore': 0, 'ageScore': 0.9872041661369598, 'richnessScore': 2}",
+  "scores": "{'score': 1001.1837996348298, 'matchScore': 0, 'ageScore': 0.9837996348298611, 'richnessScore': 2}",
   "atsJobs": [],
   "matchingTalent": "{'count': 0, 'matches': []}",
   "jobSeniorities": [
    {
-    "id": "senior",
-    "label": "Senior",
-    "value": "senior"
+    "id": "mid",
+    "label": "Mid",
+    "value": "mid"
    }
   ],
   "jobSeniorityIds": [
-   "senior"
+   "mid"
   ],
   "isFeatured": false
  },

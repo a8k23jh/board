@@ -1,6 +1,6 @@
 {
  "board": "ivp",
- "run": "2026-12-14T01:09:15Z",
+ "run": "2026-12-14T15:51:44Z",
  "homepage": {
   "status": 200,
   "bytes": 19670
@@ -26,7 +26,7 @@
  ],
  "cookies": {
   "session": "eyJmbGFzaC\u2026",
-  "session.sig": "ABp-WyZXId\u2026",
+  "session.sig": "HXuXkuzBTi\u2026",
   "AWSALBAPP-0": "AAAAAAAAAA\u2026",
   "AWSALBAPP-1": "_remove_",
   "AWSALBAPP-2": "_remove_",
@@ -111,7 +111,7 @@
   ],
   "meta": {
    "size": 100,
-   "sequence": "eyJfaWQiOiAiZDQ5YzMwNzc4ZjZiODU1MjAxNmMxMWJiYWUzMjM3NmUiLCAic2NvcmUiOiAxLjA4MjE0NjcxOTQwOTMzNjR9"
+   "sequence": "eyJfaWQiOiAiZmU0Yjk4MGFmMDYwMTUxNDk5M2Y2ZTQyYjhjYTA5YzgiLCAic2NvcmUiOiAxLjA2NzIxMDIyOTgwOTAyNzh9"
   },
   "job_keys": [
    "applicationWindow",
@@ -139,7 +139,7 @@
  },
  "sample_job": {
   "applicationWindow": "{'status': 'accepting'}",
-  "applyUrl": "https://www.brex.com/careers/8984569002?gh_jid=8984569002",
+  "applyUrl": "https://www.brex.com/careers/8984568002?gh_jid=8984568002",
   "companyDomain": "brex.com",
   "companyLogos": "{'manual': {'height': 160, 'src': 'https://dzh2zima160vx.cloudfront.net/logo/3f2aa579751cea124ad807326f6a985b_192_160?Expires=1861920000&Signature=Wu5piHHl3U5fi-NhKB8WMrOoJBgsm9khtv6eWfwfp3CgMiI7ud9~y",
   "companyId": "Brex",
@@ -152,9 +152,9 @@
   ],
   "jobTypes": [
    {
-    "id": "sales-professional",
-    "label": "Sales Professional",
-    "value": "sales-professional"
+    "id": "sales",
+    "label": "Sales",
+    "value": "sales"
    },
    {
     "id": "people-manager",
@@ -167,9 +167,9 @@
     "value": "sales-all"
    },
    {
-    "id": "sales",
-    "label": "Sales",
-    "value": "sales"
+    "id": "sales-professional",
+    "label": "Sales Professional",
+    "value": "sales-professional"
    }
   ],
   "jobFunctions": [
@@ -180,32 +180,17 @@
    }
   ],
   "locations": [
-   "Seattle, Washington, United States"
+   "San Francisco, California, United States"
   ],
   "normalizedLocations": [
    {
-    "id": "Seattle, Washington",
-    "label": "Seattle, Washington",
-    "value": "Seattle, Washington"
+    "id": "San Francisco, California",
+    "label": "San Francisco, California",
+    "value": "San Francisco, California"
    }
   ],
   "salary": "{'period': {'label': 'Year', 'value': 'year'}, 'minValue': 343520, 'maxValue': 429400, 'currency': {'label': 'USD', 'value': 'USD'}, 'isOriginal': True}",
   "skills": [
-   {
-    "id": "resume:Financial Products",
-    "label": "Financial Products",
-    "value": "resume:Financial Products"
-   },
-   {
-    "id": "resume:Compliance",
-    "label": "Compliance",
-    "value": "resume:Compliance"
-   },
-   {
-    "id": "resume:Follow through",
-    "label": "Follow through",
-    "value": "resume:Follow through"
-   },
    {
     "id": "resume:Onboarding",
     "label": "Onboarding",
@@ -215,9 +200,12 @@
     "id": "resume:Marketing",
     "label": "Marketing",
     "value": "resume:Marketing"
-   }
-  ],
-  "requiredSkills": [
+   },
+   {
+    "id": "resume:Follow through",
+    "label": "Follow through",
+    "value": "resume:Follow through"
+   },
    {
     "id": "resume:Financial Products",
     "label": "Financial Products",
@@ -227,6 +215,18 @@
     "id": "resume:Compliance",
     "label": "Compliance",
     "value": "resume:Compliance"
+   }
+  ],
+  "requiredSkills": [
+   {
+    "id": "resume:Onboarding",
+    "label": "Onboarding",
+    "value": "resume:Onboarding"
+   },
+   {
+    "id": "resume:Marketing",
+    "label": "Marketing",
+    "value": "resume:Marketing"
    },
    {
     "id": "resume:Follow through",
@@ -236,14 +236,14 @@
   ],
   "preferredSkills": [
    {
-    "id": "resume:Onboarding",
-    "label": "Onboarding",
-    "value": "resume:Onboarding"
+    "id": "resume:Financial Products",
+    "label": "Financial Products",
+    "value": "resume:Financial Products"
    },
    {
-    "id": "resume:Marketing",
-    "label": "Marketing",
-    "value": "resume:Marketing"
+    "id": "resume:Compliance",
+    "label": "Compliance",
+    "value": "resume:Compliance"
    }
   ],
   "manager": true,
@@ -251,6 +251,11 @@
   "contractor": false,
   "considerLevels": [],
   "regions": [
+   {
+    "id": "West Coast",
+    "label": "West Coast",
+    "value": "West Coast"
+   },
    {
     "id": "Pacific States",
     "label": "Pacific States",
@@ -260,16 +265,6 @@
     "id": "North America",
     "label": "North America",
     "value": "North America"
-   },
-   {
-    "id": "Northwest",
-    "label": "Northwest",
-    "value": "Northwest"
-   },
-   {
-    "id": "West Coast",
-    "label": "West Coast",
-    "value": "West Coast"
    }
   ],
   "stages": [
@@ -286,13 +281,13 @@
     "value": "Fintech"
    }
   ],
-  "timeStamp": "2026-12-13T01:31:49Z",
+  "timeStamp": "2026-12-13T01:31:37Z",
   "title": "Head of Small Business & Startup Sales",
-  "url": "https://www.brex.com/careers/8984569002?gh_jid=8984569002",
-  "jobId": "8984569002",
+  "url": "https://www.brex.com/careers/8984568002?gh_jid=8984568002",
+  "jobId": "8984568002",
   "remote": false,
   "hybrid": false,
-  "scores": "{'score': 1001.1690932982935, 'matchScore': 0, 'ageScore': 0.9690932982935957, 'richnessScore': 2}",
+  "scores": "{'score': 1001.1489304858029, 'matchScore': 0, 'ageScore': 0.948930485802855, 'richnessScore': 2}",
   "atsJobs": [],
   "matchingTalent": "{'count': 0, 'matches': []}",
   "jobSeniorities": [

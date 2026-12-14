@@ -1,6 +1,6 @@
 {
  "board": "firstround",
- "run": "2026-12-14T01:09:15Z",
+ "run": "2026-12-14T15:51:44Z",
  "homepage": {
   "status": 200,
   "bytes": 17419
@@ -42,7 +42,7 @@
  ],
  "cookies": {
   "session": "eyJmbGFzaC\u2026",
-  "session.sig": "9Q-srvMfHo\u2026",
+  "session.sig": "NaUp0lpuSm\u2026",
   "AWSALBAPP-0": "AAAAAAAAAA\u2026",
   "AWSALBAPP-1": "_remove_",
   "AWSALBAPP-2": "_remove_",
@@ -127,7 +127,7 @@
   ],
   "meta": {
    "size": 100,
-   "sequence": "eyJfaWQiOiAiOGI4MGI0YzZjODVhMmI2ZDgyNGY2MWZjYmRjY2ExMzAiLCAic2NvcmUiOiAwLjk5ODk2MTM0ODMyNzE2MDR9"
+   "sequence": "eyJfaWQiOiAiOGI4MGI0YzZjODVhMmI2ZDgyNGY2MWZjYmRjY2ExMzAiLCAic2NvcmUiOiAwLjk3NzIzMjAxOTAyMDgzMzN9"
   },
   "job_keys": [
    "applicationWindow",
@@ -168,9 +168,9 @@
   ],
   "jobTypes": [
    {
-    "id": "mechatronics-engineer",
-    "label": "Mechatronics Engineer",
-    "value": "mechatronics-engineer"
+    "id": "mechanical-engineer",
+    "label": "Mechanical Engineer",
+    "value": "mechanical-engineer"
    },
    {
     "id": "engineer",
@@ -178,9 +178,9 @@
     "value": "engineer"
    },
    {
-    "id": "mechanical-engineer",
-    "label": "Mechanical Engineer",
-    "value": "mechanical-engineer"
+    "id": "mechatronics-engineer",
+    "label": "Mechatronics Engineer",
+    "value": "mechatronics-engineer"
    }
   ],
   "jobFunctions": [
@@ -203,58 +203,14 @@
   "salary": "{'period': {'label': 'Year', 'value': 'year'}, 'minValue': 150000, 'maxValue': 250000, 'currency': {'label': 'USD', 'value': 'USD'}, 'isOriginal': True}",
   "skills": [
    {
-    "id": "resume:Electromechanics",
-    "label": "Electromechanics",
-    "value": "resume:Electromechanics"
+    "id": "resume:Artificial Intelligence",
+    "label": "Artificial Intelligence",
+    "value": "resume:Artificial Intelligence"
    },
    {
-    "id": "resume:Data Collection",
-    "label": "Data Collection",
-    "value": "resume:Data Collection"
-   },
-   {
-    "id": "resume:Research",
-    "label": "Research",
-    "value": "resume:Research"
-   },
-   {
-    "id": "resume:Machine Learning",
-    "label": "Machine Learning",
-    "value": "resume:Machine Learning"
-   },
-   {
-    "id": "resume:Sensors",
-    "label": "Sensors",
-    "value": "resume:Sensors"
-   }
-  ],
-  "requiredSkills": [
-   {
-    "id": "resume:Electromechanics",
-    "label": "Electromechanics",
-    "value": "resume:Electromechanics"
-   },
-   {
-    "id": "resume:Data Collection",
-    "label": "Data Collection",
-    "value": "resume:Data Collection"
-   },
-   {
-    "id": "resume:Research",
-    "label": "Research",
-    "value": "resume:Research"
-   }
-  ],
-  "preferredSkills": [
-   {
-    "id": "resume:Machine Learning",
-    "label": "Machine Learning",
-    "value": "resume:Machine Learning"
-   },
-   {
-    "id": "resume:Sensors",
-    "label": "Sensors",
-    "value": "resume:Sensors"
+    "id": "resume:Wearables",
+    "label": "Wearables",
+    "value": "resume:Wearables"
    },
    {
     "id": "resume:Supply Chain Management",
@@ -262,14 +218,58 @@
     "value": "resume:Supply Chain Management"
    },
    {
+    "id": "resume:Research",
+    "label": "Research",
+    "value": "resume:Research"
+   },
+   {
+    "id": "resume:Data Collection",
+    "label": "Data Collection",
+    "value": "resume:Data Collection"
+   }
+  ],
+  "requiredSkills": [
+   {
+    "id": "resume:Artificial Intelligence",
+    "label": "Artificial Intelligence",
+    "value": "resume:Artificial Intelligence"
+   },
+   {
+    "id": "resume:Wearables",
+    "label": "Wearables",
+    "value": "resume:Wearables"
+   },
+   {
+    "id": "resume:Supply Chain Management",
+    "label": "Supply Chain Management",
+    "value": "resume:Supply Chain Management"
+   }
+  ],
+  "preferredSkills": [
+   {
+    "id": "resume:Research",
+    "label": "Research",
+    "value": "resume:Research"
+   },
+   {
+    "id": "resume:Data Collection",
+    "label": "Data Collection",
+    "value": "resume:Data Collection"
+   },
+   {
+    "id": "resume:Sensors",
+    "label": "Sensors",
+    "value": "resume:Sensors"
+   },
+   {
     "id": "resume:Robotics",
     "label": "Robotics",
     "value": "resume:Robotics"
    },
    {
-    "id": "resume:Mechatronics",
-    "label": "Mechatronics",
-    "value": "resume:Mechatronics"
+    "id": "resume:Electromechanics",
+    "label": "Electromechanics",
+    "value": "resume:Electromechanics"
    }
   ],
   "manager": false,
@@ -294,14 +294,14 @@
     "value": "Pacific States"
    },
    {
-    "id": "North America",
-    "label": "North America",
-    "value": "North America"
-   },
-   {
     "id": "West Coast",
     "label": "West Coast",
     "value": "West Coast"
+   },
+   {
+    "id": "North America",
+    "label": "North America",
+    "value": "North America"
    }
   ],
   "stages": [
@@ -330,7 +330,7 @@
   "jobId": "8fd3c601-011b-46f8-8a57-33e877e95615",
   "remote": false,
   "hybrid": false,
-  "scores": "{'score': 1001.1336638651593, 'matchScore': 0, 'ageScore': 0.9336638651593364, 'richnessScore': 2}",
+  "scores": "{'score': 1001.1133944210494, 'matchScore': 0, 'ageScore': 0.9133944210493827, 'richnessScore': 2}",
   "atsJobs": [],
   "matchingTalent": "{'count': 0, 'matches': []}",
   "jobSeniorities": [
