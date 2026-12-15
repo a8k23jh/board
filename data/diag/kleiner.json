@@ -1,9 +1,9 @@
 {
  "board": "kleiner",
- "run": "2026-12-14T15:51:44Z",
+ "run": "2026-12-15T12:50:43Z",
  "homepage": {
   "status": 200,
-  "bytes": 19532
+  "bytes": 19530
  },
  "slugs_tried": [
   "kleiner-perkins",
@@ -37,12 +37,12 @@
    "slug": "kleiner-perkins",
    "csrf_header": "x-csrf-token",
    "status": 200,
-   "body_head": "{\"version\":{\"client\":{\"git\":\"9f9d64de0f5610e9ab8ca192a6d58447d68c7c3a\",\"date\":\"2026-12-11T22:03:55.544Z\"},\"server\":{\"git\":\"9f9d64de0f5610e9ab8ca192a6d58447d68c7c3a\",\"date\":\"2026-12-11T22:03:55.544Z\"}}"
+   "body_head": "{\"version\":{\"client\":{\"git\":\"df46929bfda079529d18459b589527debcbaf05c\",\"date\":\"2026-12-14T23:56:55.847Z\"},\"server\":{\"git\":\"df46929bfda079529d18459b589527debcbaf05c\",\"date\":\"2026-12-14T23:56:55.847Z\"}}"
   }
  ],
  "cookies": {
   "session": "eyJmbGFzaC\u2026",
-  "session.sig": "nD1gRAK1hg\u2026",
+  "session.sig": "iC0iEW6Glf\u2026",
   "AWSALBAPP-0": "AAAAAAAAAA\u2026",
   "AWSALBAPP-1": "_remove_",
   "AWSALBAPP-2": "_remove_",
@@ -82,37 +82,37 @@
   {
    "variant": "query.searchQuery+promote",
    "jobs": 100,
-   "kw_hit_rate": 0.02
+   "kw_hit_rate": 0.01
   },
   {
    "variant": "query.searchQuery",
    "jobs": 100,
-   "kw_hit_rate": 0.02
+   "kw_hit_rate": 0.01
   },
   {
    "variant": "query.search",
    "jobs": 100,
-   "kw_hit_rate": 0.02
+   "kw_hit_rate": 0.01
   },
   {
    "variant": "query.text",
    "jobs": 100,
-   "kw_hit_rate": 0.02
+   "kw_hit_rate": 0.01
   },
   {
    "variant": "query.q",
    "jobs": 100,
-   "kw_hit_rate": 0.02
+   "kw_hit_rate": 0.01
   },
   {
    "variant": "top.searchQuery",
    "jobs": 100,
-   "kw_hit_rate": 0.02
+   "kw_hit_rate": 0.01
   },
   {
    "variant": "query.keywords",
    "jobs": 100,
-   "kw_hit_rate": 0.02
+   "kw_hit_rate": 0.01
   }
  ],
  "response_shape": {
@@ -127,7 +127,7 @@
   ],
   "meta": {
    "size": 100,
-   "sequence": "eyJfaWQiOiAiODNlNGE0Y2I3MDZjMWI4YzNiNjU5MjE1YjExODgzODEiLCAic2NvcmUiOiAxLjAwOTc2MTkzNzQ0MDIwMDd9"
+   "sequence": "eyJfaWQiOiAiNzJhYjA1ZGU2ODNiYTAxMTQ2NWI0YmQ1NDVjNzgyMDAiLCAic2NvcmUiOiAxLjA2NDUzMDUwODI1NjE3M30="
   },
   "job_keys": [
    "applicationWindow",
@@ -155,42 +155,42 @@
  },
  "sample_job": {
   "applicationWindow": "{'status': 'accepting'}",
-  "applyUrl": "https://jobs.ashbyhq.com/handshake/7e52439a-ce4f-48f9-95ea-f263f248823b?utm_source=jobs.kleinerperkins.com",
-  "companyDomain": "joinhandshake.com",
-  "companyLogos": "{'manual': {'height': 160, 'src': 'https://dzh2zima160vx.cloudfront.net/logo/6cb0383a5650ae1201e02f59d8e94e34_224_160?Expires=1861920000&Signature=qJtqtGOk4~SnIcwQkyyZfiW6aUt~wcAw43nVQC-xr8~RxckpWBUE0",
-  "companyId": "Handshake",
-  "companySlug": "handshake",
-  "companyName": "Handshake",
-  "companyStaffCount": 1,
+  "applyUrl": "https://job-boards.greenhouse.io/togetherai/jobs/5326512007",
+  "companyDomain": "together.ai",
+  "companyLogos": "{'manual': {'height': 160, 'src': 'https://dzh2zima160vx.cloudfront.net/logo/ab310562763eeec1a870bd57b0a9704b_256_160?Expires=1861920000&Signature=DqaWvH3vUeF1a7rLhZrorwzEHn6S-ol3vJVqmfO9AkN~8UuCFWnkz",
+  "companyId": "Together AI",
+  "companySlug": "together-ai",
+  "companyName": "Together AI",
+  "companyStaffCount": 445,
   "considerHosted": false,
   "departments": [
-   "Delivery Operations"
+   "Infra Strategy"
   ],
   "jobTypes": [
    {
-    "id": "lead",
-    "label": "Lead",
-    "value": "lead"
+    "id": "program-manager",
+    "label": "Program Manager",
+    "value": "program-manager"
    }
   ],
-  "jobFunctions": [],
+  "jobFunctions": [
+   {
+    "id": "Project Management",
+    "label": "Project Management",
+    "value": "Project Management"
+   }
+  ],
   "locations": [
-   "San Francisco, California, United States",
-   "New York City, New York, United States"
+   "San Francisco"
   ],
   "normalizedLocations": [
    {
     "id": "San Francisco, California",
     "label": "San Francisco, California",
     "value": "San Francisco, California"
-   },
-   {
-    "id": "New York, New York",
-    "label": "New York, New York",
-    "value": "New York, New York"
    }
   ],
-  "salary": "{'period': {'label': 'Year', 'value': 'year'}, 'minValue': 220000, 'maxValue': 250000, 'currency': {'label': 'USD', 'value': 'USD'}, 'isOriginal': True}",
+  "salary": "{'period': {'label': 'Year', 'value': 'year'}, 'minValue': 190000, 'maxValue': 220000, 'currency': {'label': 'USD', 'value': 'USD'}, 'isOriginal': True}",
   "skills": [
    {
     "id": "resume:Artificial Intelligence",
@@ -198,24 +198,24 @@
     "value": "resume:Artificial Intelligence"
    },
    {
-    "id": "resume:Investment Banking",
-    "label": "Investment Banking",
-    "value": "resume:Investment Banking"
+    "id": "resume:Cloud Infrastructure",
+    "label": "Cloud Infrastructure",
+    "value": "resume:Cloud Infrastructure"
    },
    {
-    "id": "resume:Management Consulting",
-    "label": "Management Consulting",
-    "value": "resume:Management Consulting"
+    "id": "resume:Capacity Planning",
+    "label": "Capacity Planning",
+    "value": "resume:Capacity Planning"
    },
    {
-    "id": "resume:Market Research",
-    "label": "Market Research",
-    "value": "resume:Market Research"
+    "id": "resume:Program Management",
+    "label": "Program Management",
+    "value": "resume:Program Management"
    },
    {
-    "id": "resume:Automation",
-    "label": "Automation",
-    "value": "resume:Automation"
+    "id": "resume:Infrastructure",
+    "label": "Infrastructure",
+    "value": "resume:Infrastructure"
    }
   ],
   "requiredSkills": [
@@ -225,26 +225,21 @@
     "value": "resume:Artificial Intelligence"
    },
    {
-    "id": "resume:Investment Banking",
-    "label": "Investment Banking",
-    "value": "resume:Investment Banking"
+    "id": "resume:Cloud Infrastructure",
+    "label": "Cloud Infrastructure",
+    "value": "resume:Cloud Infrastructure"
    },
    {
-    "id": "resume:Management Consulting",
-    "label": "Management Consulting",
-    "value": "resume:Management Consulting"
+    "id": "resume:Capacity Planning",
+    "label": "Capacity Planning",
+    "value": "resume:Capacity Planning"
    }
   ],
   "preferredSkills": [
    {
-    "id": "resume:Market Research",
-    "label": "Market Research",
-    "value": "resume:Market Research"
-   },
-   {
-    "id": "resume:Automation",
-    "label": "Automation",
-    "value": "resume:Automation"
+    "id": "resume:Program Management",
+    "label": "Program Management",
+    "value": "resume:Program Management"
    },
    {
     "id": "resume:Infrastructure",
@@ -252,9 +247,14 @@
     "value": "resume:Infrastructure"
    },
    {
-    "id": "resume:Marketplace",
-    "label": "Marketplace",
-    "value": "resume:Marketplace"
+    "id": "resume:Demand Planning",
+    "label": "Demand Planning",
+    "value": "resume:Demand Planning"
+   },
+   {
+    "id": "resume:GPU",
+    "label": "GPU",
+    "value": "resume:GPU"
    }
   ],
   "manager": false,
@@ -264,9 +264,12 @@
    [
     3,
     4
+   ],
+   [
+    5,
+    6
    ]
   ],
-  "minYearsExp": 4,
   "regions": [
    {
     "id": "Pacific States",
@@ -279,16 +282,6 @@
     "value": "West Coast"
    },
    {
-    "id": "East Coast",
-    "label": "East Coast",
-    "value": "East Coast"
-   },
-   {
-    "id": "Northeast",
-    "label": "Northeast",
-    "value": "Northeast"
-   },
-   {
     "id": "North America",
     "label": "North America",
     "value": "North America"
@@ -296,9 +289,9 @@
   ],
   "stages": [
    {
-    "id": "1-10 employees",
-    "label": "1-10 employees",
-    "value": "1-10 employees"
+    "id": "100-1000 employees",
+    "label": "100-1000 employees",
+    "value": "100-1000 employees"
    },
    {
     "id": "Growth",
@@ -309,31 +302,21 @@
   "fundingLV": "{'id': 'Growth', 'label': 'Growth', 'value': 'Growth'}",
   "markets": [
    {
-    "id": "HR and Recruiting",
-    "label": "HR and Recruiting",
-    "value": "HR and Recruiting"
-   },
-   {
-    "id": "Workforce and Employment",
-    "label": "Workforce and Employment",
-    "value": "Workforce and Employment"
+    "id": "AI/ML",
+    "label": "AI/ML",
+    "value": "AI/ML"
    }
   ],
-  "timeStamp": "2026-12-12T00:00:00Z",
-  "title": "Strategic Projects Lead, Benchmarks",
-  "url": "https://jobs.ashbyhq.com/handshake/7e52439a-ce4f-48f9-95ea-f263f248823b",
-  "jobId": "7e52439a-ce4f-48f9-95ea-f263f248823b",
+  "timeStamp": "2026-12-15T01:29:11Z",
+  "title": "Program Manager, Capacity Planning",
+  "url": "https://job-boards.greenhouse.io/togetherai/jobs/5326512007",
+  "jobId": "5326512007",
   "remote": false,
   "hybrid": false,
-  "scores": "{'score': 1001.11339394187, 'matchScore': 0, 'ageScore': 0.9133939418699846, 'richnessScore': 2}",
+  "scores": "{'score': 1001.1856575451108, 'matchScore': 0, 'ageScore': 0.9856575451107253, 'richnessScore': 2}",
   "atsJobs": [],
   "matchingTalent": "{'count': 0, 'matches': []}",
   "jobSeniorities": [
-   {
-    "id": "senior",
-    "label": "Senior",
-    "value": "senior"
-   },
    {
     "id": "mid",
     "label": "Mid",
@@ -341,7 +324,6 @@
    }
   ],
   "jobSeniorityIds": [
-   "senior",
    "mid"
   ],
   "isFeatured": false
