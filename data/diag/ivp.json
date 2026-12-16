@@ -1,6 +1,6 @@
 {
  "board": "ivp",
- "run": "2026-12-15T12:50:43Z",
+ "run": "2026-12-16T06:40:14Z",
  "homepage": {
   "status": 200,
   "bytes": 19670
@@ -21,12 +21,12 @@
    "slug": "ivp",
    "csrf_header": "x-csrf-token",
    "status": 200,
-   "body_head": "{\"version\":{\"client\":{\"git\":\"df46929bfda079529d18459b589527debcbaf05c\",\"date\":\"2026-12-14T23:56:55.847Z\"},\"server\":{\"git\":\"df46929bfda079529d18459b589527debcbaf05c\",\"date\":\"2026-12-14T23:56:55.847Z\"}}"
+   "body_head": "{\"version\":{\"client\":{\"git\":\"192c3115054333a828c1672e90ec76ce52f02b68\",\"date\":\"2026-12-16T01:46:47.296Z\"},\"server\":{\"git\":\"192c3115054333a828c1672e90ec76ce52f02b68\",\"date\":\"2026-12-16T01:46:47.296Z\"}}"
   }
  ],
  "cookies": {
   "session": "eyJmbGFzaC\u2026",
-  "session.sig": "WaibofmQAZ\u2026",
+  "session.sig": "-Rgdbpf0fL\u2026",
   "AWSALBAPP-0": "AAAAAAAAAA\u2026",
   "AWSALBAPP-1": "_remove_",
   "AWSALBAPP-2": "_remove_",
@@ -111,7 +111,7 @@
   ],
   "meta": {
    "size": 100,
-   "sequence": "eyJfaWQiOiAiZGJkMzFkZjRhYjYwZjhiMmNiMjZhMzU3NjdlNzhlZDAiLCAic2NvcmUiOiAxLjA2OTI2MTQyNzk0MzY3Mjd9"
+   "sequence": "eyJfaWQiOiAiMzNhMGMzZmFiZjc3MTcxZWQyNWM5OTZkODk2MjFlZDIiLCAic2NvcmUiOiAxLjA2NjgwMzM0MzA2NzUxNTV9"
   },
   "job_keys": [
    "applicationWindow",
@@ -128,178 +128,137 @@
    "consultant",
    "contractor",
    "departments",
-   "fundingLV",
    "hybrid",
    "isFeatured",
    "jobFunctions",
    "jobId",
-   "jobSeniorities"
+   "jobSeniorities",
+   "jobSeniorityIds"
   ],
   "job_count": 100
  },
  "sample_job": {
   "applicationWindow": "{'status': 'accepting'}",
-  "applyUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5510980008",
-  "companyDomain": "anthropic.com",
-  "companyLogos": "{'manual': {'height': 160, 'src': 'https://dzh2zima160vx.cloudfront.net/logo/55fc5f77dff7f0e2dfe40423100d146b_272_160?Expires=1861920000&Signature=kGZPUyCnBlXeK8DK15OAIuXkSfAoDgEPiYc6gakA4nKV18j3V9X0S",
-  "companyId": "Anthropic",
-  "companySlug": "anthropic",
-  "companyName": "Anthropic",
-  "companyStaffCount": 6584,
+  "applyUrl": "https://jobs.lever.co/aledade/72762ffb-01ca-4476-bdfe-730430dee58b?lever-source%5B%5D=careers.ivp.com",
+  "companyDomain": "aledade.com",
+  "companyLogos": "{'manual': {'height': 160, 'src': 'https://dzh2zima160vx.cloudfront.net/logo/bd2138c964bd6433d2b5ea9e1f86b4fe_208_160?Expires=1861920000&Signature=JIApJVTZcWDUh2ZJdjxx7LblqnyA0ExTC7wBbmfP7rRc5pkveyKXy",
+  "companyId": "Aledade",
+  "companySlug": "aledade",
+  "companyName": "Aledade",
+  "companyStaffCount": 1964,
   "considerHosted": false,
   "departments": [
-   "Software Engineering - Infrastructure"
+   "Chief Medical Office"
   ],
   "jobTypes": [
    {
-    "id": "software-engineer",
-    "label": "Software Engineer",
-    "value": "software-engineer"
+    "id": "people-manager",
+    "label": "People Manager",
+    "value": "people-manager"
    }
   ],
-  "jobFunctions": [
-   {
-    "id": "Engineering",
-    "label": "Engineering",
-    "value": "Engineering"
-   }
-  ],
+  "jobFunctions": [],
   "locations": [
-   "San Francisco, CA",
-   "New York City, NY",
-   "Seattle, WA"
+   "Remote, United States"
   ],
   "normalizedLocations": [
    {
-    "id": "Seattle, Washington",
-    "label": "Seattle, Washington",
-    "value": "Seattle, Washington"
-   },
-   {
-    "id": "New York, New York",
-    "label": "New York, New York",
-    "value": "New York, New York"
-   },
-   {
-    "id": "San Francisco, California",
-    "label": "San Francisco, California",
-    "value": "San Francisco, California"
+    "id": "United States",
+    "label": "United States",
+    "value": "United States"
    }
   ],
-  "salary": "{'period': {'label': 'Year', 'value': 'year'}, 'minValue': 405000, 'maxValue': 485000, 'currency': {'label': 'USD', 'value': 'USD'}, 'isOriginal': True}",
+  "salary": "{'period': {'label': 'Year', 'value': 'year'}, 'minValue': 162000, 'maxValue': 218000, 'currency': {'label': 'USD', 'value': 'USD'}, 'isOriginal': True}",
   "skills": [
    {
-    "id": "resume:Artificial Intelligence",
-    "label": "Artificial Intelligence",
-    "value": "resume:Artificial Intelligence"
+    "id": "resume:Breast Cancer",
+    "label": "Breast Cancer",
+    "value": "resume:Breast Cancer"
    },
    {
-    "id": "resume:Physics",
-    "label": "Physics",
-    "value": "resume:Physics"
+    "id": "resume:Public Health",
+    "label": "Public Health",
+    "value": "resume:Public Health"
    },
    {
-    "id": "resume:Sales Commission",
-    "label": "Sales Commission",
-    "value": "resume:Sales Commission"
+    "id": "resume:Content Management",
+    "label": "Content Management",
+    "value": "resume:Content Management"
    },
    {
-    "id": "resume:Biology",
-    "label": "Biology",
-    "value": "resume:Biology"
+    "id": "resume:Managed Security Services",
+    "label": "Managed Security Services",
+    "value": "resume:Managed Security Services"
    },
    {
-    "id": "resume:Equity",
-    "label": "Equity",
-    "value": "resume:Equity"
+    "id": "resume:Primary Care",
+    "label": "Primary Care",
+    "value": "resume:Primary Care"
    }
   ],
   "requiredSkills": [
    {
+    "id": "resume:Breast Cancer",
+    "label": "Breast Cancer",
+    "value": "resume:Breast Cancer"
+   },
+   {
+    "id": "resume:Public Health",
+    "label": "Public Health",
+    "value": "resume:Public Health"
+   },
+   {
+    "id": "resume:Content Management",
+    "label": "Content Management",
+    "value": "resume:Content Management"
+   }
+  ],
+  "preferredSkills": [
+   {
+    "id": "resume:Managed Security Services",
+    "label": "Managed Security Services",
+    "value": "resume:Managed Security Services"
+   },
+   {
+    "id": "resume:Primary Care",
+    "label": "Primary Care",
+    "value": "resume:Primary Care"
+   },
+   {
     "id": "resume:Artificial Intelligence",
     "label": "Artificial Intelligence",
     "value": "resume:Artificial Intelligence"
    },
    {
-    "id": "resume:Physics",
-    "label": "Physics",
-    "value": "resume:Physics"
+    "id": "resume:Product Engineering",
+    "label": "Product Engineering",
+    "value": "resume:Product Engineering"
    },
    {
-    "id": "resume:Sales Commission",
-    "label": "Sales Commission",
-    "value": "resume:Sales Commission"
+    "id": "resume:Finance",
+    "label": "Finance",
+    "value": "resume:Finance"
    }
   ],
-  "preferredSkills": [
-   {
-    "id": "resume:Biology",
-    "label": "Biology",
-    "value": "resume:Biology"
-   },
-   {
-    "id": "resume:Equity",
-    "label": "Equity",
-    "value": "resume:Equity"
-   },
-   {
-    "id": "resume:Research",
-    "label": "Research",
-    "value": "resume:Research"
-   },
-   {
-    "id": "resume:Developer Experience",
-    "label": "Developer Experience",
-    "value": "resume:Developer Experience"
-   },
-   {
-    "id": "resume:State & Local",
-    "label": "State & Local",
-    "value": "resume:State & Local"
-   }
-  ],
-  "manager": false,
+  "manager": true,
   "consultant": false,
   "contractor": false,
   "considerLevels": [
    [
-    1,
-    2
-   ],
-   [
-    3,
-    4
-   ],
-   [
     5,
     6
+   ],
+   [
+    7,
+    8
    ]
   ],
+  "minYearsExp": 10,
   "regions": [
-   {
-    "id": "East Coast",
-    "label": "East Coast",
-    "value": "East Coast"
-   },
    {
     "id": "North America",
     "label": "North America",
     "value": "North America"
-   },
-   {
-    "id": "Mid Atlantic",
-    "label": "Mid Atlantic",
-    "value": "Mid Atlantic"
-   },
-   {
-    "id": "Northwest",
-    "label": "Northwest",
-    "value": "Northwest"
-   },
-   {
-    "id": "Pacific States",
-    "label": "Pacific States",
-    "value": "Pacific States"
    }
   ],
   "stages": [
@@ -307,44 +266,33 @@
     "id": "1000+ employees",
     "label": "1000+ employees",
     "value": "1000+ employees"
-   },
-   {
-    "id": "Growth",
-    "label": "Growth",
-    "value": "Growth"
    }
   ],
-  "fundingLV": "{'id': 'Growth', 'label': 'Growth', 'value': 'Growth'}",
   "markets": [
    {
-    "id": "AI",
-    "label": "AI",
-    "value": "AI"
-   },
-   {
-    "id": "Research",
-    "label": "Research",
-    "value": "Research"
+    "id": "Hospital & Health Care",
+    "label": "Hospital & Health Care",
+    "value": "Hospital & Health Care"
    }
   ],
-  "timeStamp": "2026-12-15T00:39:44Z",
-  "title": "Staff+ Software Engineer, Developer Experience",
-  "url": "https://job-boards.greenhouse.io/anthropic/jobs/5510980008",
-  "jobId": "5510980008",
-  "remote": false,
+  "timeStamp": "2026-12-15T17:33:24Z",
+  "title": "Director, Strategy & Operations, Care Innovation, Remote",
+  "url": "https://jobs.lever.co/aledade/72762ffb-01ca-4476-bdfe-730430dee58b",
+  "jobId": "72762ffb-01ca-4476-bdfe-730430dee58b",
+  "remote": true,
   "hybrid": false,
-  "scores": "{'score': 1001.1848098097593, 'matchScore': 0, 'ageScore': 0.9848098097592592, 'richnessScore': 2}",
+  "scores": "{'score': 1001.1837307993175, 'matchScore': 0, 'ageScore': 0.9837307993175154, 'richnessScore': 2}",
   "atsJobs": [],
   "matchingTalent": "{'count': 0, 'matches': []}",
   "jobSeniorities": [
    {
-    "id": "mid",
-    "label": "Mid",
-    "value": "mid"
+    "id": "director",
+    "label": "Director/Senior Director",
+    "value": "director"
    }
   ],
   "jobSeniorityIds": [
-   "mid"
+   "director"
   ],
   "isFeatured": false
  },
