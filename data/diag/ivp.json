@@ -1,6 +1,6 @@
 {
  "board": "ivp",
- "run": "2026-12-16T06:40:14Z",
+ "run": "2026-12-16T18:08:05Z",
  "homepage": {
   "status": 200,
   "bytes": 19670
@@ -26,7 +26,7 @@
  ],
  "cookies": {
   "session": "eyJmbGFzaC\u2026",
-  "session.sig": "-Rgdbpf0fL\u2026",
+  "session.sig": "JMffE6Hdz4\u2026",
   "AWSALBAPP-0": "AAAAAAAAAA\u2026",
   "AWSALBAPP-1": "_remove_",
   "AWSALBAPP-2": "_remove_",
@@ -111,7 +111,7 @@
   ],
   "meta": {
    "size": 100,
-   "sequence": "eyJfaWQiOiAiMzNhMGMzZmFiZjc3MTcxZWQyNWM5OTZkODk2MjFlZDIiLCAic2NvcmUiOiAxLjA2NjgwMzM0MzA2NzUxNTV9"
+   "sequence": "eyJfaWQiOiAiZGE3OGI3MDUxMWVlMDkyNWZjMTJhZGM5ODgwY2U1ODEiLCAic2NvcmUiOiAxLjA4MDI2ODI2NzcxMzM0ODh9"
   },
   "job_keys": [
    "applicationWindow",
@@ -128,38 +128,49 @@
    "consultant",
    "contractor",
    "departments",
+   "fundingLV",
    "hybrid",
    "isFeatured",
    "jobFunctions",
    "jobId",
-   "jobSeniorities",
-   "jobSeniorityIds"
+   "jobSeniorities"
   ],
   "job_count": 100
  },
  "sample_job": {
   "applicationWindow": "{'status': 'accepting'}",
-  "applyUrl": "https://jobs.lever.co/aledade/72762ffb-01ca-4476-bdfe-730430dee58b?lever-source%5B%5D=careers.ivp.com",
-  "companyDomain": "aledade.com",
-  "companyLogos": "{'manual': {'height': 160, 'src': 'https://dzh2zima160vx.cloudfront.net/logo/bd2138c964bd6433d2b5ea9e1f86b4fe_208_160?Expires=1861920000&Signature=JIApJVTZcWDUh2ZJdjxx7LblqnyA0ExTC7wBbmfP7rRc5pkveyKXy",
-  "companyId": "Aledade",
-  "companySlug": "aledade",
-  "companyName": "Aledade",
-  "companyStaffCount": 1964,
+  "applyUrl": "https://jobs.lever.co/lyrahealth/d0a52829-7fbb-49fc-b5d0-3e62756eeecb?lever-source%5B%5D=careers.ivp.com",
+  "companyDomain": "lyrahealth.com",
+  "companyLogos": "{'manual': {'height': 160, 'src': 'https://dzh2zima160vx.cloudfront.net/logo/143cd3a237462e2e7a2ccd47b2d73fac_96_160?Expires=1861920000&Signature=NN4EpXx0uHmRsAc6GKWU1E0aaw8tKG4yCj2QYcyRkjmu-TasPWWqFM",
+  "companyId": "Lyra Health",
+  "companySlug": "lyra-health",
+  "companyName": "Lyra Health",
+  "companyStaffCount": 2800,
   "considerHosted": false,
   "departments": [
-   "Chief Medical Office"
+   "Go-To-Market"
   ],
   "jobTypes": [
    {
-    "id": "people-manager",
-    "label": "People Manager",
-    "value": "people-manager"
+    "id": "user-marketing",
+    "label": "Growth Manager",
+    "value": "user-marketing"
+   },
+   {
+    "id": "lead",
+    "label": "Lead",
+    "value": "lead"
    }
   ],
-  "jobFunctions": [],
+  "jobFunctions": [
+   {
+    "id": "Marketing",
+    "label": "Marketing",
+    "value": "Marketing"
+   }
+  ],
   "locations": [
-   "Remote, United States"
+   "United States"
   ],
   "normalizedLocations": [
    {
@@ -168,92 +179,92 @@
     "value": "United States"
    }
   ],
-  "salary": "{'period': {'label': 'Year', 'value': 'year'}, 'minValue': 162000, 'maxValue': 218000, 'currency': {'label': 'USD', 'value': 'USD'}, 'isOriginal': True}",
+  "salary": "{'period': {'label': 'Year', 'value': 'year'}, 'minValue': 95000, 'maxValue': 131000, 'currency': {'label': 'USD', 'value': 'USD'}, 'isOriginal': True}",
   "skills": [
    {
-    "id": "resume:Breast Cancer",
-    "label": "Breast Cancer",
-    "value": "resume:Breast Cancer"
+    "id": "resume:Customer Marketing",
+    "label": "Customer Marketing",
+    "value": "resume:Customer Marketing"
    },
    {
-    "id": "resume:Public Health",
-    "label": "Public Health",
-    "value": "resume:Public Health"
+    "id": "resume:Privacy",
+    "label": "Privacy",
+    "value": "resume:Privacy"
    },
    {
-    "id": "resume:Content Management",
-    "label": "Content Management",
-    "value": "resume:Content Management"
+    "id": "resume:Audit",
+    "label": "Audit",
+    "value": "resume:Audit"
    },
    {
-    "id": "resume:Managed Security Services",
-    "label": "Managed Security Services",
-    "value": "resume:Managed Security Services"
+    "id": "resume:Behavioral Health",
+    "label": "Behavioral Health",
+    "value": "resume:Behavioral Health"
    },
    {
-    "id": "resume:Primary Care",
-    "label": "Primary Care",
-    "value": "resume:Primary Care"
+    "id": "resume:Growth Marketing",
+    "label": "Growth Marketing",
+    "value": "resume:Growth Marketing"
    }
   ],
   "requiredSkills": [
    {
-    "id": "resume:Breast Cancer",
-    "label": "Breast Cancer",
-    "value": "resume:Breast Cancer"
+    "id": "resume:Customer Marketing",
+    "label": "Customer Marketing",
+    "value": "resume:Customer Marketing"
    },
    {
-    "id": "resume:Public Health",
-    "label": "Public Health",
-    "value": "resume:Public Health"
+    "id": "resume:Privacy",
+    "label": "Privacy",
+    "value": "resume:Privacy"
    },
    {
-    "id": "resume:Content Management",
-    "label": "Content Management",
-    "value": "resume:Content Management"
+    "id": "resume:Audit",
+    "label": "Audit",
+    "value": "resume:Audit"
    }
   ],
   "preferredSkills": [
    {
-    "id": "resume:Managed Security Services",
-    "label": "Managed Security Services",
-    "value": "resume:Managed Security Services"
+    "id": "resume:Behavioral Health",
+    "label": "Behavioral Health",
+    "value": "resume:Behavioral Health"
    },
    {
-    "id": "resume:Primary Care",
-    "label": "Primary Care",
-    "value": "resume:Primary Care"
+    "id": "resume:Growth Marketing",
+    "label": "Growth Marketing",
+    "value": "resume:Growth Marketing"
    },
    {
-    "id": "resume:Artificial Intelligence",
-    "label": "Artificial Intelligence",
-    "value": "resume:Artificial Intelligence"
+    "id": "resume:GDPR",
+    "label": "GDPR",
+    "value": "resume:GDPR"
    },
    {
-    "id": "resume:Product Engineering",
-    "label": "Product Engineering",
-    "value": "resume:Product Engineering"
+    "id": "resume:Health/Human Services",
+    "label": "Health/Human Services",
+    "value": "resume:Health/Human Services"
    },
    {
-    "id": "resume:Finance",
-    "label": "Finance",
-    "value": "resume:Finance"
+    "id": "resume:Partner Marketing",
+    "label": "Partner Marketing",
+    "value": "resume:Partner Marketing"
    }
   ],
-  "manager": true,
+  "manager": false,
   "consultant": false,
   "contractor": false,
   "considerLevels": [
    [
-    5,
-    6
+    3,
+    4
    ],
    [
-    7,
-    8
+    5,
+    6
    ]
   ],
-  "minYearsExp": 10,
+  "minYearsExp": 5,
   "regions": [
    {
     "id": "North America",
@@ -266,33 +277,50 @@
     "id": "1000+ employees",
     "label": "1000+ employees",
     "value": "1000+ employees"
+   },
+   {
+    "id": "Growth",
+    "label": "Growth",
+    "value": "Growth"
    }
   ],
+  "fundingLV": "{'id': 'Growth', 'label': 'Growth', 'value': 'Growth'}",
   "markets": [
    {
-    "id": "Hospital & Health Care",
-    "label": "Hospital & Health Care",
-    "value": "Hospital & Health Care"
+    "id": "Digital Health",
+    "label": "Digital Health",
+    "value": "Digital Health"
+   },
+   {
+    "id": "Mental Health Care",
+    "label": "Mental Health Care",
+    "value": "Mental Health Care"
    }
   ],
-  "timeStamp": "2026-12-15T17:33:24Z",
-  "title": "Director, Strategy & Operations, Care Innovation, Remote",
-  "url": "https://jobs.lever.co/aledade/72762ffb-01ca-4476-bdfe-730430dee58b",
-  "jobId": "72762ffb-01ca-4476-bdfe-730430dee58b",
+  "timeStamp": "2026-12-16T00:34:14Z",
+  "title": "Customer Marketing Lead",
+  "url": "https://jobs.lever.co/lyrahealth/d0a52829-7fbb-49fc-b5d0-3e62756eeecb",
+  "jobId": "d0a52829-7fbb-49fc-b5d0-3e62756eeecb",
   "remote": true,
   "hybrid": false,
-  "scores": "{'score': 1001.1837307993175, 'matchScore': 0, 'ageScore': 0.9837307993175154, 'richnessScore': 2}",
+  "scores": "{'score': 1001.1805274346211, 'matchScore': 0, 'ageScore': 0.980527434621142, 'richnessScore': 2}",
   "atsJobs": [],
   "matchingTalent": "{'count': 0, 'matches': []}",
   "jobSeniorities": [
    {
-    "id": "director",
-    "label": "Director/Senior Director",
-    "value": "director"
+    "id": "senior",
+    "label": "Senior",
+    "value": "senior"
+   },
+   {
+    "id": "mid",
+    "label": "Mid",
+    "value": "mid"
    }
   ],
   "jobSeniorityIds": [
-   "director"
+   "senior",
+   "mid"
   ],
   "isFeatured": false
  },

@@ -1,6 +1,6 @@
 {
  "board": "lightspeed",
- "run": "2026-12-16T06:40:14Z",
+ "run": "2026-12-16T18:08:05Z",
  "homepage": {
   "status": 200,
   "bytes": 21356
@@ -42,7 +42,7 @@
  ],
  "cookies": {
   "session": "eyJmbGFzaC\u2026",
-  "session.sig": "FKjZnnODHb\u2026",
+  "session.sig": "I84BYPioEO\u2026",
   "AWSALBAPP-0": "AAAAAAAAAA\u2026",
   "AWSALBAPP-1": "_remove_",
   "AWSALBAPP-2": "_remove_",
@@ -127,7 +127,7 @@
   ],
   "meta": {
    "size": 100,
-   "sequence": "eyJfaWQiOiAiNjRhNDBmY2JhMzU5ZWY3ODJjYmM1NmMxZGE3Mzk3N2IiLCAic2NvcmUiOiAxLjE2NjQwMTIxNDM5NDI5MDF9"
+   "sequence": "eyJfaWQiOiAiMjIyZTdhZGViODA1MmRmOTUyYzQ3NDczZTQ2MDY0YzUiLCAic2NvcmUiOiAxLjE2MjM3MjczNDEyODg1OH0="
   },
   "job_keys": [
    "applicationWindow",
@@ -144,177 +144,186 @@
    "consultant",
    "contractor",
    "departments",
-   "fundingLV",
    "hybrid",
    "isFeatured",
    "jobFunctions",
    "jobId",
-   "jobSeniorities"
+   "jobSeniorities",
+   "jobSeniorityIds"
   ],
   "job_count": 100
  },
  "sample_job": {
   "applicationWindow": "{'status': 'accepting'}",
-  "applyUrl": "https://job-boards.greenhouse.io/goop/jobs/6294294004",
-  "companyDomain": "goop.com",
-  "companyLogos": "{'manual': {'height': 160, 'src': 'https://dzh2zima160vx.cloudfront.net/logo/be0f01cc70965309b6287e312d0b26d8_144_160?Expires=1861920000&Signature=Wu9b1IxnPqU98agEVq8~l5Urm8EZVBFn7-1aQJsdFbutpdeFWQJtA",
-  "companyId": "goop",
-  "companySlug": "goop",
-  "companyName": "goop,com",
-  "companyStaffCount": 677,
+  "applyUrl": "https://www.linkedin.com/jobs/view/accounting-manager-at-science-4501101703",
+  "companyDomain": "science.xyz",
+  "companyLogos": "{'manual': {'height': 160, 'src': 'https://dzh2zima160vx.cloudfront.net/logo/2617d725b95ea3f155cd834ae5647c23_256_160?Expires=1861920000&Signature=raThcN~qQQGso7SbKxRkzW8bwiyA9WRh0yKqP4~q2bflkoM5qE4SU",
+  "companyId": "Science.xyz",
+  "companySlug": "science.xyz",
+  "companyName": "Science Corporation",
+  "companyStaffCount": 339,
   "considerHosted": false,
-  "departments": [
-   "Executive "
-  ],
+  "departments": [],
   "jobTypes": [
    {
-    "id": "finance-operations-manager",
-    "label": "Finance Operations Manager",
-    "value": "finance-operations-manager"
-   },
-   {
-    "id": "people-manager",
-    "label": "People Manager",
-    "value": "people-manager"
+    "id": "accountant",
+    "label": "Accountant",
+    "value": "accountant"
    }
   ],
   "jobFunctions": [
    {
-    "id": "Finance",
-    "label": "Finance",
-    "value": "Finance"
+    "id": "Accounting",
+    "label": "Accounting",
+    "value": "Accounting"
    }
   ],
   "locations": [
-   "Remote"
+   "New York, NY, US"
   ],
-  "normalizedLocations": [],
-  "salary": "{'period': {'label': 'Year', 'value': 'year'}, 'minValue': 120000, 'maxValue': 150000, 'currency': {'label': 'USD', 'value': 'USD'}, 'isOriginal': True}",
+  "normalizedLocations": [
+   {
+    "id": "New York, New York",
+    "label": "New York, New York",
+    "value": "New York, New York"
+   }
+  ],
+  "salary": "{'period': {'label': 'Year', 'value': 'year'}, 'minValue': 140000, 'maxValue': 190000, 'currency': {'label': 'USD', 'value': 'USD'}, 'isOriginal': True}",
   "skills": [
    {
-    "id": "resume:Podcasting",
-    "label": "Podcasting",
-    "value": "resume:Podcasting"
+    "id": "resume:Month End Close",
+    "label": "Month End Close",
+    "value": "resume:Month End Close"
    },
    {
-    "id": "resume:Vendor Contracts",
-    "label": "Vendor Contracts",
-    "value": "resume:Vendor Contracts"
+    "id": "resume:Financial Statements",
+    "label": "Financial Statements",
+    "value": "resume:Financial Statements"
    },
    {
-    "id": "resume:Investment Banking",
-    "label": "Investment Banking",
-    "value": "resume:Investment Banking"
+    "id": "resume:Taxes",
+    "label": "Taxes",
+    "value": "resume:Taxes"
    },
    {
-    "id": "resume:Corporate Development",
-    "label": "Corporate Development",
-    "value": "resume:Corporate Development"
+    "id": "resume:Bookkeeping",
+    "label": "Bookkeeping",
+    "value": "resume:Bookkeeping"
    },
    {
-    "id": "resume:Vendor Management",
-    "label": "Vendor Management",
-    "value": "resume:Vendor Management"
+    "id": "resume:Infrastructure",
+    "label": "Infrastructure",
+    "value": "resume:Infrastructure"
    }
   ],
   "requiredSkills": [
    {
-    "id": "resume:Podcasting",
-    "label": "Podcasting",
-    "value": "resume:Podcasting"
+    "id": "resume:Month End Close",
+    "label": "Month End Close",
+    "value": "resume:Month End Close"
    },
    {
-    "id": "resume:Vendor Contracts",
-    "label": "Vendor Contracts",
-    "value": "resume:Vendor Contracts"
+    "id": "resume:Financial Statements",
+    "label": "Financial Statements",
+    "value": "resume:Financial Statements"
    },
    {
-    "id": "resume:Investment Banking",
-    "label": "Investment Banking",
-    "value": "resume:Investment Banking"
+    "id": "resume:Taxes",
+    "label": "Taxes",
+    "value": "resume:Taxes"
    }
   ],
   "preferredSkills": [
    {
-    "id": "resume:Corporate Development",
-    "label": "Corporate Development",
-    "value": "resume:Corporate Development"
+    "id": "resume:Bookkeeping",
+    "label": "Bookkeeping",
+    "value": "resume:Bookkeeping"
    },
    {
-    "id": "resume:Vendor Management",
-    "label": "Vendor Management",
-    "value": "resume:Vendor Management"
+    "id": "resume:Infrastructure",
+    "label": "Infrastructure",
+    "value": "resume:Infrastructure"
    },
    {
-    "id": "resume:Business Operations",
-    "label": "Business Operations",
-    "value": "resume:Business Operations"
+    "id": "resume:General Ledger",
+    "label": "General Ledger",
+    "value": "resume:General Ledger"
    },
    {
-    "id": "resume:Budgeting",
-    "label": "Budgeting",
-    "value": "resume:Budgeting"
+    "id": "resume:ERP",
+    "label": "ERP",
+    "value": "resume:ERP"
    },
    {
-    "id": "resume:Financial Modeling",
-    "label": "Financial Modeling",
-    "value": "resume:Financial Modeling"
+    "id": "resume:Treatment",
+    "label": "Treatment",
+    "value": "resume:Treatment"
    }
   ],
-  "manager": true,
+  "manager": false,
   "consultant": false,
   "contractor": false,
   "considerLevels": [
    [
-    1,
-    2
-   ],
-   [
-    3,
-    4
+    5,
+    6
    ]
   ],
-  "minYearsExp": 3,
-  "maxYearsExp": 5,
-  "regions": [],
+  "minYearsExp": 7,
+  "regions": [
+   {
+    "id": "East Coast",
+    "label": "East Coast",
+    "value": "East Coast"
+   },
+   {
+    "id": "North America",
+    "label": "North America",
+    "value": "North America"
+   },
+   {
+    "id": "Northeast",
+    "label": "Northeast",
+    "value": "Northeast"
+   },
+   {
+    "id": "Mid Atlantic",
+    "label": "Mid Atlantic",
+    "value": "Mid Atlantic"
+   }
+  ],
   "stages": [
    {
     "id": "100-1000 employees",
     "label": "100-1000 employees",
     "value": "100-1000 employees"
-   },
-   {
-    "id": "Growth",
-    "label": "Growth",
-    "value": "Growth"
    }
   ],
-  "fundingLV": "{'id': 'Growth', 'label': 'Growth', 'value': 'Growth'}",
   "markets": [
    {
-    "id": "Online Media",
-    "label": "Digital Media",
-    "value": "Online Media"
+    "id": "Biotech/Pharma",
+    "label": "Biotech/Pharma",
+    "value": "Biotech/Pharma"
    }
   ],
-  "timeStamp": "2026-12-15T17:54:43Z",
-  "title": "Director, Business & Finance Operations \u2014 Special Projects & Partnerships",
-  "url": "https://job-boards.greenhouse.io/goop/jobs/6294294004",
-  "jobId": "6294294004",
-  "remote": true,
+  "timeStamp": "2026-12-16T02:49:29Z",
+  "title": "Accounting Manager",
+  "url": "https://www.linkedin.com/jobs/view/accounting-manager-at-science-4501101703",
+  "jobId": "4501101703",
+  "remote": false,
   "hybrid": false,
-  "scores": "{'score': 1001.1925518326037, 'matchScore': 0, 'ageScore': 0.9925518326037809, 'richnessScore': 2}",
+  "scores": "{'score': 1001.1839813996963, 'matchScore': 0, 'ageScore': 0.9839813996963734, 'richnessScore': 2}",
   "atsJobs": [],
   "matchingTalent": "{'count': 0, 'matches': []}",
   "jobSeniorities": [
    {
-    "id": "director",
-    "label": "Director/Senior Director",
-    "value": "director"
+    "id": "manager",
+    "label": "Manager/Senior Manager",
+    "value": "manager"
    }
   ],
   "jobSeniorityIds": [
-   "director"
+   "manager"
   ],
   "isFeatured": false
  },
