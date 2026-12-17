@@ -1,6 +1,6 @@
 {
  "board": "sequoia",
- "run": "2026-12-17T06:19:20Z",
+ "run": "2026-12-17T13:31:52Z",
  "homepage": {
   "status": 200,
   "bytes": 20387
@@ -42,7 +42,7 @@
  ],
  "cookies": {
   "session": "eyJmbGFzaC\u2026",
-  "session.sig": "JRBXPKFBe2\u2026",
+  "session.sig": "iQ0X9qlnun\u2026",
   "AWSALBAPP-0": "AAAAAAAAAA\u2026",
   "AWSALBAPP-1": "_remove_",
   "AWSALBAPP-2": "_remove_",
@@ -127,7 +127,7 @@
   ],
   "meta": {
    "size": 100,
-   "sequence": "eyJfaWQiOiAiNzRlM2M0MTU0NzNiMTQwMjI5MGMzZjQ2ZWJjMTIwMTkiLCAic2NvcmUiOiAxLjE0OTU1OTU3MjkzNDAyNzh9"
+   "sequence": "eyJfaWQiOiAiMTY0ZjExYjdhZTkxOTA3M2U1NjZkOTFiZmQ4MjMwYzQiLCAic2NvcmUiOiAxLjE3OTI5MzQ4MTY4OTA0MzJ9"
   },
   "job_keys": [
    "applicationWindow",
@@ -144,121 +144,132 @@
    "consultant",
    "contractor",
    "departments",
-   "fundingLV",
    "hybrid",
    "isFeatured",
    "jobFunctions",
    "jobId",
-   "jobSeniorities"
+   "jobSeniorities",
+   "jobSeniorityIds"
   ],
   "job_count": 100
  },
  "sample_job": {
   "applicationWindow": "{'status': 'accepting'}",
-  "applyUrl": "https://jobs.lever.co/outreach/3359d8d6-26b6-4547-b033-bce24f32a25c?lever-source%5B%5D=jobs.sequoiacap.com",
-  "companyDomain": "outreach.io",
-  "companyLogos": "{'manual': {'height': 160, 'src': 'https://dzh2zima160vx.cloudfront.net/logo/1319ddd61630b2dff622ecb258aafbe1_320_160?Expires=1861920000&Signature=qPsncPTTBSwLj4pbdDKJD93OwBxCnRvRc6n4sxKkCtAV7ZuHpDp0G",
-  "companyId": "Outreach.io",
-  "companySlug": "outreach.io",
-  "companyName": "Outreach.io",
-  "companyStaffCount": 1613,
+  "applyUrl": "https://boards.greenhouse.io/spacex/jobs/8990106002?gh_jid=8990106002",
+  "companyDomain": "spacex.com",
+  "companyLogos": "{'manual': {'height': 160, 'src': 'https://dzh2zima160vx.cloudfront.net/logo/b3aad953d6aaada16b586ff8e99b987d_320_160?Expires=1861920000&Signature=VRvzgB7jl5XxHd9Li-cdFdqfcH696dj7SGmGCFY8-htTfhXQey-Jp",
+  "companyId": "SpaceX",
+  "companySlug": "spacex",
+  "companyName": "SpaceX",
+  "companyStaffCount": 20713,
   "considerHosted": false,
   "departments": [
-   "Sales"
+   "Starlink Field Sales"
   ],
   "jobTypes": [
+   {
+    "id": "field-sales",
+    "label": "Field Sales",
+    "value": "field-sales"
+   },
    {
     "id": "people-manager",
     "label": "People Manager",
     "value": "people-manager"
    },
    {
-    "id": "partner",
-    "label": "Partner",
-    "value": "partner"
+    "id": "supervisor",
+    "label": "Supervisor",
+    "value": "supervisor"
    }
   ],
-  "jobFunctions": [],
+  "jobFunctions": [
+   {
+    "id": "Sales",
+    "label": "Sales",
+    "value": "Sales"
+   }
+  ],
   "locations": [
-   "United States"
+   "Atlanta, GA"
   ],
   "normalizedLocations": [
    {
-    "id": "United States",
-    "label": "United States",
-    "value": "United States"
+    "id": "Atlanta, Georgia",
+    "label": "Atlanta, Georgia",
+    "value": "Atlanta, Georgia"
    }
   ],
-  "salary": "{'period': {'label': 'Year', 'value': 'year'}, 'minValue': 215000, 'maxValue': 250000, 'currency': {'label': 'USD', 'value': 'USD'}, 'isOriginal': True}",
+  "salary": "{'period': {'label': 'Year', 'value': 'year'}, 'minValue': 160000, 'maxValue': 160000, 'currency': {'label': 'USD', 'value': 'USD'}, 'isOriginal': True}",
   "skills": [
    {
-    "id": "resume:ISV",
-    "label": "ISV",
-    "value": "resume:ISV"
+    "id": "resume:Team Leadership",
+    "label": "Team Leadership",
+    "value": "resume:Team Leadership"
    },
    {
-    "id": "resume:ServiceNow",
-    "label": "ServiceNow",
-    "value": "resume:ServiceNow"
+    "id": "resume:Follow through",
+    "label": "Follow through",
+    "value": "resume:Follow through"
    },
    {
-    "id": "resume:Business Development",
-    "label": "Business Development",
-    "value": "resume:Business Development"
+    "id": "resume:Marketing",
+    "label": "Marketing",
+    "value": "resume:Marketing"
    },
    {
-    "id": "resume:Reproduction",
-    "label": "Reproduction",
-    "value": "resume:Reproduction"
+    "id": "resume:Direct Sales",
+    "label": "Direct Sales",
+    "value": "resume:Direct Sales"
    },
    {
-    "id": "resume:CRM",
-    "label": "CRM",
-    "value": "resume:CRM"
+    "id": "resume:Driving Results",
+    "label": "Driving Results",
+    "value": "resume:Driving Results"
    }
   ],
   "requiredSkills": [
    {
-    "id": "resume:ISV",
-    "label": "ISV",
-    "value": "resume:ISV"
+    "id": "resume:Team Leadership",
+    "label": "Team Leadership",
+    "value": "resume:Team Leadership"
    },
    {
-    "id": "resume:ServiceNow",
-    "label": "ServiceNow",
-    "value": "resume:ServiceNow"
+    "id": "resume:Follow through",
+    "label": "Follow through",
+    "value": "resume:Follow through"
    },
    {
-    "id": "resume:Business Development",
-    "label": "Business Development",
-    "value": "resume:Business Development"
+    "id": "resume:Marketing",
+    "label": "Marketing",
+    "value": "resume:Marketing"
    }
   ],
   "preferredSkills": [
    {
-    "id": "resume:Reproduction",
-    "label": "Reproduction",
-    "value": "resume:Reproduction"
+    "id": "resume:Direct Sales",
+    "label": "Direct Sales",
+    "value": "resume:Direct Sales"
    },
    {
-    "id": "resume:CRM",
-    "label": "CRM",
-    "value": "resume:CRM"
+    "id": "resume:Driving Results",
+    "label": "Driving Results",
+    "value": "resume:Driving Results"
    },
    {
-    "id": "resume:Data Driven",
-    "label": "Data Driven",
-    "value": "resume:Data Driven"
+    "id": "resume:Field Sales",
+    "label": "Field Sales",
+    "value": "resume:Field Sales"
    },
    {
-    "id": "resume:Product Roadmap",
-    "label": "Product Roadmap",
-    "value": "resume:Product Roadmap"
+    "id": "resume:Performance Management",
+    "label": "Performance Management",
+    "value": "resume:Performance Management"
    },
    {
-    "id": "resume:SAP",
-    "label": "SAP",
-    "value": "resume:SAP"
+    "id": "resume:Service",
+    "label": "Service",
+    "value": "resume:Service"
    }
   ],
   "manager": true,
@@ -266,16 +277,22 @@
   "contractor": false,
   "considerLevels": [
    [
-    5,
-    6
-   ],
-   [
-    7,
-    8
+    3,
+    4
    ]
   ],
-  "minYearsExp": 10,
+  "minYearsExp": 4,
   "regions": [
+   {
+    "id": "Deep South",
+    "label": "Deep South",
+    "value": "Deep South"
+   },
+   {
+    "id": "South Atlantic",
+    "label": "South Atlantic",
+    "value": "South Atlantic"
+   },
    {
     "id": "North America",
     "label": "North America",
@@ -287,44 +304,38 @@
     "id": "1000+ employees",
     "label": "1000+ employees",
     "value": "1000+ employees"
-   },
-   {
-    "id": "Growth",
-    "label": "Growth",
-    "value": "Growth"
    }
   ],
-  "fundingLV": "{'id': 'Growth', 'label': 'Growth', 'value': 'Growth'}",
   "markets": [
    {
-    "id": "Enterprise Software",
-    "label": "Enterprise Software",
-    "value": "Enterprise Software"
+    "id": "Aviation & Aerospace",
+    "label": "Aviation & Aerospace",
+    "value": "Aviation & Aerospace"
    },
    {
-    "id": "SaaS",
-    "label": "SaaS",
-    "value": "SaaS"
+    "id": "Transportation",
+    "label": "Transportation",
+    "value": "Transportation"
    }
   ],
-  "timeStamp": "2026-12-16T18:16:26Z",
-  "title": "Global Partner Director, Strategic Alliances",
-  "url": "https://jobs.lever.co/outreach/3359d8d6-26b6-4547-b033-bce24f32a25c",
-  "jobId": "3359d8d6-26b6-4547-b033-bce24f32a25c",
-  "remote": true,
+  "timeStamp": "2026-12-17T01:28:00Z",
+  "title": "Supervisor, Field Sales (Starlink) - East",
+  "url": "https://boards.greenhouse.io/spacex/jobs/8990106002?gh_jid=8990106002",
+  "jobId": "8990106002",
+  "remote": false,
   "hybrid": false,
-  "scores": "{'score': 1001.192512902419, 'matchScore': 0, 'ageScore': 0.9925129024189815, 'richnessScore': 2}",
+  "scores": "{'score': 1001.1865789448581, 'matchScore': 0, 'ageScore': 0.9865789448580247, 'richnessScore': 2}",
   "atsJobs": [],
   "matchingTalent": "{'count': 0, 'matches': []}",
   "jobSeniorities": [
    {
-    "id": "director",
-    "label": "Director/Senior Director",
-    "value": "director"
+    "id": "mid",
+    "label": "Mid",
+    "value": "mid"
    }
   ],
   "jobSeniorityIds": [
-   "director"
+   "mid"
   ],
   "isFeatured": false
  },
