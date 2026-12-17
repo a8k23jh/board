@@ -1,6 +1,6 @@
 {
  "board": "kleiner",
- "run": "2026-12-16T18:08:05Z",
+ "run": "2026-12-17T00:22:58Z",
  "homepage": {
   "status": 200,
   "bytes": 19530
@@ -37,12 +37,12 @@
    "slug": "kleiner-perkins",
    "csrf_header": "x-csrf-token",
    "status": 200,
-   "body_head": "{\"version\":{\"client\":{\"git\":\"192c3115054333a828c1672e90ec76ce52f02b68\",\"date\":\"2026-12-16T01:46:47.296Z\"},\"server\":{\"git\":\"192c3115054333a828c1672e90ec76ce52f02b68\",\"date\":\"2026-12-16T01:46:47.296Z\"}}"
+   "body_head": "{\"version\":{\"client\":{\"git\":\"bb48c33f98838702a8165cb7ee2a4ba444f8ec4d\",\"date\":\"2026-12-16T22:52:09.284Z\"},\"server\":{\"git\":\"bb48c33f98838702a8165cb7ee2a4ba444f8ec4d\",\"date\":\"2026-12-16T22:52:09.284Z\"}}"
   }
  ],
  "cookies": {
   "session": "eyJmbGFzaC\u2026",
-  "session.sig": "RyrEs0wq8i\u2026",
+  "session.sig": "oOqFhGUauT\u2026",
   "AWSALBAPP-0": "AAAAAAAAAA\u2026",
   "AWSALBAPP-1": "_remove_",
   "AWSALBAPP-2": "_remove_",
@@ -82,37 +82,37 @@
   {
    "variant": "query.searchQuery+promote",
    "jobs": 100,
-   "kw_hit_rate": 0.0
+   "kw_hit_rate": 0.01
   },
   {
    "variant": "query.searchQuery",
    "jobs": 100,
-   "kw_hit_rate": 0.0
+   "kw_hit_rate": 0.01
   },
   {
    "variant": "query.search",
    "jobs": 100,
-   "kw_hit_rate": 0.0
+   "kw_hit_rate": 0.01
   },
   {
    "variant": "query.text",
    "jobs": 100,
-   "kw_hit_rate": 0.0
+   "kw_hit_rate": 0.01
   },
   {
    "variant": "query.q",
    "jobs": 100,
-   "kw_hit_rate": 0.0
+   "kw_hit_rate": 0.01
   },
   {
    "variant": "top.searchQuery",
    "jobs": 100,
-   "kw_hit_rate": 0.0
+   "kw_hit_rate": 0.01
   },
   {
    "variant": "query.keywords",
    "jobs": 100,
-   "kw_hit_rate": 0.0
+   "kw_hit_rate": 0.01
   }
  ],
  "response_shape": {
@@ -127,7 +127,7 @@
   ],
   "meta": {
    "size": 100,
-   "sequence": "eyJfaWQiOiAiN2VjZTRiZjNmYjg0NzVhMGE4YjIyMDFlNDE0ZmVlMGUiLCAic2NvcmUiOiAxLjA1MDM0NzkzNjk5NTc1NjJ9"
+   "sequence": "eyJfaWQiOiAiMzNhMGMzZmFiZjc3MTcxZWQyNWM5OTZkODk2MjFlZDIiLCAic2NvcmUiOiAxLjA0NTY1NzE1ODU3OTQ3NTR9"
   },
   "job_keys": [
    "applicationWindow",
@@ -155,148 +155,139 @@
  },
  "sample_job": {
   "applicationWindow": "{'status': 'accepting'}",
-  "applyUrl": "https://jobs.lever.co/dexterity/323d144c-e0a0-4a7f-99d6-b587899e2a0a?lever-source%5B%5D=jobs.kleinerperkins.com",
-  "companyDomain": "dexterity.ai",
-  "companyLogos": "{'manual': {'height': 160, 'src': 'https://dzh2zima160vx.cloudfront.net/logo/53eff6b8bb8922eb7aa2c20c3e55beed_288_160?Expires=1861920000&Signature=UtHj6McjZ4zugvwWCzeanOEPHV2Nclxz-rl-qWOY7DlaChh8lo24~",
-  "companyId": "Dexterity",
-  "companySlug": "dexterity",
-  "companyName": "Dexterity",
-  "companyStaffCount": 191,
+  "applyUrl": "https://job-boards.greenhouse.io/huntress/jobs/8236550003",
+  "companyDomain": "huntress.com",
+  "companyLogos": "{'manual': {'height': 160, 'src': 'https://dzh2zima160vx.cloudfront.net/logo/47db98fd43ff2e54aa48da1038df6676_273_160?Expires=1861920000&Signature=WG8ArnSqJ6c79MOMUtw2npKbYVzp9xpAirjJgS7t9jvgSNoqk3qdo",
+  "companyId": "Huntress",
+  "companySlug": "huntress",
+  "companyName": "Huntress",
+  "companyStaffCount": 1016,
   "considerHosted": false,
   "departments": [
-   "Engineering"
+   "Field Marketing"
   ],
   "jobTypes": [
    {
-    "id": "people-manager",
-    "label": "People Manager",
-    "value": "people-manager"
-   },
-   {
-    "id": "field-specialist",
-    "label": "Field Specialist",
-    "value": "field-specialist"
+    "id": "marketing-all",
+    "label": "Marketing",
+    "value": "marketing-all"
    }
   ],
-  "jobFunctions": [],
+  "jobFunctions": [
+   {
+    "id": "Marketing",
+    "label": "Marketing",
+    "value": "Marketing"
+   }
+  ],
   "locations": [
-   "Redwood City, CA"
+   "United States of America"
   ],
   "normalizedLocations": [
    {
-    "id": "Redwood City, California",
-    "label": "Redwood City, California",
-    "value": "Redwood City, California"
+    "id": "United States",
+    "label": "United States",
+    "value": "United States"
    }
   ],
-  "salary": "{'period': {'label': 'Year', 'value': 'year'}, 'minValue': 175000, 'maxValue': 210000, 'currency': {'label': 'USD', 'value': 'USD'}, 'isOriginal': True}",
+  "salary": "{'period': {'label': 'Year', 'value': 'year'}, 'minValue': 115000, 'maxValue': 128000, 'currency': {'label': 'USD', 'value': 'USD'}, 'isOriginal': True}",
   "skills": [
    {
-    "id": "resume:Cluster Management",
-    "label": "Cluster Management",
-    "value": "resume:Cluster Management"
+    "id": "resume:B2B Marketing",
+    "label": "B2B Marketing",
+    "value": "resume:B2B Marketing"
    },
    {
-    "id": "resume:Linux",
-    "label": "Linux",
-    "value": "resume:Linux"
+    "id": "resume:Marketing",
+    "label": "Marketing",
+    "value": "resume:Marketing"
    },
    {
-    "id": "resume:Service",
-    "label": "Service",
-    "value": "resume:Service"
+    "id": "resume:Field Marketing",
+    "label": "Field Marketing",
+    "value": "resume:Field Marketing"
    },
    {
-    "id": "resume:Product Engineering",
-    "label": "Product Engineering",
-    "value": "resume:Product Engineering"
+    "id": "resume:HubSpot",
+    "label": "HubSpot",
+    "value": "resume:HubSpot"
    },
    {
-    "id": "resume:Maintenance",
-    "label": "Maintenance",
-    "value": "resume:Maintenance"
+    "id": "resume:Follow through",
+    "label": "Follow through",
+    "value": "resume:Follow through"
    }
   ],
   "requiredSkills": [
    {
-    "id": "resume:Cluster Management",
-    "label": "Cluster Management",
-    "value": "resume:Cluster Management"
+    "id": "resume:B2B Marketing",
+    "label": "B2B Marketing",
+    "value": "resume:B2B Marketing"
    },
    {
-    "id": "resume:Linux",
-    "label": "Linux",
-    "value": "resume:Linux"
+    "id": "resume:Marketing",
+    "label": "Marketing",
+    "value": "resume:Marketing"
    },
    {
-    "id": "resume:Service",
-    "label": "Service",
-    "value": "resume:Service"
+    "id": "resume:Field Marketing",
+    "label": "Field Marketing",
+    "value": "resume:Field Marketing"
    }
   ],
   "preferredSkills": [
    {
-    "id": "resume:Product Engineering",
-    "label": "Product Engineering",
-    "value": "resume:Product Engineering"
+    "id": "resume:HubSpot",
+    "label": "HubSpot",
+    "value": "resume:HubSpot"
    },
    {
-    "id": "resume:Maintenance",
-    "label": "Maintenance",
-    "value": "resume:Maintenance"
+    "id": "resume:Follow through",
+    "label": "Follow through",
+    "value": "resume:Follow through"
    },
    {
-    "id": "resume:Industrial Automation",
-    "label": "Industrial Automation",
-    "value": "resume:Industrial Automation"
+    "id": "resume:Demand Generation",
+    "label": "Demand Generation",
+    "value": "resume:Demand Generation"
    },
    {
-    "id": "resume:Field Service",
-    "label": "Field Service",
-    "value": "resume:Field Service"
+    "id": "resume:Artificial Intelligence",
+    "label": "Artificial Intelligence",
+    "value": "resume:Artificial Intelligence"
    },
    {
-    "id": "resume:Commissioning",
-    "label": "Commissioning",
-    "value": "resume:Commissioning"
+    "id": "resume:Salesforce",
+    "label": "Salesforce",
+    "value": "resume:Salesforce"
    }
   ],
-  "manager": true,
+  "manager": false,
   "consultant": false,
   "contractor": false,
   "considerLevels": [
    [
-    5,
-    6
+    1,
+    2
    ],
    [
-    7,
-    8
+    3,
+    4
    ]
   ],
-  "minYearsExp": 8,
+  "minYearsExp": 3,
   "regions": [
-   {
-    "id": "Pacific States",
-    "label": "Pacific States",
-    "value": "Pacific States"
-   },
    {
     "id": "North America",
     "label": "North America",
     "value": "North America"
-   },
-   {
-    "id": "West Coast",
-    "label": "West Coast",
-    "value": "West Coast"
    }
   ],
   "stages": [
    {
-    "id": "100-1000 employees",
-    "label": "100-1000 employees",
-    "value": "100-1000 employees"
+    "id": "1000+ employees",
+    "label": "1000+ employees",
+    "value": "1000+ employees"
    },
    {
     "id": "Growth",
@@ -307,29 +298,29 @@
   "fundingLV": "{'id': 'Growth', 'label': 'Growth', 'value': 'Growth'}",
   "markets": [
    {
-    "id": "Automation & Robotics",
-    "label": "Automation & Robotics",
-    "value": "Automation & Robotics"
+    "id": "Computer & Network Security",
+    "label": "Computer & Network Security",
+    "value": "Computer & Network Security"
    }
   ],
-  "timeStamp": "2026-12-16T00:47:40Z",
-  "title": "Sr. Manager, Field Service Operations",
-  "url": "https://jobs.lever.co/dexterity/323d144c-e0a0-4a7f-99d6-b587899e2a0a",
-  "jobId": "323d144c-e0a0-4a7f-99d6-b587899e2a0a",
+  "timeStamp": "2026-12-16T08:02:03Z",
+  "title": "Regional Marketing Specialist- MSP",
+  "url": "https://job-boards.greenhouse.io/huntress/jobs/8236550003",
+  "jobId": "8236550003",
   "remote": false,
   "hybrid": false,
-  "scores": "{'score': 1001.1807912234214, 'matchScore': 0, 'ageScore': 0.9807912234212963, 'richnessScore': 2}",
+  "scores": "{'score': 1001.1826759119414, 'matchScore': 0, 'ageScore': 0.9826759119413581, 'richnessScore': 2}",
   "atsJobs": [],
   "matchingTalent": "{'count': 0, 'matches': []}",
   "jobSeniorities": [
    {
-    "id": "manager",
-    "label": "Manager/Senior Manager",
-    "value": "manager"
+    "id": "mid",
+    "label": "Mid",
+    "value": "mid"
    }
   ],
   "jobSeniorityIds": [
-   "manager"
+   "mid"
   ],
   "isFeatured": false
  },

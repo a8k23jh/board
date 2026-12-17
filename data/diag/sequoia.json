@@ -1,6 +1,6 @@
 {
  "board": "sequoia",
- "run": "2026-12-16T18:08:05Z",
+ "run": "2026-12-17T00:22:58Z",
  "homepage": {
   "status": 200,
   "bytes": 20387
@@ -37,12 +37,12 @@
    "slug": "sequoia-capital",
    "csrf_header": "x-csrf-token",
    "status": 200,
-   "body_head": "{\"version\":{\"client\":{\"git\":\"192c3115054333a828c1672e90ec76ce52f02b68\",\"date\":\"2026-12-16T01:46:47.296Z\"},\"server\":{\"git\":\"192c3115054333a828c1672e90ec76ce52f02b68\",\"date\":\"2026-12-16T01:46:47.296Z\"}}"
+   "body_head": "{\"version\":{\"client\":{\"git\":\"bb48c33f98838702a8165cb7ee2a4ba444f8ec4d\",\"date\":\"2026-12-16T22:52:09.284Z\"},\"server\":{\"git\":\"bb48c33f98838702a8165cb7ee2a4ba444f8ec4d\",\"date\":\"2026-12-16T22:52:09.284Z\"}}"
   }
  ],
  "cookies": {
   "session": "eyJmbGFzaC\u2026",
-  "session.sig": "vb-zkgb5z8\u2026",
+  "session.sig": "oOwCcQG_EV\u2026",
   "AWSALBAPP-0": "AAAAAAAAAA\u2026",
   "AWSALBAPP-1": "_remove_",
   "AWSALBAPP-2": "_remove_",
@@ -127,7 +127,7 @@
   ],
   "meta": {
    "size": 100,
-   "sequence": "eyJfaWQiOiAiZjdkYTg5NTk3YzIxYWY1OGI5MGQxYjRmZDMwMDBlYmMiLCAic2NvcmUiOiAxLjEzOTY1MTgyMTQ2NjA0OTR9"
+   "sequence": "eyJfaWQiOiAiZjdkYTg5NTk3YzIxYWY1OGI5MGQxYjRmZDMwMDBlYmMiLCAic2NvcmUiOiAxLjEzMTA5MjQ3NjIxNTY2MzZ9"
   },
   "job_keys": [
    "applicationWindow",
@@ -144,119 +144,128 @@
    "consultant",
    "contractor",
    "departments",
-   "fundingLV",
    "hybrid",
    "isFeatured",
    "jobFunctions",
    "jobId",
-   "jobSeniorities"
+   "jobSeniorities",
+   "jobSeniorityIds"
   ],
   "job_count": 100
  },
  "sample_job": {
   "applicationWindow": "{'status': 'accepting'}",
-  "applyUrl": "https://job-boards.greenhouse.io/machindustries/jobs/4555775009",
-  "companyDomain": "machindustries.com",
-  "companyLogos": "{'manual': {'height': 160, 'src': 'https://dzh2zima160vx.cloudfront.net/logo/13f685f35baaf6b4bfde7b6c8d65bccb_192_160?Expires=1861920000&Signature=NSJu1QjBdHHZ28NMP4ISBmSLfHlUuboP4ZlQgbCiYpQBkBi6~JJSE",
-  "companyId": "Mach Industries",
-  "companySlug": "mach-industries",
-  "companyName": "Mach Industries",
-  "companyStaffCount": 391,
+  "applyUrl": "https://jobs.deel.com/klarna/job-details/f383c82f-b57a-4e37-96eb-87b28e0b7680/overview",
+  "companyDomain": "klarna.com",
+  "companyLogos": "{'manual': {'height': 160, 'src': 'https://dzh2zima160vx.cloudfront.net/logo/73785c7ab0d22f7b707bd5dec79d235b_192_160?Expires=1861920000&Signature=ako7KvHdI8g4ubgIp3KmQ-LZSyakikQ0Rkyk9~L0kvyGoAA7pUAjC",
+  "companyId": "Klarna",
+  "companySlug": "klarna",
+  "companyName": "Klarna",
+  "companyStaffCount": 3705,
   "considerHosted": false,
-  "departments": [
-   "Accounting"
-  ],
+  "departments": [],
   "jobTypes": [
    {
-    "id": "people-manager",
-    "label": "People Manager",
-    "value": "people-manager"
+    "id": "lead",
+    "label": "Lead",
+    "value": "lead"
+   },
+   {
+    "id": "data-engineer",
+    "label": "Data Engineer",
+    "value": "data-engineer"
    }
   ],
-  "jobFunctions": [],
+  "jobFunctions": [
+   {
+    "id": "Engineering",
+    "label": "Engineering",
+    "value": "Engineering"
+   }
+  ],
   "locations": [
-   "Huntington Beach, California, United States"
+   "Stockholm"
   ],
   "normalizedLocations": [
    {
-    "id": "Huntington Beach, California",
-    "label": "Huntington Beach, California",
-    "value": "Huntington Beach, California"
+    "id": "Stockholm, Sweden",
+    "label": "Stockholm, Sweden",
+    "value": "Stockholm, Sweden"
    }
   ],
-  "salary": "{'period': {'label': 'Year', 'value': 'year'}, 'minValue': 125000, 'maxValue': 150000, 'currency': {'label': 'USD', 'value': 'USD'}, 'isOriginal': True}",
+  "salary": "{'period': {'label': 'Year', 'value': 'year'}, 'minValue': 775398, 'maxValue': 1108832, 'currency': {'label': 'SEK', 'value': 'SEK'}, 'isOriginal': True}",
   "skills": [
    {
-    "id": "resume:Month End Close",
-    "label": "Month End Close",
-    "value": "resume:Month End Close"
+    "id": "resume:Apache Kafka",
+    "label": "Apache Kafka",
+    "value": "resume:Apache Kafka"
    },
    {
-    "id": "resume:Change Orders",
-    "label": "Change Orders",
-    "value": "resume:Change Orders"
+    "id": "resume:Data Management",
+    "label": "Data Engineering",
+    "value": "resume:Data Management"
    },
    {
-    "id": "resume:Financial Reporting",
-    "label": "Financial Reporting",
-    "value": "resume:Financial Reporting"
+    "id": "resume:Delta Lake",
+    "label": "Delta Lake",
+    "value": "resume:Delta Lake"
    },
    {
-    "id": "resume:Internal Controls",
-    "label": "Internal Controls",
-    "value": "resume:Internal Controls"
+    "id": "resume:Redis",
+    "label": "Redis",
+    "value": "resume:Redis"
    },
    {
-    "id": "resume:NetSuite",
-    "label": "NetSuite",
-    "value": "resume:NetSuite"
+    "id": "resume:Artificial Intelligence",
+    "label": "Artificial Intelligence",
+    "value": "resume:Artificial Intelligence"
    }
   ],
   "requiredSkills": [
    {
-    "id": "resume:Month End Close",
-    "label": "Month End Close",
-    "value": "resume:Month End Close"
+    "id": "resume:Apache Kafka",
+    "label": "Apache Kafka",
+    "value": "resume:Apache Kafka"
    },
    {
-    "id": "resume:Change Orders",
-    "label": "Change Orders",
-    "value": "resume:Change Orders"
+    "id": "resume:Data Management",
+    "label": "Data Engineering",
+    "value": "resume:Data Management"
    },
    {
-    "id": "resume:Financial Reporting",
-    "label": "Financial Reporting",
-    "value": "resume:Financial Reporting"
+    "id": "resume:Delta Lake",
+    "label": "Delta Lake",
+    "value": "resume:Delta Lake"
    }
   ],
   "preferredSkills": [
    {
-    "id": "resume:Internal Controls",
-    "label": "Internal Controls",
-    "value": "resume:Internal Controls"
+    "id": "resume:Redis",
+    "label": "Redis",
+    "value": "resume:Redis"
    },
    {
-    "id": "resume:NetSuite",
-    "label": "NetSuite",
-    "value": "resume:NetSuite"
+    "id": "resume:Artificial Intelligence",
+    "label": "Artificial Intelligence",
+    "value": "resume:Artificial Intelligence"
    },
    {
-    "id": "resume:Financial Planning",
-    "label": "Financial Planning",
-    "value": "resume:Financial Planning"
+    "id": "resume:Python",
+    "label": "Python",
+    "value": "resume:Python"
    },
    {
-    "id": "resume:Production Planning",
-    "label": "Production Planning",
-    "value": "resume:Production Planning"
+    "id": "resume:Amazon Web Services",
+    "label": "Amazon Web Services",
+    "value": "resume:Amazon Web Services"
    },
    {
-    "id": "resume:SAP",
-    "label": "SAP",
-    "value": "resume:SAP"
+    "id": "resume:Apache Spark",
+    "label": "Apache Spark",
+    "value": "resume:Apache Spark"
    }
   ],
-  "manager": true,
+  "manager": false,
   "consultant": false,
   "contractor": false,
   "considerLevels": [
@@ -269,68 +278,61 @@
     6
    ]
   ],
-  "minYearsExp": 5,
-  "maxYearsExp": 8,
   "regions": [
    {
-    "id": "Pacific States",
-    "label": "Pacific States",
-    "value": "Pacific States"
+    "id": "EMEA",
+    "label": "EMEA",
+    "value": "EMEA"
    },
    {
-    "id": "North America",
-    "label": "North America",
-    "value": "North America"
-   },
-   {
-    "id": "West Coast",
-    "label": "West Coast",
-    "value": "West Coast"
+    "id": "Nordic countries",
+    "label": "Nordic countries",
+    "value": "Nordic countries"
    }
   ],
   "stages": [
    {
-    "id": "100-1000 employees",
-    "label": "100-1000 employees",
-    "value": "100-1000 employees"
-   },
-   {
-    "id": "Growth",
-    "label": "Growth",
-    "value": "Growth"
+    "id": "1000+ employees",
+    "label": "1000+ employees",
+    "value": "1000+ employees"
    }
   ],
-  "fundingLV": "{'id': 'Growth', 'label': 'Growth', 'value': 'Growth'}",
   "markets": [
    {
-    "id": "Defense & Space",
-    "label": "Defense & Space",
-    "value": "Defense & Space"
+    "id": "ECommerce",
+    "label": "eCommerce",
+    "value": "ECommerce"
    },
    {
-    "id": "Manufacturing",
-    "label": "Manufacturing",
-    "value": "Manufacturing"
+    "id": "Fintech",
+    "label": "FinTech",
+    "value": "Fintech"
    }
   ],
-  "timeStamp": "2026-12-16T00:24:19Z",
-  "title": "Product Cost Manager",
-  "url": "https://job-boards.greenhouse.io/machindustries/jobs/4555775009",
-  "jobId": "4555775009",
+  "timeStamp": "2026-12-16T13:31:56.852000Z",
+  "title": "Lead Data Engineer \u2014 Credit",
+  "url": "https://jobs.deel.com/klarna/job-details/f383c82f-b57a-4e37-96eb-87b28e0b7680/overview",
+  "jobId": "f383c82f-b57a-4e37-96eb-87b28e0b7680",
   "remote": false,
   "hybrid": false,
-  "scores": "{'score': 1001.1805690220941, 'matchScore': 0, 'ageScore': 0.9805690220941358, 'richnessScore': 2}",
+  "scores": "{'score': 1001.1908078903626, 'matchScore': 0, 'ageScore': 0.9908078903626544, 'richnessScore': 2}",
   "atsJobs": [],
   "matchingTalent": "{'count': 0, 'matches': []}",
   "jobSeniorities": [
    {
-    "id": "manager",
-    "label": "Manager/Senior Manager",
-    "value": "manager"
+    "id": "senior",
+    "label": "Senior",
+    "value": "senior"
+   },
+   {
+    "id": "mid",
+    "label": "Mid",
+    "value": "mid"
    }
   ],
   "jobSeniorityIds": [
-   "manager"
+   "senior",
+   "mid"
   ],
   "isFeatured": false
  },

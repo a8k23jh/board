@@ -1,6 +1,6 @@
 {
  "board": "bcv",
- "run": "2026-12-16T18:08:05Z",
+ "run": "2026-12-17T00:22:58Z",
  "homepage": {
   "status": 200,
   "bytes": 20863
@@ -45,12 +45,12 @@
    "slug": "bain-ventures",
    "csrf_header": "x-csrf-token",
    "status": 200,
-   "body_head": "{\"version\":{\"client\":{\"git\":\"192c3115054333a828c1672e90ec76ce52f02b68\",\"date\":\"2026-12-16T01:46:47.296Z\"},\"server\":{\"git\":\"192c3115054333a828c1672e90ec76ce52f02b68\",\"date\":\"2026-12-16T01:46:47.296Z\"}}"
+   "body_head": "{\"version\":{\"client\":{\"git\":\"bb48c33f98838702a8165cb7ee2a4ba444f8ec4d\",\"date\":\"2026-12-16T22:52:09.284Z\"},\"server\":{\"git\":\"bb48c33f98838702a8165cb7ee2a4ba444f8ec4d\",\"date\":\"2026-12-16T22:52:09.284Z\"}}"
   }
  ],
  "cookies": {
   "session": "eyJmbGFzaC\u2026",
-  "session.sig": "xGMIKOuoB2\u2026",
+  "session.sig": "Hep3U3wn7y\u2026",
   "AWSALBAPP-0": "AAAAAAAAAA\u2026",
   "AWSALBAPP-1": "_remove_",
   "AWSALBAPP-2": "_remove_",
@@ -135,7 +135,7 @@
   ],
   "meta": {
    "size": 100,
-   "sequence": "eyJfaWQiOiAiNGZkYmZhZTg0YzI4YTc3N2MxZjE4ZGU3NzQ5NDc5NTYiLCAic2NvcmUiOiAxLjEyNjMxMDk2ODIwNjc5MDJ9"
+   "sequence": "eyJfaWQiOiAiY2JmOTJiOTMyNDExMmY1NWM3ZjUwNzYyZTEyY2E2N2IiLCAic2NvcmUiOiAxLjEyMzA4ODU2NzE1NTQ3ODR9"
   },
   "job_keys": [
    "applicationWindow",
@@ -152,110 +152,121 @@
    "consultant",
    "contractor",
    "departments",
-   "fundingLV",
    "hybrid",
    "isFeatured",
    "jobFunctions",
    "jobId",
-   "jobSeniorities"
+   "jobSeniorities",
+   "jobSeniorityIds"
   ],
   "job_count": 100
  },
  "sample_job": {
   "applicationWindow": "{'status': 'accepting'}",
-  "applyUrl": "https://job-boards.greenhouse.io/pallet/jobs/5327999007",
-  "companyDomain": "trypallet.com",
-  "companyLogos": "{'manual': {'height': 160, 'src': 'https://dzh2zima160vx.cloudfront.net/logo/72ce0f7302e13112175f1a4a2fdd369e_256_160?Expires=1861920000&Signature=TzIA-xJnAIzlKn8hVIywSII7bmGle914ahtGDwn~Jzk9v0DnBcsGV",
-  "companyId": "Try Pallet",
-  "companySlug": "try-pallet",
-  "companyName": "Pallet",
-  "companyStaffCount": 154,
+  "applyUrl": "https://guidehouse.wd1.myworkdayjobs.com/External/job/US---VA-Arlington/New-Hire-Orientation-Coordinator_47532",
+  "companyDomain": "guidehouse.com",
+  "companyLogos": "{'manual': {'height': 160, 'src': 'https://dzh2zima160vx.cloudfront.net/logo/8bc0bb4bf4e114d6038755ebfb6d5f24_320_160?Expires=1861920000&Signature=pCmxuJlEyug4URyLV8ZDc4EssRYCvClteAtfAIJfQavWlUAl68jVh",
+  "companyId": "Guidehouse",
+  "companySlug": "guidehouse",
+  "companyName": "Guidehouse",
+  "companyStaffCount": 15958,
   "considerHosted": false,
-  "departments": [
-   "General and Admin "
+  "departments": [],
+  "jobTypes": [
+   {
+    "id": "coordinator",
+    "label": "Coordinator",
+    "value": "coordinator"
+   }
   ],
-  "jobTypes": [],
-  "jobFunctions": [],
+  "jobFunctions": [
+   {
+    "id": "Administrative",
+    "label": "Administrative",
+    "value": "Administrative"
+   }
+  ],
   "locations": [
-   "New York City"
+   "VA, Arlington, US",
+   "United States of America"
   ],
   "normalizedLocations": [
    {
-    "id": "New York, New York",
-    "label": "New York, New York",
-    "value": "New York, New York"
+    "id": "United States",
+    "label": "United States",
+    "value": "United States"
    }
   ],
-  "salary": "{'period': {'label': 'Year', 'value': 'year'}, 'minValue': 150000, 'maxValue': 225000, 'currency': {'label': 'USD', 'value': 'USD'}, 'isOriginal': True}",
+  "salary": "{'period': {'label': 'Year', 'value': 'year'}, 'minValue': 65900, 'maxValue': 98900, 'currency': {'label': 'USD', 'value': 'USD'}, 'isOriginal': True}",
   "skills": [
    {
-    "id": "resume:Advisor",
-    "label": "Advisor",
-    "value": "resume:Advisor"
+    "id": "resume:Research",
+    "label": "Research",
+    "value": "resume:Research"
    },
    {
-    "id": "resume:Privacy",
-    "label": "Privacy",
-    "value": "resume:Privacy"
+    "id": "resume:DoD",
+    "label": "DoD",
+    "value": "resume:DoD"
    },
    {
-    "id": "resume:Supply Chain Management",
-    "label": "Supply Chain Management",
-    "value": "resume:Supply Chain Management"
+    "id": "resume:Project Coordination",
+    "label": "Project Coordination",
+    "value": "resume:Project Coordination"
    },
    {
-    "id": "resume:ADA",
-    "label": "ADA",
-    "value": "resume:ADA"
+    "id": "resume:Attention to Detail",
+    "label": "Attention to Detail",
+    "value": "resume:Attention to Detail"
    },
    {
-    "id": "resume:Cross-functional Team Leadership",
-    "label": "Cross-functional Team Leadership",
-    "value": "resume:Cross-functional Team Leadership"
+    "id": "resume:Onboarding",
+    "label": "Onboarding",
+    "value": "resume:Onboarding"
    }
   ],
   "requiredSkills": [
    {
-    "id": "resume:Advisor",
-    "label": "Advisor",
-    "value": "resume:Advisor"
+    "id": "resume:Research",
+    "label": "Research",
+    "value": "resume:Research"
    },
    {
-    "id": "resume:Privacy",
-    "label": "Privacy",
-    "value": "resume:Privacy"
+    "id": "resume:DoD",
+    "label": "DoD",
+    "value": "resume:DoD"
    },
    {
-    "id": "resume:Supply Chain Management",
-    "label": "Supply Chain Management",
-    "value": "resume:Supply Chain Management"
+    "id": "resume:Project Coordination",
+    "label": "Project Coordination",
+    "value": "resume:Project Coordination"
    }
   ],
   "preferredSkills": [
    {
-    "id": "resume:ADA",
-    "label": "ADA",
-    "value": "resume:ADA"
+    "id": "resume:Attention to Detail",
+    "label": "Attention to Detail",
+    "value": "resume:Attention to Detail"
+   },
+   {
+    "id": "resume:Onboarding",
+    "label": "Onboarding",
+    "value": "resume:Onboarding"
+   },
+   {
+    "id": "resume:Human Resources",
+    "label": "Human Resources",
+    "value": "resume:Human Resources"
+   },
+   {
+    "id": "resume:Software Project Management",
+    "label": "Software Project Management",
+    "value": "resume:Software Project Management"
    },
    {
     "id": "resume:Cross-functional Team Leadership",
     "label": "Cross-functional Team Leadership",
     "value": "resume:Cross-functional Team Leadership"
-   },
-   {
-    "id": "resume:REST",
-    "label": "REST",
-    "value": "resume:REST"
-   },
-   {
-    "id": "resume:Artificial Intelligence",
-    "label": "Artificial Intelligence",
-    "value": "resume:Artificial Intelligence"
-   },
-   {
-    "id": "resume:Raman",
-    "label": "Raman",
-    "value": "resume:Raman"
    }
   ],
   "manager": false,
@@ -264,68 +275,51 @@
   "considerLevels": [],
   "regions": [
    {
-    "id": "East Coast",
-    "label": "East Coast",
-    "value": "East Coast"
-   },
-   {
     "id": "North America",
     "label": "North America",
     "value": "North America"
-   },
-   {
-    "id": "Northeast",
-    "label": "Northeast",
-    "value": "Northeast"
-   },
-   {
-    "id": "Mid Atlantic",
-    "label": "Mid Atlantic",
-    "value": "Mid Atlantic"
    }
   ],
   "stages": [
    {
-    "id": "100-1000 employees",
-    "label": "100-1000 employees",
-    "value": "100-1000 employees"
-   },
-   {
-    "id": "Series A",
-    "label": "Series A",
-    "value": "Series A"
+    "id": "1000+ employees",
+    "label": "1000+ employees",
+    "value": "1000+ employees"
    }
   ],
-  "fundingLV": "{'id': 'Series A', 'label': 'Series A', 'value': 'Series A'}",
   "markets": [
    {
-    "id": "Enterprise Software",
-    "label": "Enterprise Software",
-    "value": "Enterprise Software"
+    "id": "Business Services",
+    "label": "Business Services",
+    "value": "Business Services"
    },
    {
-    "id": "Logistics and Supply Chain",
-    "label": "Logistics and Supply Chain",
-    "value": "Logistics and Supply Chain"
-   },
-   {
-    "id": "SaaS",
-    "label": "SaaS",
-    "value": "SaaS"
+    "id": "Management Consulting",
+    "label": "Management Consulting",
+    "value": "Management Consulting"
    }
   ],
-  "timeStamp": "2026-12-16T00:00:21Z",
-  "title": "Strategy and Ops | New York",
-  "url": "https://job-boards.greenhouse.io/pallet/jobs/5327999007",
-  "jobId": "5327999007",
+  "timeStamp": "2026-12-16T00:00:00Z",
+  "title": "New Hire Orientation Coordinator",
+  "url": "https://guidehouse.wd1.myworkdayjobs.com/External/job/US---VA-Arlington/New-Hire-Orientation-Coordinator_47532",
+  "jobId": "d465ec1520e3100154daf43e75030000",
   "remote": false,
   "hybrid": false,
-  "scores": "{'score': 1001.180003197149, 'matchScore': 0, 'ageScore': 0.9800031971489197, 'richnessScore': 2}",
+  "scores": "{'score': 1001.1720231565355, 'matchScore': 0, 'ageScore': 0.9720231565354939, 'richnessScore': 2}",
   "atsJobs": [],
   "matchingTalent": "{'count': 0, 'matches': []}",
-  "jobSeniorities": [],
-  "jobSeniorityIds": [],
-  "isFeatured": false
+  "jobSeniorities": [
+   {
+    "id": "junior",
+    "label": "Junior",
+    "value": "junior"
+   }
+  ],
+  "jobSeniorityIds": [
+   "junior"
+  ],
+  "isFeatured": false,
+  "llmFeatures": "{'summary': 'The New Hire Orientation Coordinator supports the onboarding program at DARPA, ensuring new employees have a seamless transition into the organization. The role involves planning, coordin"
  },
  "search_mode": {
   "variant": "cursor:meta.sequence"
