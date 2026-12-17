@@ -1,6 +1,6 @@
 {
  "board": "sequoia",
- "run": "2026-12-17T00:22:58Z",
+ "run": "2026-12-17T06:19:20Z",
  "homepage": {
   "status": 200,
   "bytes": 20387
@@ -37,12 +37,12 @@
    "slug": "sequoia-capital",
    "csrf_header": "x-csrf-token",
    "status": 200,
-   "body_head": "{\"version\":{\"client\":{\"git\":\"bb48c33f98838702a8165cb7ee2a4ba444f8ec4d\",\"date\":\"2026-12-16T22:52:09.284Z\"},\"server\":{\"git\":\"bb48c33f98838702a8165cb7ee2a4ba444f8ec4d\",\"date\":\"2026-12-16T22:52:09.284Z\"}}"
+   "body_head": "{\"version\":{\"client\":{\"git\":\"639ab0d6337adba6b222eab792718e27c90ac636\",\"date\":\"2026-12-17T01:13:42.954Z\"},\"server\":{\"git\":\"639ab0d6337adba6b222eab792718e27c90ac636\",\"date\":\"2026-12-17T01:13:42.954Z\"}}"
   }
  ],
  "cookies": {
   "session": "eyJmbGFzaC\u2026",
-  "session.sig": "oOwCcQG_EV\u2026",
+  "session.sig": "JRBXPKFBe2\u2026",
   "AWSALBAPP-0": "AAAAAAAAAA\u2026",
   "AWSALBAPP-1": "_remove_",
   "AWSALBAPP-2": "_remove_",
@@ -127,7 +127,7 @@
   ],
   "meta": {
    "size": 100,
-   "sequence": "eyJfaWQiOiAiZjdkYTg5NTk3YzIxYWY1OGI5MGQxYjRmZDMwMDBlYmMiLCAic2NvcmUiOiAxLjEzMTA5MjQ3NjIxNTY2MzZ9"
+   "sequence": "eyJfaWQiOiAiNzRlM2M0MTU0NzNiMTQwMjI5MGMzZjQ2ZWJjMTIwMTkiLCAic2NvcmUiOiAxLjE0OTU1OTU3MjkzNDAyNzh9"
   },
   "job_keys": [
    "applicationWindow",
@@ -144,150 +144,142 @@
    "consultant",
    "contractor",
    "departments",
+   "fundingLV",
    "hybrid",
    "isFeatured",
    "jobFunctions",
    "jobId",
-   "jobSeniorities",
-   "jobSeniorityIds"
+   "jobSeniorities"
   ],
   "job_count": 100
  },
  "sample_job": {
   "applicationWindow": "{'status': 'accepting'}",
-  "applyUrl": "https://jobs.deel.com/klarna/job-details/f383c82f-b57a-4e37-96eb-87b28e0b7680/overview",
-  "companyDomain": "klarna.com",
-  "companyLogos": "{'manual': {'height': 160, 'src': 'https://dzh2zima160vx.cloudfront.net/logo/73785c7ab0d22f7b707bd5dec79d235b_192_160?Expires=1861920000&Signature=ako7KvHdI8g4ubgIp3KmQ-LZSyakikQ0Rkyk9~L0kvyGoAA7pUAjC",
-  "companyId": "Klarna",
-  "companySlug": "klarna",
-  "companyName": "Klarna",
-  "companyStaffCount": 3705,
+  "applyUrl": "https://jobs.lever.co/outreach/3359d8d6-26b6-4547-b033-bce24f32a25c?lever-source%5B%5D=jobs.sequoiacap.com",
+  "companyDomain": "outreach.io",
+  "companyLogos": "{'manual': {'height': 160, 'src': 'https://dzh2zima160vx.cloudfront.net/logo/1319ddd61630b2dff622ecb258aafbe1_320_160?Expires=1861920000&Signature=qPsncPTTBSwLj4pbdDKJD93OwBxCnRvRc6n4sxKkCtAV7ZuHpDp0G",
+  "companyId": "Outreach.io",
+  "companySlug": "outreach.io",
+  "companyName": "Outreach.io",
+  "companyStaffCount": 1613,
   "considerHosted": false,
-  "departments": [],
+  "departments": [
+   "Sales"
+  ],
   "jobTypes": [
    {
-    "id": "lead",
-    "label": "Lead",
-    "value": "lead"
+    "id": "people-manager",
+    "label": "People Manager",
+    "value": "people-manager"
    },
    {
-    "id": "data-engineer",
-    "label": "Data Engineer",
-    "value": "data-engineer"
+    "id": "partner",
+    "label": "Partner",
+    "value": "partner"
    }
   ],
-  "jobFunctions": [
-   {
-    "id": "Engineering",
-    "label": "Engineering",
-    "value": "Engineering"
-   }
-  ],
+  "jobFunctions": [],
   "locations": [
-   "Stockholm"
+   "United States"
   ],
   "normalizedLocations": [
    {
-    "id": "Stockholm, Sweden",
-    "label": "Stockholm, Sweden",
-    "value": "Stockholm, Sweden"
+    "id": "United States",
+    "label": "United States",
+    "value": "United States"
    }
   ],
-  "salary": "{'period': {'label': 'Year', 'value': 'year'}, 'minValue': 775398, 'maxValue': 1108832, 'currency': {'label': 'SEK', 'value': 'SEK'}, 'isOriginal': True}",
+  "salary": "{'period': {'label': 'Year', 'value': 'year'}, 'minValue': 215000, 'maxValue': 250000, 'currency': {'label': 'USD', 'value': 'USD'}, 'isOriginal': True}",
   "skills": [
    {
-    "id": "resume:Apache Kafka",
-    "label": "Apache Kafka",
-    "value": "resume:Apache Kafka"
+    "id": "resume:ISV",
+    "label": "ISV",
+    "value": "resume:ISV"
    },
    {
-    "id": "resume:Data Management",
-    "label": "Data Engineering",
-    "value": "resume:Data Management"
+    "id": "resume:ServiceNow",
+    "label": "ServiceNow",
+    "value": "resume:ServiceNow"
    },
    {
-    "id": "resume:Delta Lake",
-    "label": "Delta Lake",
-    "value": "resume:Delta Lake"
+    "id": "resume:Business Development",
+    "label": "Business Development",
+    "value": "resume:Business Development"
    },
    {
-    "id": "resume:Redis",
-    "label": "Redis",
-    "value": "resume:Redis"
+    "id": "resume:Reproduction",
+    "label": "Reproduction",
+    "value": "resume:Reproduction"
    },
    {
-    "id": "resume:Artificial Intelligence",
-    "label": "Artificial Intelligence",
-    "value": "resume:Artificial Intelligence"
+    "id": "resume:CRM",
+    "label": "CRM",
+    "value": "resume:CRM"
    }
   ],
   "requiredSkills": [
    {
-    "id": "resume:Apache Kafka",
-    "label": "Apache Kafka",
-    "value": "resume:Apache Kafka"
+    "id": "resume:ISV",
+    "label": "ISV",
+    "value": "resume:ISV"
    },
    {
-    "id": "resume:Data Management",
-    "label": "Data Engineering",
-    "value": "resume:Data Management"
+    "id": "resume:ServiceNow",
+    "label": "ServiceNow",
+    "value": "resume:ServiceNow"
    },
    {
-    "id": "resume:Delta Lake",
-    "label": "Delta Lake",
-    "value": "resume:Delta Lake"
+    "id": "resume:Business Development",
+    "label": "Business Development",
+    "value": "resume:Business Development"
    }
   ],
   "preferredSkills": [
    {
-    "id": "resume:Redis",
-    "label": "Redis",
-    "value": "resume:Redis"
+    "id": "resume:Reproduction",
+    "label": "Reproduction",
+    "value": "resume:Reproduction"
    },
    {
-    "id": "resume:Artificial Intelligence",
-    "label": "Artificial Intelligence",
-    "value": "resume:Artificial Intelligence"
+    "id": "resume:CRM",
+    "label": "CRM",
+    "value": "resume:CRM"
    },
    {
-    "id": "resume:Python",
-    "label": "Python",
-    "value": "resume:Python"
+    "id": "resume:Data Driven",
+    "label": "Data Driven",
+    "value": "resume:Data Driven"
    },
    {
-    "id": "resume:Amazon Web Services",
-    "label": "Amazon Web Services",
-    "value": "resume:Amazon Web Services"
+    "id": "resume:Product Roadmap",
+    "label": "Product Roadmap",
+    "value": "resume:Product Roadmap"
    },
    {
-    "id": "resume:Apache Spark",
-    "label": "Apache Spark",
-    "value": "resume:Apache Spark"
+    "id": "resume:SAP",
+    "label": "SAP",
+    "value": "resume:SAP"
    }
   ],
-  "manager": false,
+  "manager": true,
   "consultant": false,
   "contractor": false,
   "considerLevels": [
    [
-    3,
-    4
-   ],
-   [
     5,
     6
+   ],
+   [
+    7,
+    8
    ]
   ],
+  "minYearsExp": 10,
   "regions": [
    {
-    "id": "EMEA",
-    "label": "EMEA",
-    "value": "EMEA"
-   },
-   {
-    "id": "Nordic countries",
-    "label": "Nordic countries",
-    "value": "Nordic countries"
+    "id": "North America",
+    "label": "North America",
+    "value": "North America"
    }
   ],
   "stages": [
@@ -295,44 +287,44 @@
     "id": "1000+ employees",
     "label": "1000+ employees",
     "value": "1000+ employees"
-   }
-  ],
-  "markets": [
-   {
-    "id": "ECommerce",
-    "label": "eCommerce",
-    "value": "ECommerce"
    },
    {
-    "id": "Fintech",
-    "label": "FinTech",
-    "value": "Fintech"
+    "id": "Growth",
+    "label": "Growth",
+    "value": "Growth"
    }
   ],
-  "timeStamp": "2026-12-16T13:31:56.852000Z",
-  "title": "Lead Data Engineer \u2014 Credit",
-  "url": "https://jobs.deel.com/klarna/job-details/f383c82f-b57a-4e37-96eb-87b28e0b7680/overview",
-  "jobId": "f383c82f-b57a-4e37-96eb-87b28e0b7680",
-  "remote": false,
+  "fundingLV": "{'id': 'Growth', 'label': 'Growth', 'value': 'Growth'}",
+  "markets": [
+   {
+    "id": "Enterprise Software",
+    "label": "Enterprise Software",
+    "value": "Enterprise Software"
+   },
+   {
+    "id": "SaaS",
+    "label": "SaaS",
+    "value": "SaaS"
+   }
+  ],
+  "timeStamp": "2026-12-16T18:16:26Z",
+  "title": "Global Partner Director, Strategic Alliances",
+  "url": "https://jobs.lever.co/outreach/3359d8d6-26b6-4547-b033-bce24f32a25c",
+  "jobId": "3359d8d6-26b6-4547-b033-bce24f32a25c",
+  "remote": true,
   "hybrid": false,
-  "scores": "{'score': 1001.1908078903626, 'matchScore': 0, 'ageScore': 0.9908078903626544, 'richnessScore': 2}",
+  "scores": "{'score': 1001.192512902419, 'matchScore': 0, 'ageScore': 0.9925129024189815, 'richnessScore': 2}",
   "atsJobs": [],
   "matchingTalent": "{'count': 0, 'matches': []}",
   "jobSeniorities": [
    {
-    "id": "senior",
-    "label": "Senior",
-    "value": "senior"
-   },
-   {
-    "id": "mid",
-    "label": "Mid",
-    "value": "mid"
+    "id": "director",
+    "label": "Director/Senior Director",
+    "value": "director"
    }
   ],
   "jobSeniorityIds": [
-   "senior",
-   "mid"
+   "director"
   ],
   "isFeatured": false
  },

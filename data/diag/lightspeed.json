@@ -1,6 +1,6 @@
 {
  "board": "lightspeed",
- "run": "2026-12-17T00:22:58Z",
+ "run": "2026-12-17T06:19:20Z",
  "homepage": {
   "status": 200,
   "bytes": 21356
@@ -37,12 +37,12 @@
    "slug": "lightspeed",
    "csrf_header": "x-csrf-token",
    "status": 200,
-   "body_head": "{\"version\":{\"client\":{\"git\":\"bb48c33f98838702a8165cb7ee2a4ba444f8ec4d\",\"date\":\"2026-12-16T22:52:09.284Z\"},\"server\":{\"git\":\"bb48c33f98838702a8165cb7ee2a4ba444f8ec4d\",\"date\":\"2026-12-16T22:52:09.284Z\"}}"
+   "body_head": "{\"version\":{\"client\":{\"git\":\"639ab0d6337adba6b222eab792718e27c90ac636\",\"date\":\"2026-12-17T01:13:42.954Z\"},\"server\":{\"git\":\"639ab0d6337adba6b222eab792718e27c90ac636\",\"date\":\"2026-12-17T01:13:42.954Z\"}}"
   }
  ],
  "cookies": {
   "session": "eyJmbGFzaC\u2026",
-  "session.sig": "s6TpVmb9ow\u2026",
+  "session.sig": "oTj1YK-AI5\u2026",
   "AWSALBAPP-0": "AAAAAAAAAA\u2026",
   "AWSALBAPP-1": "_remove_",
   "AWSALBAPP-2": "_remove_",
@@ -82,37 +82,37 @@
   {
    "variant": "query.searchQuery+promote",
    "jobs": 100,
-   "kw_hit_rate": 0.01
+   "kw_hit_rate": 0.0
   },
   {
    "variant": "query.searchQuery",
    "jobs": 100,
-   "kw_hit_rate": 0.01
+   "kw_hit_rate": 0.0
   },
   {
    "variant": "query.search",
    "jobs": 100,
-   "kw_hit_rate": 0.01
+   "kw_hit_rate": 0.0
   },
   {
    "variant": "query.text",
    "jobs": 100,
-   "kw_hit_rate": 0.01
+   "kw_hit_rate": 0.0
   },
   {
    "variant": "query.q",
    "jobs": 100,
-   "kw_hit_rate": 0.01
+   "kw_hit_rate": 0.0
   },
   {
    "variant": "top.searchQuery",
    "jobs": 100,
-   "kw_hit_rate": 0.01
+   "kw_hit_rate": 0.0
   },
   {
    "variant": "query.keywords",
    "jobs": 100,
-   "kw_hit_rate": 0.01
+   "kw_hit_rate": 0.0
   }
  ],
  "response_shape": {
@@ -127,7 +127,7 @@
   ],
   "meta": {
    "size": 100,
-   "sequence": "eyJfaWQiOiAiZDJlNzE3MGFkNzQ3ODZlMTc4MjE2MWJmZThlNGYyOGIiLCAic2NvcmUiOiAxLjE1ODQ5MjgyNzk2NDEyMDV9"
+   "sequence": "eyJfaWQiOiAiYTI1MDNkZDhjOGNkNTA2ODkyNDc0MDYxYTMwNmFjNjEiLCAic2NvcmUiOiAxLjE4MjM5MDA3NjA4NjgwNTZ9"
   },
   "job_keys": [
    "applicationWindow",
@@ -155,50 +155,57 @@
  },
  "sample_job": {
   "applicationWindow": "{'status': 'accepting'}",
-  "applyUrl": "https://www.welcometothejungle.com/fr/companies/naboo/jobs/international-people-ops-fr-en-permanent-paris_paris",
-  "companyDomain": "naboo.app",
-  "companyLogos": "{'manual': {'height': 160, 'src': 'https://dzh2zima160vx.cloudfront.net/logo/9cefaac9ad28d13503843068b606a684_160_160?Expires=1861920000&Signature=YBJs6TAHmbkUGLWbKLDm5oE2JtuuRGchFTtu6ar3JqPRiIdHWSL5P",
-  "companyId": "Naboo",
-  "companySlug": "naboo",
-  "companyName": "Naboo",
-  "companyStaffCount": 236,
+  "applyUrl": "https://job-boards.greenhouse.io/grafanalabs/jobs/6296985004",
+  "companyDomain": "grafana.com",
+  "companyLogos": "{'manual': {'height': 160, 'src': 'https://dzh2zima160vx.cloudfront.net/logo/32a90dde8d44051d64fa600f3d9b65c2_320_160?Expires=1861920000&Signature=QLDDUpzbhHfSLkiSts7c3p9gH6wI54LzqzfhnFpekGZchlhjTA1t0",
+  "companyId": "Grafana Labs",
+  "companySlug": "grafana-labs",
+  "companyName": "Grafana Labs",
+  "companyStaffCount": 1974,
   "considerHosted": false,
-  "departments": [],
+  "departments": [
+   "R&D: Artificial Intelligence (AI)"
+  ],
   "jobTypes": [
    {
-    "id": "people-operations",
-    "label": "People Operations",
-    "value": "people-operations"
+    "id": "machine-learning-engineer",
+    "label": "Machine Learning Engineer",
+    "value": "machine-learning-engineer"
+   },
+   {
+    "id": "data-scientist",
+    "label": "Data Scientist",
+    "value": "data-scientist"
+   },
+   {
+    "id": "software-engineer",
+    "label": "Software Engineer",
+    "value": "software-engineer"
    }
   ],
   "jobFunctions": [
    {
-    "id": "Human Resources",
-    "label": "Human Resources",
-    "value": "Human Resources"
+    "id": "Engineering",
+    "label": "Engineering",
+    "value": "Engineering"
    }
   ],
   "locations": [
-   "Paris, Paris, FR"
+   "United States (Remote)"
   ],
   "normalizedLocations": [
    {
-    "id": "Paris Area, France",
-    "label": "Paris, France",
-    "value": "Paris Area, France"
+    "id": "United States",
+    "label": "United States",
+    "value": "United States"
    }
   ],
-  "salary": "{'period': {'label': 'Year', 'value': 'year'}, 'minValue': 42000, 'maxValue': 60000, 'currency': {'label': 'EUR', 'value': 'EUR'}, 'isOriginal': True}",
+  "salary": "{'period': {'label': 'Year', 'value': 'year'}, 'minValue': 189374, 'maxValue': 189374, 'currency': {'label': 'USD', 'value': 'USD'}, 'isOriginal': True}",
   "skills": [
    {
-    "id": "resume:SMB",
-    "label": "SMB",
-    "value": "resume:SMB"
-   },
-   {
-    "id": "resume:Payroll",
-    "label": "Payroll",
-    "value": "resume:Payroll"
+    "id": "resume:Salesforce",
+    "label": "Salesforce",
+    "value": "resume:Salesforce"
    },
    {
     "id": "resume:Artificial Intelligence",
@@ -206,71 +213,90 @@
     "value": "resume:Artificial Intelligence"
    },
    {
-    "id": "resume:Human Resources",
-    "label": "Human Resources",
-    "value": "resume:Human Resources"
+    "id": "resume:Build Automation Software",
+    "label": "Build Automation Software",
+    "value": "resume:Build Automation Software"
    },
    {
-    "id": "resume:Corporate Events",
-    "label": "Corporate Events",
-    "value": "resume:Corporate Events"
+    "id": "resume:Act-On",
+    "label": "Act-On",
+    "value": "resume:Act-On"
+   },
+   {
+    "id": "resume:Open Source Software",
+    "label": "Open Source Software",
+    "value": "resume:Open Source Software"
    }
   ],
   "requiredSkills": [
    {
-    "id": "resume:SMB",
-    "label": "SMB",
-    "value": "resume:SMB"
-   },
-   {
-    "id": "resume:Payroll",
-    "label": "Payroll",
-    "value": "resume:Payroll"
+    "id": "resume:Salesforce",
+    "label": "Salesforce",
+    "value": "resume:Salesforce"
    },
    {
     "id": "resume:Artificial Intelligence",
     "label": "Artificial Intelligence",
     "value": "resume:Artificial Intelligence"
+   },
+   {
+    "id": "resume:Build Automation Software",
+    "label": "Build Automation Software",
+    "value": "resume:Build Automation Software"
    }
   ],
   "preferredSkills": [
    {
-    "id": "resume:Human Resources",
-    "label": "Human Resources",
-    "value": "resume:Human Resources"
+    "id": "resume:Act-On",
+    "label": "Act-On",
+    "value": "resume:Act-On"
    },
    {
-    "id": "resume:Corporate Events",
-    "label": "Corporate Events",
-    "value": "resume:Corporate Events"
+    "id": "resume:Open Source Software",
+    "label": "Open Source Software",
+    "value": "resume:Open Source Software"
    },
    {
-    "id": "resume:Automation",
-    "label": "Automation",
-    "value": "resume:Automation"
+    "id": "resume:Bloomberg",
+    "label": "Bloomberg",
+    "value": "resume:Bloomberg"
+   },
+   {
+    "id": "resume:LinkedIn",
+    "label": "LinkedIn",
+    "value": "resume:LinkedIn"
+   },
+   {
+    "id": "resume:Observability",
+    "label": "Observability",
+    "value": "resume:Observability"
    }
   ],
   "manager": false,
   "consultant": false,
   "contractor": false,
-  "considerLevels": [],
+  "considerLevels": [
+   [
+    3,
+    4
+   ],
+   [
+    5,
+    6
+   ]
+  ],
   "regions": [
    {
-    "id": "Western Europe",
-    "label": "Western Europe",
-    "value": "Western Europe"
-   },
-   {
-    "id": "EMEA",
-    "label": "EMEA",
-    "value": "EMEA"
+    "id": "North America",
+    "label": "North America",
+    "value": "North America"
    }
   ],
   "stages": [
    {
-    "id": "100-1000 employees",
-    "label": "100-1000 employees",
-    "value": "100-1000 employees"
+    "id": "1000+ employees",
+    "label": "1000+ employees",
+    "value": "1000+ employees"
    },
    {
     "id": "Growth",
@@ -281,22 +307,36 @@
   "fundingLV": "{'id': 'Growth', 'label': 'Growth', 'value': 'Growth'}",
   "markets": [
    {
-    "id": "Events Services",
-    "label": "Events Services",
-    "value": "Events Services"
+    "id": "Analytics",
+    "label": "Analytics",
+    "value": "Analytics"
    }
   ],
-  "timeStamp": "2026-12-16T15:43:15Z",
-  "title": "International People Ops - FR/EN - Permanent - Paris",
-  "url": "https://www.welcometothejungle.com/fr/companies/naboo/jobs/international-people-ops-fr-en-permanent-paris_paris",
-  "jobId": "3d257a5a-3cb5-4855-8af1-74f3471a532f",
-  "remote": false,
+  "timeStamp": "2026-12-16T17:25:00Z",
+  "title": "Staff Machine Learning Engineer - AI Models, Grafana AI/ML | USA | Remote",
+  "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6296985004",
+  "jobId": "6296985004",
+  "remote": true,
   "hybrid": false,
-  "scores": "{'score': 1001.193317110419, 'matchScore': 0, 'ageScore': 0.9933171104189815, 'richnessScore': 2}",
+  "scores": "{'score': 1001.1919571829665, 'matchScore': 0, 'ageScore': 0.9919571829664352, 'richnessScore': 2}",
   "atsJobs": [],
   "matchingTalent": "{'count': 0, 'matches': []}",
-  "jobSeniorities": [],
-  "jobSeniorityIds": [],
+  "jobSeniorities": [
+   {
+    "id": "mid",
+    "label": "Mid",
+    "value": "mid"
+   },
+   {
+    "id": "senior",
+    "label": "Senior",
+    "value": "senior"
+   }
+  ],
+  "jobSeniorityIds": [
+   "mid",
+   "senior"
+  ],
   "isFeatured": false
  },
  "search_mode": {
