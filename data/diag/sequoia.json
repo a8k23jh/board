@@ -1,6 +1,6 @@
 {
  "board": "sequoia",
- "run": "2026-12-17T13:31:52Z",
+ "run": "2026-12-17T19:08:26Z",
  "homepage": {
   "status": 200,
   "bytes": 20387
@@ -42,7 +42,7 @@
  ],
  "cookies": {
   "session": "eyJmbGFzaC\u2026",
-  "session.sig": "iQ0X9qlnun\u2026",
+  "session.sig": "I53YcWf9U2\u2026",
   "AWSALBAPP-0": "AAAAAAAAAA\u2026",
   "AWSALBAPP-1": "_remove_",
   "AWSALBAPP-2": "_remove_",
@@ -127,7 +127,7 @@
   ],
   "meta": {
    "size": 100,
-   "sequence": "eyJfaWQiOiAiMTY0ZjExYjdhZTkxOTA3M2U1NjZkOTFiZmQ4MjMwYzQiLCAic2NvcmUiOiAxLjE3OTI5MzQ4MTY4OTA0MzJ9"
+   "sequence": "eyJfaWQiOiAiMzYxMzFhOTQ4MDEyZGJiODA2NjFmOGI5ZjVjMzE4MmIiLCAic2NvcmUiOiAxLjE3MTI5NTQ1MTQwMzkzNX0="
   },
   "job_keys": [
    "applicationWindow",
@@ -144,159 +144,133 @@
    "consultant",
    "contractor",
    "departments",
+   "fundingLV",
    "hybrid",
    "isFeatured",
    "jobFunctions",
    "jobId",
-   "jobSeniorities",
-   "jobSeniorityIds"
+   "jobSeniorities"
   ],
   "job_count": 100
  },
  "sample_job": {
   "applicationWindow": "{'status': 'accepting'}",
-  "applyUrl": "https://boards.greenhouse.io/spacex/jobs/8990106002?gh_jid=8990106002",
-  "companyDomain": "spacex.com",
-  "companyLogos": "{'manual': {'height': 160, 'src': 'https://dzh2zima160vx.cloudfront.net/logo/b3aad953d6aaada16b586ff8e99b987d_320_160?Expires=1861920000&Signature=VRvzgB7jl5XxHd9Li-cdFdqfcH696dj7SGmGCFY8-htTfhXQey-Jp",
-  "companyId": "SpaceX",
-  "companySlug": "spacex",
-  "companyName": "SpaceX",
-  "companyStaffCount": 20713,
+  "applyUrl": "https://job-boards.greenhouse.io/verkada/jobs/5327856007",
+  "companyDomain": "verkada.com",
+  "companyLogos": "{'manual': {'height': 160, 'src': 'https://dzh2zima160vx.cloudfront.net/logo/8fef24f24d7f5794eed4923eb25b16ff_304_160?Expires=1861920000&Signature=GrVmnkwsr5pViGdcRkXENC1~-cN3J7WMdPab~Q947Jpu8OsXzdwLQ",
+  "companyId": "Verkada",
+  "companySlug": "verkada",
+  "companyName": "Verkada",
+  "companyStaffCount": 2877,
   "considerHosted": false,
   "departments": [
-   "Starlink Field Sales"
+   "Software Engineering - Dept"
   ],
   "jobTypes": [
    {
-    "id": "field-sales",
-    "label": "Field Sales",
-    "value": "field-sales"
-   },
-   {
-    "id": "people-manager",
-    "label": "People Manager",
-    "value": "people-manager"
-   },
-   {
-    "id": "supervisor",
-    "label": "Supervisor",
-    "value": "supervisor"
+    "id": "facilities-manager",
+    "label": "Facilities Manager",
+    "value": "facilities-manager"
    }
   ],
   "jobFunctions": [
    {
-    "id": "Sales",
-    "label": "Sales",
-    "value": "Sales"
+    "id": "Supply Chain",
+    "label": "Supply Chain",
+    "value": "Supply Chain"
    }
   ],
   "locations": [
-   "Atlanta, GA"
+   "Poland"
   ],
   "normalizedLocations": [
    {
-    "id": "Atlanta, Georgia",
-    "label": "Atlanta, Georgia",
-    "value": "Atlanta, Georgia"
+    "id": "Poland",
+    "label": "Poland",
+    "value": "Poland"
    }
   ],
-  "salary": "{'period': {'label': 'Year', 'value': 'year'}, 'minValue': 160000, 'maxValue': 160000, 'currency': {'label': 'USD', 'value': 'USD'}, 'isOriginal': True}",
+  "salary": "{'period': {'label': 'Hour', 'value': 'hour'}, 'minValue': 84, 'maxValue': 105, 'currency': {'label': 'PLN', 'value': 'PLN'}, 'isOriginal': True}",
   "skills": [
    {
-    "id": "resume:Team Leadership",
-    "label": "Team Leadership",
-    "value": "resume:Team Leadership"
+    "id": "resume:Equity",
+    "label": "Equity",
+    "value": "resume:Equity"
    },
    {
-    "id": "resume:Follow through",
-    "label": "Follow through",
-    "value": "resume:Follow through"
+    "id": "resume:AV",
+    "label": "AV",
+    "value": "resume:AV"
    },
    {
-    "id": "resume:Marketing",
-    "label": "Marketing",
-    "value": "resume:Marketing"
+    "id": "resume:Soldering",
+    "label": "Soldering",
+    "value": "resume:Soldering"
    },
    {
-    "id": "resume:Direct Sales",
-    "label": "Direct Sales",
-    "value": "resume:Direct Sales"
+    "id": "resume:Communication Networks",
+    "label": "Communication Networks",
+    "value": "resume:Communication Networks"
    },
    {
-    "id": "resume:Driving Results",
-    "label": "Driving Results",
-    "value": "resume:Driving Results"
+    "id": "resume:Privacy",
+    "label": "Privacy",
+    "value": "resume:Privacy"
    }
   ],
   "requiredSkills": [
    {
-    "id": "resume:Team Leadership",
-    "label": "Team Leadership",
-    "value": "resume:Team Leadership"
+    "id": "resume:Equity",
+    "label": "Equity",
+    "value": "resume:Equity"
    },
    {
-    "id": "resume:Follow through",
-    "label": "Follow through",
-    "value": "resume:Follow through"
+    "id": "resume:AV",
+    "label": "AV",
+    "value": "resume:AV"
    },
    {
-    "id": "resume:Marketing",
-    "label": "Marketing",
-    "value": "resume:Marketing"
+    "id": "resume:Soldering",
+    "label": "Soldering",
+    "value": "resume:Soldering"
    }
   ],
   "preferredSkills": [
    {
-    "id": "resume:Direct Sales",
-    "label": "Direct Sales",
-    "value": "resume:Direct Sales"
+    "id": "resume:Communication Networks",
+    "label": "Communication Networks",
+    "value": "resume:Communication Networks"
    },
    {
-    "id": "resume:Driving Results",
-    "label": "Driving Results",
-    "value": "resume:Driving Results"
+    "id": "resume:Privacy",
+    "label": "Privacy",
+    "value": "resume:Privacy"
    },
    {
-    "id": "resume:Field Sales",
-    "label": "Field Sales",
-    "value": "resume:Field Sales"
+    "id": "resume:English",
+    "label": "English",
+    "value": "resume:English"
    },
    {
-    "id": "resume:Performance Management",
-    "label": "Performance Management",
-    "value": "resume:Performance Management"
+    "id": "resume:Assembly",
+    "label": "Assembly",
+    "value": "resume:Assembly"
    },
    {
-    "id": "resume:Service",
-    "label": "Service",
-    "value": "resume:Service"
+    "id": "resume:Power Supplies",
+    "label": "Power Supplies",
+    "value": "resume:Power Supplies"
    }
   ],
-  "manager": true,
+  "manager": false,
   "consultant": false,
   "contractor": false,
-  "considerLevels": [
-   [
-    3,
-    4
-   ]
-  ],
-  "minYearsExp": 4,
+  "considerLevels": [],
   "regions": [
    {
-    "id": "Deep South",
-    "label": "Deep South",
-    "value": "Deep South"
-   },
-   {
-    "id": "South Atlantic",
-    "label": "South Atlantic",
-    "value": "South Atlantic"
-   },
-   {
-    "id": "North America",
-    "label": "North America",
-    "value": "North America"
+    "id": "EMEA",
+    "label": "EMEA",
+    "value": "EMEA"
    }
   ],
   "stages": [
@@ -304,27 +278,33 @@
     "id": "1000+ employees",
     "label": "1000+ employees",
     "value": "1000+ employees"
-   }
-  ],
-  "markets": [
-   {
-    "id": "Aviation & Aerospace",
-    "label": "Aviation & Aerospace",
-    "value": "Aviation & Aerospace"
    },
    {
-    "id": "Transportation",
-    "label": "Transportation",
-    "value": "Transportation"
+    "id": "Growth",
+    "label": "Growth",
+    "value": "Growth"
    }
   ],
-  "timeStamp": "2026-12-17T01:28:00Z",
-  "title": "Supervisor, Field Sales (Starlink) - East",
-  "url": "https://boards.greenhouse.io/spacex/jobs/8990106002?gh_jid=8990106002",
-  "jobId": "8990106002",
+  "fundingLV": "{'id': 'Growth', 'label': 'Growth', 'value': 'Growth'}",
+  "markets": [
+   {
+    "id": "Consumer Electronics",
+    "label": "Consumer Electronics",
+    "value": "Consumer Electronics"
+   },
+   {
+    "id": "Hardware",
+    "label": "Hardware",
+    "value": "Hardware"
+   }
+  ],
+  "timeStamp": "2026-12-17T03:55:44Z",
+  "title": "Workplace AV Technician",
+  "url": "https://job-boards.greenhouse.io/verkada/jobs/5327856007",
+  "jobId": "5327856007",
   "remote": false,
   "hybrid": false,
-  "scores": "{'score': 1001.1865789448581, 'matchScore': 0, 'ageScore': 0.9865789448580247, 'richnessScore': 2}",
+  "scores": "{'score': 1001.1811304062311, 'matchScore': 0, 'ageScore': 0.9811304062310957, 'richnessScore': 2}",
   "atsJobs": [],
   "matchingTalent": "{'count': 0, 'matches': []}",
   "jobSeniorities": [

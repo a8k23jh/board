@@ -1,6 +1,6 @@
 {
  "board": "kleiner",
- "run": "2026-12-17T13:31:52Z",
+ "run": "2026-12-17T19:08:26Z",
  "homepage": {
   "status": 200,
   "bytes": 19530
@@ -42,7 +42,7 @@
  ],
  "cookies": {
   "session": "eyJmbGFzaC\u2026",
-  "session.sig": "z2xhBrK8hQ\u2026",
+  "session.sig": "1zTrWSdrv-\u2026",
   "AWSALBAPP-0": "AAAAAAAAAA\u2026",
   "AWSALBAPP-1": "_remove_",
   "AWSALBAPP-2": "_remove_",
@@ -127,7 +127,7 @@
   ],
   "meta": {
    "size": 100,
-   "sequence": "eyJfaWQiOiAiNDc2ZmJkYmNjNzUyNDk5ZDM5ZTU2MTg4MjkzZTFhNGYiLCAic2NvcmUiOiAxLjA5Njg2MTg5NDI0MjY2OTh9"
+   "sequence": "eyJfaWQiOiAiZWI1MWIxZTRmOGJlNGJlMzZhZDFjM2ZjNDRiZWRjNWIiLCAic2NvcmUiOiAxLjA4OTMxNjI2Mzc1MTkyOX0="
   },
   "job_keys": [
    "applicationWindow",
@@ -155,68 +155,96 @@
  },
  "sample_job": {
   "applicationWindow": "{'status': 'accepting'}",
-  "applyUrl": "https://jobs.ashbyhq.com/Profound/81415960-5ced-447f-b67a-30567499cb21?utm_source=jobs.kleinerperkins.com",
-  "companyDomain": "tryprofound.com",
-  "companyLogos": "{'manual': {'height': 160, 'src': 'https://dzh2zima160vx.cloudfront.net/logo/33487e38ebb29de8ac14cd315f3b5c58_288_160?Expires=1861920000&Signature=sBaMq6vI2GQDh3boOSvpiLXlWqupvOR6j5uJ3JayXLIOYxEYE~IVE",
-  "companyId": "Profound",
-  "companySlug": "profound",
-  "companyName": "Profound",
-  "companyStaffCount": 451,
+  "applyUrl": "https://jobs.ashbyhq.com/Wisdom-AI/dd796111-fc42-4a10-92fc-464181730f29?utm_source=jobs.kleinerperkins.com",
+  "companyDomain": "wisdom.ai",
+  "companyLogos": "{'manual': {'height': 160, 'src': 'https://dzh2zima160vx.cloudfront.net/logo/ff5dd70aa2fd27353191ebf48a3f9e83_288_160?Expires=1861920000&Signature=UBSM3go5AzXIlnhrkPfTvZJK~Ng9ChU7k2uvK3WIxuHz72SZ-pLaX",
+  "companyId": "WisdomAI",
+  "companySlug": "wisdomai",
+  "companyName": "WisdomAI",
+  "companyStaffCount": 124,
   "considerHosted": false,
   "departments": [
-   "Sales"
+   "Product"
   ],
   "jobTypes": [
    {
-    "id": "lead",
-    "label": "Lead",
-    "value": "lead"
+    "id": "technical-product-manager",
+    "label": "Technical Product Manager",
+    "value": "technical-product-manager"
    }
   ],
-  "jobFunctions": [],
+  "jobFunctions": [
+   {
+    "id": "Product Management",
+    "label": "Product Management",
+    "value": "Product Management"
+   }
+  ],
   "locations": [
-   "New York, New York, United States"
+   "San Mateo, California, United States"
   ],
   "normalizedLocations": [
    {
-    "id": "New York, New York",
-    "label": "New York, New York",
-    "value": "New York, New York"
+    "id": "San Mateo, California",
+    "label": "San Mateo, California",
+    "value": "San Mateo, California"
    }
   ],
-  "salary": "{'period': {'label': 'Year', 'value': 'year'}, 'minValue': 180000, 'maxValue': 220000, 'currency': {'label': 'USD', 'value': 'USD'}, 'isOriginal': True}",
+  "salary": "{'period': {'label': 'Year', 'value': 'year'}, 'minValue': 240000, 'maxValue': 240000, 'currency': {'label': 'USD', 'value': 'USD'}, 'isOriginal': True}",
   "skills": [
+   {
+    "id": "resume:Packaging",
+    "label": "Packaging",
+    "value": "resume:Packaging"
+   },
    {
     "id": "resume:Artificial Intelligence",
     "label": "Artificial Intelligence",
     "value": "resume:Artificial Intelligence"
    },
    {
-    "id": "resume:SaaS",
-    "label": "Software as a Service",
-    "value": "resume:SaaS"
+    "id": "resume:Analytics",
+    "label": "Analytics",
+    "value": "resume:Analytics"
    },
    {
-    "id": "resume:Figma",
-    "label": "Figma",
-    "value": "resume:Figma"
+    "id": "resume:Early Stage",
+    "label": "Early-Stage",
+    "value": "resume:Early Stage"
    },
    {
-    "id": "resume:Legal Writing",
-    "label": "Legal Writing",
-    "value": "resume:Legal Writing"
-   },
-   {
-    "id": "resume:Newsletters",
-    "label": "Newsletters",
-    "value": "resume:Newsletters"
+    "id": "resume:Infrastructure",
+    "label": "Infrastructure",
+    "value": "resume:Infrastructure"
    }
   ],
   "requiredSkills": [
    {
+    "id": "resume:Packaging",
+    "label": "Packaging",
+    "value": "resume:Packaging"
+   },
+   {
     "id": "resume:Artificial Intelligence",
     "label": "Artificial Intelligence",
     "value": "resume:Artificial Intelligence"
+   },
+   {
+    "id": "resume:Analytics",
+    "label": "Analytics",
+    "value": "resume:Analytics"
+   }
+  ],
+  "preferredSkills": [
+   {
+    "id": "resume:Early Stage",
+    "label": "Early-Stage",
+    "value": "resume:Early Stage"
+   },
+   {
+    "id": "resume:Infrastructure",
+    "label": "Infrastructure",
+    "value": "resume:Infrastructure"
    },
    {
     "id": "resume:SaaS",
@@ -224,36 +252,14 @@
     "value": "resume:SaaS"
    },
    {
-    "id": "resume:Figma",
-    "label": "Figma",
-    "value": "resume:Figma"
-   }
-  ],
-  "preferredSkills": [
-   {
-    "id": "resume:Legal Writing",
-    "label": "Legal Writing",
-    "value": "resume:Legal Writing"
+    "id": "resume:Orchestration",
+    "label": "Orchestration",
+    "value": "resume:Orchestration"
    },
    {
-    "id": "resume:Newsletters",
-    "label": "Newsletters",
-    "value": "resume:Newsletters"
-   },
-   {
-    "id": "resume:Marketing",
-    "label": "Marketing",
-    "value": "resume:Marketing"
-   },
-   {
-    "id": "resume:B2B",
-    "label": "B2B",
-    "value": "resume:B2B"
-   },
-   {
-    "id": "resume:MongoDB",
-    "label": "MongoDB",
-    "value": "resume:MongoDB"
+    "id": "resume:Financial Services",
+    "label": "Financial Services",
+    "value": "resume:Financial Services"
    }
   ],
   "manager": false,
@@ -263,33 +269,25 @@
    [
     3,
     4
-   ],
-   [
-    5,
-    6
    ]
   ],
-  "minYearsExp": 6,
+  "minYearsExp": 4,
+  "maxYearsExp": 6,
   "regions": [
    {
-    "id": "East Coast",
-    "label": "East Coast",
-    "value": "East Coast"
-   },
-   {
-    "id": "Northeast",
-    "label": "Northeast",
-    "value": "Northeast"
-   },
-   {
-    "id": "Mid Atlantic",
-    "label": "Mid Atlantic",
-    "value": "Mid Atlantic"
+    "id": "Pacific States",
+    "label": "Pacific States",
+    "value": "Pacific States"
    },
    {
     "id": "North America",
     "label": "North America",
     "value": "North America"
+   },
+   {
+    "id": "West Coast",
+    "label": "West Coast",
+    "value": "West Coast"
    }
   ],
   "stages": [
@@ -312,11 +310,6 @@
     "value": "AI"
    },
    {
-    "id": "Data & Analytics",
-    "label": "Data & Analytics",
-    "value": "Data & Analytics"
-   },
-   {
     "id": "Enterprise Software",
     "label": "Enterprise Software",
     "value": "Enterprise Software"
@@ -328,12 +321,12 @@
    }
   ],
   "timeStamp": "2026-12-17T00:00:00Z",
-  "title": "Lead, Learning Design and Readiness",
-  "url": "https://jobs.ashbyhq.com/Profound/81415960-5ced-447f-b67a-30567499cb21",
-  "jobId": "81415960-5ced-447f-b67a-30567499cb21",
+  "title": "Technical Product Manager, Platform",
+  "url": "https://jobs.ashbyhq.com/Wisdom-AI/dd796111-fc42-4a10-92fc-464181730f29",
+  "jobId": "dd796111-fc42-4a10-92fc-464181730f29",
   "remote": false,
   "hybrid": false,
-  "scores": "{'score': 1001.1844607435629, 'matchScore': 0, 'ageScore': 0.9844607435628858, 'richnessScore': 2}",
+  "scores": "{'score': 1001.1761987761516, 'matchScore': 0, 'ageScore': 0.9761987761516204, 'richnessScore': 2}",
   "atsJobs": [],
   "matchingTalent": "{'count': 0, 'matches': []}",
   "jobSeniorities": [
@@ -341,16 +334,10 @@
     "id": "mid",
     "label": "Mid",
     "value": "mid"
-   },
-   {
-    "id": "senior",
-    "label": "Senior",
-    "value": "senior"
    }
   ],
   "jobSeniorityIds": [
-   "mid",
-   "senior"
+   "mid"
   ],
   "isFeatured": false
  },
