@@ -1,5 +1,319 @@
 {
  "board": "felicis",
- "run": "2026-12-17T22:54:47Z",
- "first_attempt_error": "HTTPSConnectionPool(host='jobs.felicis.com', port=443): Max retries exceeded with url: /jobs (Caused by ProtocolError('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer')))"
+ "run": "2026-12-18T02:30:45Z",
+ "first_attempt_error": "HTTPSConnectionPool(host='jobs.felicis.com', port=443): Max retries exceeded with url: /jobs (Caused by ProtocolError('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer')))",
+ "homepage": {
+  "status": 200,
+  "bytes": 25408
+ },
+ "slugs_tried": [
+  "felicis",
+  "felicis-ventures"
+ ],
+ "attempts": [
+  {
+   "endpoint": "https://jobs.felicis.com/api-boards/search-jobs",
+   "slug": "felicis",
+   "csrf_header": null,
+   "status": 412,
+   "body_head": "{\"error\":\"INVALID_CSRF\"}"
+  },
+  {
+   "endpoint": "https://jobs.felicis.com/api-boards/search-jobs",
+   "slug": "felicis-ventures",
+   "csrf_header": null,
+   "status": 412,
+   "body_head": "{\"error\":\"INVALID_CSRF\"}"
+  },
+  {
+   "endpoint": "https://jobs.felicis.com/api-boards/search-jobs",
+   "slug": "felicis",
+   "csrf_header": "x-csrf-token",
+   "status": 200,
+   "body_head": "{\"version\":{\"client\":{\"git\":\"0031b4963a53db33d12aa06fc3524debfd203616\",\"date\":\"2026-12-17T19:31:19.451Z\"},\"server\":{\"git\":\"0031b4963a53db33d12aa06fc3524debfd203616\",\"date\":\"2026-12-17T19:31:19.451Z\"}}"
+  }
+ ],
+ "cookies": {
+  "session": "eyJmbGFzaC\u2026",
+  "session.sig": "W3Cp1l6Y1o\u2026",
+  "AWSALBAPP-0": "AAAAAAAAAA\u2026",
+  "AWSALBAPP-1": "_remove_",
+  "AWSALBAPP-2": "_remove_",
+  "AWSALBAPP-3": "_remove_"
+ },
+ "token_endpoints": [
+  {
+   "path": "/api-boards/csrf",
+   "status": 200,
+   "head": "<!DOCTYPE html>\n<html class=\"no-js\" lang=\"\">\n    <head>\n        <meta charset=\"utf-8\" />\n        <meta http-equiv=\"x-ua-"
+  },
+  {
+   "path": "/api-boards/csrf-token",
+   "status": 200,
+   "head": "<!DOCTYPE html>\n<html class=\"no-js\" lang=\"\">\n    <head>\n        <meta charset=\"utf-8\" />\n        <meta http-equiv=\"x-ua-"
+  },
+  {
+   "path": "/csrf",
+   "status": 200,
+   "head": "<!DOCTYPE html>\n<html class=\"no-js\" lang=\"\">\n    <head>\n        <meta charset=\"utf-8\" />\n        <meta http-equiv=\"x-ua-"
+  }
+ ],
+ "csrf_candidates": [
+  {
+   "src": "html",
+   "len": 36
+  }
+ ],
+ "working": {
+  "endpoint": "https://jobs.felicis.com/api-boards/search-jobs",
+  "slug": "felicis",
+  "csrf_header": [
+   "x-csrf-token"
+  ]
+ },
+ "search_probe": [
+  {
+   "variant": "query.searchQuery+promote",
+   "jobs": 100,
+   "kw_hit_rate": 0.0
+  },
+  {
+   "variant": "query.searchQuery",
+   "jobs": 100,
+   "kw_hit_rate": 0.0
+  },
+  {
+   "variant": "query.search",
+   "jobs": 100,
+   "kw_hit_rate": 0.0
+  },
+  {
+   "variant": "query.text",
+   "jobs": 100,
+   "kw_hit_rate": 0.0
+  },
+  {
+   "variant": "query.q",
+   "jobs": 100,
+   "kw_hit_rate": 0.0
+  },
+  {
+   "variant": "top.searchQuery",
+   "jobs": 100,
+   "kw_hit_rate": 0.0
+  },
+  {
+   "variant": "query.keywords",
+   "jobs": 100,
+   "kw_hit_rate": 0.0
+  }
+ ],
+ "response_shape": {
+  "keys": [
+   "availableFilters",
+   "debug",
+   "errors",
+   "jobs",
+   "meta",
+   "total",
+   "version"
+  ],
+  "meta": {
+   "size": 100,
+   "sequence": "eyJfaWQiOiAiNzVkYzg0M2M0OTI2MzA3M2VlMTJlMmY0Y2JlY2M0ZGIiLCAic2NvcmUiOiAxLjA2NzY3Mzk2ODU2MDE4NTN9"
+  },
+  "job_keys": [
+   "applicationWindow",
+   "applyUrl",
+   "atsJobs",
+   "companyDomain",
+   "companyId",
+   "companyLogos",
+   "companyName",
+   "companySlug",
+   "companyStaffCount",
+   "considerHosted",
+   "considerLevels",
+   "consultant",
+   "contractor",
+   "departments",
+   "fundingLV",
+   "hybrid",
+   "isFeatured",
+   "jobFunctions",
+   "jobId",
+   "jobSeniorities"
+  ],
+  "job_count": 100
+ },
+ "sample_job": {
+  "applicationWindow": "{'status': 'accepting'}",
+  "applyUrl": "https://job-boards.greenhouse.io/gusto/jobs/8193619",
+  "companyDomain": "gusto.com",
+  "companyLogos": "{'manual': {'height': 160, 'src': 'https://dzh2zima160vx.cloudfront.net/logo/19a422e68b3e25e5c86870a9db150998_144_160?Expires=1861920000&Signature=CN-UUjGowYONjxHqRtVNezWXCZFUjW~rtftm9Cpvq935lA9FO8r1h",
+  "companyId": "Gusto ZenPayroll",
+  "companySlug": "gusto-zenpayroll",
+  "companyName": "Gusto",
+  "companyStaffCount": 7887,
+  "considerHosted": false,
+  "departments": [
+   "Security"
+  ],
+  "jobTypes": [
+   {
+    "id": "platform-engineer",
+    "label": "Platform Engineer",
+    "value": "platform-engineer"
+   }
+  ],
+  "jobFunctions": [
+   {
+    "id": "Engineering",
+    "label": "Engineering",
+    "value": "Engineering"
+   }
+  ],
+  "locations": [
+   "Denver, CO - Hybrid"
+  ],
+  "normalizedLocations": [
+   {
+    "id": "Denver, Colorado",
+    "label": "Denver, Colorado",
+    "value": "Denver, Colorado"
+   }
+  ],
+  "salary": "{'period': {'label': 'Year', 'value': 'year'}, 'minValue': 144500, 'maxValue': 182750, 'currency': {'label': 'USD', 'value': 'USD'}, 'isOriginal': True}",
+  "skills": [
+   {
+    "id": "resume:JAMF",
+    "label": "JAMF",
+    "value": "resume:JAMF"
+   },
+   {
+    "id": "resume:OOP",
+    "label": "OOP",
+    "value": "resume:OOP"
+   },
+   {
+    "id": "resume:Configuration Management",
+    "label": "Configuration Management",
+    "value": "resume:Configuration Management"
+   },
+   {
+    "id": "resume:Systems Engineering",
+    "label": "Systems Engineering",
+    "value": "resume:Systems Engineering"
+   },
+   {
+    "id": "resume:Technical Writing",
+    "label": "Technical Writing",
+    "value": "resume:Technical Writing"
+   }
+  ],
+  "requiredSkills": [
+   {
+    "id": "resume:JAMF",
+    "label": "JAMF",
+    "value": "resume:JAMF"
+   },
+   {
+    "id": "resume:OOP",
+    "label": "OOP",
+    "value": "resume:OOP"
+   },
+   {
+    "id": "resume:Configuration Management",
+    "label": "Configuration Management",
+    "value": "resume:Configuration Management"
+   }
+  ],
+  "preferredSkills": [
+   {
+    "id": "resume:Systems Engineering",
+    "label": "Systems Engineering",
+    "value": "resume:Systems Engineering"
+   },
+   {
+    "id": "resume:Technical Writing",
+    "label": "Technical Writing",
+    "value": "resume:Technical Writing"
+   },
+   {
+    "id": "resume:CloudFormation",
+    "label": "CloudFormation",
+    "value": "resume:CloudFormation"
+   },
+   {
+    "id": "resume:Automation",
+    "label": "Automation",
+    "value": "resume:Automation"
+   },
+   {
+    "id": "resume:Objective-C",
+    "label": "Objective-C",
+    "value": "resume:Objective-C"
+   }
+  ],
+  "manager": false,
+  "consultant": false,
+  "contractor": false,
+  "considerLevels": [],
+  "regions": [
+   {
+    "id": "North America",
+    "label": "North America",
+    "value": "North America"
+   }
+  ],
+  "stages": [
+   {
+    "id": "1000+ employees",
+    "label": "1000+ employees",
+    "value": "1000+ employees"
+   },
+   {
+    "id": "Growth",
+    "label": "Growth",
+    "value": "Growth"
+   }
+  ],
+  "fundingLV": "{'id': 'Growth', 'label': 'Growth', 'value': 'Growth'}",
+  "markets": [
+   {
+    "id": "Fintech",
+    "label": "FinTech",
+    "value": "Fintech"
+   },
+   {
+    "id": "HR and Recruiting",
+    "label": "HR and Recruiting",
+    "value": "HR and Recruiting"
+   }
+  ],
+  "timeStamp": "2026-12-17T16:52:03Z",
+  "title": "Client Platform Engineer",
+  "url": "https://job-boards.greenhouse.io/gusto/jobs/8193619",
+  "jobId": "8193619",
+  "remote": false,
+  "hybrid": true,
+  "scores": "{'score': 1001.1911283729418, 'matchScore': 0, 'ageScore': 0.9911283729417438, 'richnessScore': 2}",
+  "atsJobs": [],
+  "matchingTalent": "{'count': 0, 'matches': []}",
+  "jobSeniorities": [
+   {
+    "id": "mid",
+    "label": "Mid",
+    "value": "mid"
+   }
+  ],
+  "jobSeniorityIds": [
+   "mid"
+  ],
+  "isFeatured": false
+ },
+ "search_mode": {
+  "variant": "cursor:meta.sequence"
+ },
+ "succeeded_on_retry": true
 }

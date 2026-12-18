@@ -1,6 +1,6 @@
 {
  "board": "sequoia",
- "run": "2026-12-17T22:54:47Z",
+ "run": "2026-12-18T02:30:45Z",
  "homepage": {
   "status": 200,
   "bytes": 20389
@@ -42,7 +42,7 @@
  ],
  "cookies": {
   "session": "eyJmbGFzaC\u2026",
-  "session.sig": "6QNeeRXrV4\u2026",
+  "session.sig": "Gx_Ofw5Ywc\u2026",
   "AWSALBAPP-0": "AAAAAAAAAA\u2026",
   "AWSALBAPP-1": "_remove_",
   "AWSALBAPP-2": "_remove_",
@@ -127,7 +127,7 @@
   ],
   "meta": {
    "size": 100,
-   "sequence": "eyJfaWQiOiAiYWE3Mjc0NzA0ZWRhN2RhZDcwMWNlMjZmYWJhNTM2YzgiLCAic2NvcmUiOiAxLjE2NzA3NDQ4MzAxOTY3Nn0="
+   "sequence": "eyJfaWQiOiAiNmU0M2Q3ZDRiNGMxYjYyYmEzZGE4MjA4YWUxNzAxNjciLCAic2NvcmUiOiAxLjE2NDI5MjA1OTEyMTE0Mn0="
   },
   "job_keys": [
    "applicationWindow",
@@ -144,133 +144,158 @@
    "consultant",
    "contractor",
    "departments",
-   "fundingLV",
    "hybrid",
    "isFeatured",
    "jobFunctions",
    "jobId",
-   "jobSeniorities"
+   "jobSeniorities",
+   "jobSeniorityIds"
   ],
   "job_count": 100
  },
  "sample_job": {
   "applicationWindow": "{'status': 'accepting'}",
-  "applyUrl": "https://job-boards.greenhouse.io/verkada/jobs/5327856007",
-  "companyDomain": "verkada.com",
-  "companyLogos": "{'manual': {'height': 160, 'src': 'https://dzh2zima160vx.cloudfront.net/logo/8fef24f24d7f5794eed4923eb25b16ff_304_160?Expires=1861920000&Signature=GrVmnkwsr5pViGdcRkXENC1~-cN3J7WMdPab~Q947Jpu8OsXzdwLQ",
-  "companyId": "Verkada",
-  "companySlug": "verkada",
-  "companyName": "Verkada",
-  "companyStaffCount": 2877,
+  "applyUrl": "https://boards.greenhouse.io/spacex/jobs/8991756002?gh_jid=8991756002",
+  "companyDomain": "spacex.com",
+  "companyLogos": "{'manual': {'height': 160, 'src': 'https://dzh2zima160vx.cloudfront.net/logo/b3aad953d6aaada16b586ff8e99b987d_320_160?Expires=1861920000&Signature=VRvzgB7jl5XxHd9Li-cdFdqfcH696dj7SGmGCFY8-htTfhXQey-Jp",
+  "companyId": "SpaceX",
+  "companySlug": "spacex",
+  "companyName": "SpaceX",
+  "companyStaffCount": 20713,
   "considerHosted": false,
   "departments": [
-   "Software Engineering - Dept"
+   "Falcon and Dragon Avionics & Software Engineering"
   ],
   "jobTypes": [
    {
-    "id": "facilities-manager",
-    "label": "Facilities Manager",
-    "value": "facilities-manager"
+    "id": "mechanical-engineer",
+    "label": "Mechanical Engineer",
+    "value": "mechanical-engineer"
+   },
+   {
+    "id": "hardware-engineer",
+    "label": "Hardware Engineer",
+    "value": "hardware-engineer"
    }
   ],
   "jobFunctions": [
    {
-    "id": "Supply Chain",
-    "label": "Supply Chain",
-    "value": "Supply Chain"
+    "id": "Engineering",
+    "label": "Engineering",
+    "value": "Engineering"
    }
   ],
   "locations": [
-   "Poland"
+   "Hawthorne, CA"
   ],
   "normalizedLocations": [
    {
-    "id": "Poland",
-    "label": "Poland",
-    "value": "Poland"
+    "id": "California",
+    "label": "California",
+    "value": "California"
    }
   ],
-  "salary": "{'period': {'label': 'Hour', 'value': 'hour'}, 'minValue': 84, 'maxValue': 105, 'currency': {'label': 'PLN', 'value': 'PLN'}, 'isOriginal': True}",
+  "salary": "{'period': {'label': 'Year', 'value': 'year'}, 'minValue': 165000, 'maxValue': 230000, 'currency': {'label': 'USD', 'value': 'USD'}, 'isOriginal': True}",
   "skills": [
    {
-    "id": "resume:AV",
-    "label": "AV",
-    "value": "resume:AV"
+    "id": "resume:Ethernet",
+    "label": "Ethernet",
+    "value": "resume:Ethernet"
    },
    {
-    "id": "resume:Privacy",
-    "label": "Privacy",
-    "value": "resume:Privacy"
+    "id": "resume:Electrical Design",
+    "label": "Electrical Design",
+    "value": "resume:Electrical Design"
    },
    {
-    "id": "resume:English",
-    "label": "English",
-    "value": "resume:English"
+    "id": "resume:PCB design",
+    "label": "PCB design",
+    "value": "resume:PCB design"
    },
    {
-    "id": "resume:Equity",
-    "label": "Equity",
-    "value": "resume:Equity"
+    "id": "resume:Eagle",
+    "label": "Eagle",
+    "value": "resume:Eagle"
    },
    {
-    "id": "resume:Communication Networks",
-    "label": "Communication Networks",
-    "value": "resume:Communication Networks"
+    "id": "resume:KiCad",
+    "label": "KiCad",
+    "value": "resume:KiCad"
    }
   ],
   "requiredSkills": [
    {
-    "id": "resume:AV",
-    "label": "AV",
-    "value": "resume:AV"
+    "id": "resume:Ethernet",
+    "label": "Ethernet",
+    "value": "resume:Ethernet"
    },
    {
-    "id": "resume:Privacy",
-    "label": "Privacy",
-    "value": "resume:Privacy"
+    "id": "resume:Electrical Design",
+    "label": "Electrical Design",
+    "value": "resume:Electrical Design"
    },
    {
-    "id": "resume:English",
-    "label": "English",
-    "value": "resume:English"
+    "id": "resume:PCB design",
+    "label": "PCB design",
+    "value": "resume:PCB design"
    }
   ],
   "preferredSkills": [
    {
-    "id": "resume:Equity",
-    "label": "Equity",
-    "value": "resume:Equity"
+    "id": "resume:Eagle",
+    "label": "Eagle",
+    "value": "resume:Eagle"
    },
    {
-    "id": "resume:Communication Networks",
-    "label": "Communication Networks",
-    "value": "resume:Communication Networks"
+    "id": "resume:KiCad",
+    "label": "KiCad",
+    "value": "resume:KiCad"
    },
    {
-    "id": "resume:Soldering",
-    "label": "Soldering",
-    "value": "resume:Soldering"
+    "id": "resume:SPI",
+    "label": "SPI",
+    "value": "resume:SPI"
+   },
+   {
+    "id": "resume:Microcontrollers",
+    "label": "Microcontrollers",
+    "value": "resume:Microcontrollers"
    },
    {
     "id": "resume:Power Supplies",
     "label": "Power Supplies",
     "value": "resume:Power Supplies"
-   },
-   {
-    "id": "resume:Assembly",
-    "label": "Assembly",
-    "value": "resume:Assembly"
    }
   ],
   "manager": false,
   "consultant": false,
   "contractor": false,
-  "considerLevels": [],
+  "considerLevels": [
+   [
+    3,
+    4
+   ],
+   [
+    5,
+    6
+   ]
+  ],
+  "minYearsExp": 5,
   "regions": [
    {
-    "id": "EMEA",
-    "label": "EMEA",
-    "value": "EMEA"
+    "id": "North America",
+    "label": "North America",
+    "value": "North America"
+   },
+   {
+    "id": "West Coast",
+    "label": "West Coast",
+    "value": "West Coast"
+   },
+   {
+    "id": "Pacific States",
+    "label": "Pacific States",
+    "value": "Pacific States"
    }
   ],
   "stages": [
@@ -278,44 +303,38 @@
     "id": "1000+ employees",
     "label": "1000+ employees",
     "value": "1000+ employees"
-   },
-   {
-    "id": "Growth",
-    "label": "Growth",
-    "value": "Growth"
    }
   ],
-  "fundingLV": "{'id': 'Growth', 'label': 'Growth', 'value': 'Growth'}",
   "markets": [
    {
-    "id": "Consumer Electronics",
-    "label": "Consumer Electronics",
-    "value": "Consumer Electronics"
+    "id": "Aviation & Aerospace",
+    "label": "Aviation & Aerospace",
+    "value": "Aviation & Aerospace"
    },
    {
-    "id": "Hardware",
-    "label": "Hardware",
-    "value": "Hardware"
+    "id": "Transportation",
+    "label": "Transportation",
+    "value": "Transportation"
    }
   ],
-  "timeStamp": "2026-12-17T03:55:44Z",
-  "title": "Workplace AV Technician",
-  "url": "https://job-boards.greenhouse.io/verkada/jobs/5327856007",
-  "jobId": "5327856007",
+  "timeStamp": "2026-12-17T17:07:04Z",
+  "title": "Sr. Electrical Design Engineer (Avionics)",
+  "url": "https://boards.greenhouse.io/spacex/jobs/8991756002?gh_jid=8991756002",
+  "jobId": "8991756002",
   "remote": false,
   "hybrid": false,
-  "scores": "{'score': 1001.1764202294545, 'matchScore': 0, 'ageScore': 0.9764202294544753, 'richnessScore': 2}",
+  "scores": "{'score': 1001.1916068577905, 'matchScore': 0, 'ageScore': 0.9916068577905093, 'richnessScore': 2}",
   "atsJobs": [],
   "matchingTalent": "{'count': 0, 'matches': []}",
   "jobSeniorities": [
    {
-    "id": "mid",
-    "label": "Mid",
-    "value": "mid"
+    "id": "senior",
+    "label": "Senior",
+    "value": "senior"
    }
   ],
   "jobSeniorityIds": [
-   "mid"
+   "senior"
   ],
   "isFeatured": false
  },
