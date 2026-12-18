@@ -1,6 +1,6 @@
 {
  "board": "felicis",
- "run": "2026-12-18T09:52:04Z",
+ "run": "2026-12-18T16:23:04Z",
  "homepage": {
   "status": 200,
   "bytes": 25408
@@ -34,7 +34,7 @@
  ],
  "cookies": {
   "session": "eyJmbGFzaC\u2026",
-  "session.sig": "VbL4bVpuSE\u2026",
+  "session.sig": "X1QlVXUGA2\u2026",
   "AWSALBAPP-0": "AAAAAAAAAA\u2026",
   "AWSALBAPP-1": "_remove_",
   "AWSALBAPP-2": "_remove_",
@@ -119,7 +119,7 @@
   ],
   "meta": {
    "size": 100,
-   "sequence": "eyJfaWQiOiAiMTVjNmQzZDU5NWQ0N2JhMWYyZDJhOTc1MTUzZjQ2NzQiLCAic2NvcmUiOiAxLjA4NzYwMDg4MDc5MDg5NX0="
+   "sequence": "eyJfaWQiOiAiYTNiYzAwN2Q0OGY2YWNiYTY3MTJkOWQzYzA3MTgyYjYiLCAic2NvcmUiOiAxLjA3OTU0MDEyOTMzNDg3NjV9"
   },
   "job_keys": [
    "applicationWindow",
@@ -147,7 +147,7 @@
  },
  "sample_job": {
   "applicationWindow": "{'status': 'accepting'}",
-  "applyUrl": "https://jobs.ashbyhq.com/Crusoe/6e602643-8cbf-4cb0-9afa-7e91fad7243f?utm_source=jobs.felicis.com",
+  "applyUrl": "https://jobs.ashbyhq.com/Crusoe/fe47ed58-84bb-4693-b22a-b4348cb479b3?utm_source=jobs.felicis.com",
   "companyDomain": "crusoe.ai",
   "companyLogos": "{'manual': {'height': 160, 'src': 'https://dzh2zima160vx.cloudfront.net/logo/83e047ed53d48955e1e39bdd6f3f660f_256_160?Expires=1861920000&Signature=r2eU4jRX2uOXV1AaZbtY7Z5mnhoWhTY0I1PFAYujsp5lQ9CiX1iiB",
   "companyId": "Crusoe",
@@ -165,12 +165,17 @@
     "value": "finance-professional"
    },
    {
-    "id": "people-manager",
-    "label": "People Manager",
-    "value": "people-manager"
+    "id": "financial-analyst",
+    "label": "Financial Analyst",
+    "value": "financial-analyst"
    }
   ],
   "jobFunctions": [
+   {
+    "id": "Analyst",
+    "label": "Analyst",
+    "value": "Analyst"
+   },
    {
     "id": "Finance",
     "label": "Finance",
@@ -178,103 +183,98 @@
    }
   ],
   "locations": [
-   "Sunnyvale, California, United States"
+   "San Francisco, California, USA"
   ],
   "normalizedLocations": [
    {
-    "id": "Sunnyvale, California",
-    "label": "Sunnyvale, California",
-    "value": "Sunnyvale, California"
+    "id": "San Francisco, California",
+    "label": "San Francisco, California",
+    "value": "San Francisco, California"
    }
   ],
-  "salary": "{'period': {'label': 'Year', 'value': 'year'}, 'minValue': 195000, 'maxValue': 235000, 'currency': {'label': 'USD', 'value': 'USD'}, 'isOriginal': True}",
+  "salary": "{'period': {'label': 'Year', 'value': 'year'}, 'minValue': 130000, 'maxValue': 160000, 'currency': {'label': 'USD', 'value': 'USD'}, 'isOriginal': True}",
   "skills": [
-   {
-    "id": "resume:Market Data",
-    "label": "Market Data",
-    "value": "resume:Market Data"
-   },
-   {
-    "id": "resume:FPA",
-    "label": "FP&A",
-    "value": "resume:FPA"
-   },
-   {
-    "id": "resume:Procurement",
-    "label": "Procurement",
-    "value": "resume:Procurement"
-   },
-   {
-    "id": "resume:Financial Modeling",
-    "label": "Financial Modeling",
-    "value": "resume:Financial Modeling"
-   },
-   {
-    "id": "resume:Equity",
-    "label": "Equity",
-    "value": "resume:Equity"
-   }
-  ],
-  "requiredSkills": [
-   {
-    "id": "resume:Market Data",
-    "label": "Market Data",
-    "value": "resume:Market Data"
-   },
-   {
-    "id": "resume:FPA",
-    "label": "FP&A",
-    "value": "resume:FPA"
-   },
-   {
-    "id": "resume:Procurement",
-    "label": "Procurement",
-    "value": "resume:Procurement"
-   }
-  ],
-  "preferredSkills": [
-   {
-    "id": "resume:Financial Modeling",
-    "label": "Financial Modeling",
-    "value": "resume:Financial Modeling"
-   },
-   {
-    "id": "resume:Equity",
-    "label": "Equity",
-    "value": "resume:Equity"
-   },
-   {
-    "id": "resume:Anaplan",
-    "label": "Anaplan",
-    "value": "resume:Anaplan"
-   },
    {
     "id": "resume:Data Center",
     "label": "Data Center",
     "value": "resume:Data Center"
    },
    {
-    "id": "resume:Attention to Detail",
-    "label": "Attention to Detail",
-    "value": "resume:Attention to Detail"
+    "id": "resume:Investment Banking",
+    "label": "Investment Banking",
+    "value": "resume:Investment Banking"
+   },
+   {
+    "id": "resume:Infrastructure",
+    "label": "Infrastructure",
+    "value": "resume:Infrastructure"
+   },
+   {
+    "id": "resume:Artificial Intelligence",
+    "label": "Artificial Intelligence",
+    "value": "resume:Artificial Intelligence"
+   },
+   {
+    "id": "resume:Cloud Infrastructure",
+    "label": "Cloud Infrastructure",
+    "value": "resume:Cloud Infrastructure"
    }
   ],
-  "manager": true,
+  "requiredSkills": [
+   {
+    "id": "resume:Data Center",
+    "label": "Data Center",
+    "value": "resume:Data Center"
+   },
+   {
+    "id": "resume:Investment Banking",
+    "label": "Investment Banking",
+    "value": "resume:Investment Banking"
+   },
+   {
+    "id": "resume:Infrastructure",
+    "label": "Infrastructure",
+    "value": "resume:Infrastructure"
+   }
+  ],
+  "preferredSkills": [
+   {
+    "id": "resume:Artificial Intelligence",
+    "label": "Artificial Intelligence",
+    "value": "resume:Artificial Intelligence"
+   },
+   {
+    "id": "resume:Cloud Infrastructure",
+    "label": "Cloud Infrastructure",
+    "value": "resume:Cloud Infrastructure"
+   },
+   {
+    "id": "resume:Strategic Finance",
+    "label": "Strategic Finance",
+    "value": "resume:Strategic Finance"
+   },
+   {
+    "id": "resume:Enterprise Software",
+    "label": "Enterprise Software",
+    "value": "resume:Enterprise Software"
+   },
+   {
+    "id": "resume:Driving Results",
+    "label": "Driving Results",
+    "value": "resume:Driving Results"
+   }
+  ],
+  "manager": false,
   "consultant": false,
   "contractor": false,
   "considerLevels": [
    [
-    5,
-    6
+    3,
+    4
    ]
   ],
-  "minYearsExp": 7,
+  "minYearsExp": 4,
   "regions": [
-   {
-    "id": "West Coast",
-    "label": "West Coast",
-    "value": "West Coast"
-   },
    {
     "id": "North America",
     "label": "North America",
@@ -284,6 +284,11 @@
     "id": "Pacific States",
     "label": "Pacific States",
     "value": "Pacific States"
+   },
+   {
+    "id": "West Coast",
+    "label": "West Coast",
+    "value": "West Coast"
    }
   ],
   "stages": [
@@ -306,23 +311,23 @@
    }
   ],
   "timeStamp": "2026-12-18T00:00:00Z",
-  "title": "Senior Manager, Finance - Supply Chain",
-  "url": "https://jobs.ashbyhq.com/Crusoe/6e602643-8cbf-4cb0-9afa-7e91fad7243f",
-  "jobId": "6e602643-8cbf-4cb0-9afa-7e91fad7243f",
+  "title": "Senior Financial Analyst, Cloud Product Finance",
+  "url": "https://jobs.ashbyhq.com/Crusoe/fe47ed58-84bb-4693-b22a-b4348cb479b3",
+  "jobId": "fe47ed58-84bb-4693-b22a-b4348cb479b3",
   "remote": false,
   "hybrid": false,
-  "scores": "{'score': 1001.1887190509194, 'matchScore': 0, 'ageScore': 0.9887190509193673, 'richnessScore': 2}",
+  "scores": "{'score': 1001.1802109668137, 'matchScore': 0, 'ageScore': 0.9802109668136574, 'richnessScore': 2}",
   "atsJobs": [],
   "matchingTalent": "{'count': 0, 'matches': []}",
   "jobSeniorities": [
    {
-    "id": "manager",
-    "label": "Manager/Senior Manager",
-    "value": "manager"
+    "id": "senior",
+    "label": "Senior",
+    "value": "senior"
    }
   ],
   "jobSeniorityIds": [
-   "manager"
+   "senior"
   ],
   "isFeatured": false
  },
