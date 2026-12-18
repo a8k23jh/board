@@ -1,6 +1,6 @@
 {
  "board": "ivp",
- "run": "2026-12-18T16:23:04Z",
+ "run": "2026-12-18T20:41:38Z",
  "homepage": {
   "status": 200,
   "bytes": 19672
@@ -26,7 +26,7 @@
  ],
  "cookies": {
   "session": "eyJmbGFzaC\u2026",
-  "session.sig": "VMCuwX_Uki\u2026",
+  "session.sig": "nYwS_lorM3\u2026",
   "AWSALBAPP-0": "AAAAAAAAAA\u2026",
   "AWSALBAPP-1": "_remove_",
   "AWSALBAPP-2": "_remove_",
@@ -66,37 +66,37 @@
   {
    "variant": "query.searchQuery+promote",
    "jobs": 100,
-   "kw_hit_rate": 0.0
+   "kw_hit_rate": 0.01
   },
   {
    "variant": "query.searchQuery",
    "jobs": 100,
-   "kw_hit_rate": 0.0
+   "kw_hit_rate": 0.01
   },
   {
    "variant": "query.search",
    "jobs": 100,
-   "kw_hit_rate": 0.0
+   "kw_hit_rate": 0.01
   },
   {
    "variant": "query.text",
    "jobs": 100,
-   "kw_hit_rate": 0.0
+   "kw_hit_rate": 0.01
   },
   {
    "variant": "query.q",
    "jobs": 100,
-   "kw_hit_rate": 0.0
+   "kw_hit_rate": 0.01
   },
   {
    "variant": "top.searchQuery",
    "jobs": 100,
-   "kw_hit_rate": 0.0
+   "kw_hit_rate": 0.01
   },
   {
    "variant": "query.keywords",
    "jobs": 100,
-   "kw_hit_rate": 0.0
+   "kw_hit_rate": 0.01
   }
  ],
  "response_shape": {
@@ -111,7 +111,7 @@
   ],
   "meta": {
    "size": 100,
-   "sequence": "eyJfaWQiOiAiMDhjZDNjNTY5YTE0NjBlM2E2ZGEyZmQ0M2Q1N2I2NmQiLCAic2NvcmUiOiAxLjEyNzMzMjU5ODAxMzg4ODl9"
+   "sequence": "eyJfaWQiOiAiYjAwNzgxM2Q0NzEwYjVlYTU4ZDk3ZTQ5YTg4MDlmMzUiLCAic2NvcmUiOiAxLjEyNjUxMzQxNTM0MTA0OTR9"
   },
   "job_keys": [
    "applicationWindow",
@@ -128,171 +128,204 @@
    "consultant",
    "contractor",
    "departments",
+   "fundingLV",
    "hybrid",
    "isFeatured",
    "jobFunctions",
    "jobId",
-   "jobSeniorities",
-   "jobSeniorityIds"
+   "jobSeniorities"
   ],
   "job_count": 100
  },
  "sample_job": {
   "applicationWindow": "{'status': 'accepting'}",
-  "applyUrl": "https://jobs.lever.co/aledade/f3aa4e62-b4bf-45bd-afde-ae379534eed9?lever-source%5B%5D=careers.ivp.com",
-  "companyDomain": "aledade.com",
-  "companyLogos": "{'manual': {'height': 160, 'src': 'https://dzh2zima160vx.cloudfront.net/logo/bd2138c964bd6433d2b5ea9e1f86b4fe_208_160?Expires=1861920000&Signature=JIApJVTZcWDUh2ZJdjxx7LblqnyA0ExTC7wBbmfP7rRc5pkveyKXy",
-  "companyId": "Aledade",
-  "companySlug": "aledade",
-  "companyName": "Aledade",
-  "companyStaffCount": 1964,
+  "applyUrl": "https://jobs.lever.co/pigment/54590fd0-21db-452c-8df7-0df9334ffe11?lever-source%5B%5D=careers.ivp.com",
+  "companyDomain": "pigment.com",
+  "companyLogos": "{'manual': {'height': 160, 'src': 'https://dzh2zima160vx.cloudfront.net/logo/d8454e7d73e0751aca5245ab594f64c5_272_160?Expires=1861920000&Signature=Scz9RpS4mWlxhSeX-qbas9xSYxTWdr3xQaV7RPNNsu4Q9WiQ2Yqrv",
+  "companyId": "Pigment",
+  "companySlug": "pigment",
+  "companyName": "Pigment",
+  "companyStaffCount": 826,
   "considerHosted": false,
   "departments": [
-   "Business Operations"
+   "Tech"
   ],
   "jobTypes": [
    {
-    "id": "people-manager",
-    "label": "People Manager",
-    "value": "people-manager"
+    "id": "engineer",
+    "label": "Engineer",
+    "value": "engineer"
+   },
+   {
+    "id": "chief-of-staff",
+    "label": "Chief of Staff",
+    "value": "chief-of-staff"
    }
   ],
-  "jobFunctions": [],
+  "jobFunctions": [
+   {
+    "id": "Administrative",
+    "label": "Administrative",
+    "value": "Administrative"
+   },
+   {
+    "id": "Engineering",
+    "label": "Engineering",
+    "value": "Engineering"
+   }
+  ],
   "locations": [
-   "Remote, United States"
+   "Paris"
   ],
   "normalizedLocations": [
    {
-    "id": "United States",
-    "label": "United States",
-    "value": "United States"
+    "id": "Paris Area, France",
+    "label": "Paris, France",
+    "value": "Paris Area, France"
    }
   ],
-  "salary": "{'period': {'label': 'Year', 'value': 'year'}, 'minValue': 115000, 'maxValue': 150000, 'currency': {'label': 'USD', 'value': 'USD'}, 'isOriginal': True}",
+  "salary": "{'period': {'label': 'Year', 'value': 'year'}, 'minValue': 80000, 'maxValue': 110000, 'currency': {'label': 'EUR', 'value': 'EUR'}, 'isOriginal': True}",
   "skills": [
    {
-    "id": "resume:Social Work",
-    "label": "Social Work",
-    "value": "resume:Social Work"
+    "id": "resume:Legal Writing",
+    "label": "Legal Writing",
+    "value": "resume:Legal Writing"
    },
    {
-    "id": "resume:Public Health",
-    "label": "Public Health",
-    "value": "resume:Public Health"
+    "id": "resume:Change Management",
+    "label": "Change Management",
+    "value": "resume:Change Management"
    },
    {
-    "id": "resume:Analytics",
-    "label": "Analytics",
-    "value": "resume:Analytics"
+    "id": "resume:Financial Planning",
+    "label": "Financial Planning",
+    "value": "resume:Financial Planning"
    },
    {
-    "id": "resume:Account Management",
-    "label": "Account Management",
-    "value": "resume:Account Management"
+    "id": "resume:Finance",
+    "label": "Finance",
+    "value": "resume:Finance"
    },
    {
-    "id": "resume:Artificial Intelligence",
-    "label": "Artificial Intelligence",
-    "value": "resume:Artificial Intelligence"
+    "id": "resume:Business Planning",
+    "label": "Business Planning",
+    "value": "resume:Business Planning"
    }
   ],
   "requiredSkills": [
    {
-    "id": "resume:Social Work",
-    "label": "Social Work",
-    "value": "resume:Social Work"
+    "id": "resume:Legal Writing",
+    "label": "Legal Writing",
+    "value": "resume:Legal Writing"
    },
    {
-    "id": "resume:Public Health",
-    "label": "Public Health",
-    "value": "resume:Public Health"
+    "id": "resume:Change Management",
+    "label": "Change Management",
+    "value": "resume:Change Management"
    },
    {
-    "id": "resume:Analytics",
-    "label": "Analytics",
-    "value": "resume:Analytics"
+    "id": "resume:Financial Planning",
+    "label": "Financial Planning",
+    "value": "resume:Financial Planning"
    }
   ],
   "preferredSkills": [
    {
-    "id": "resume:Account Management",
-    "label": "Account Management",
-    "value": "resume:Account Management"
+    "id": "resume:Finance",
+    "label": "Finance",
+    "value": "resume:Finance"
    },
    {
-    "id": "resume:Artificial Intelligence",
-    "label": "Artificial Intelligence",
-    "value": "resume:Artificial Intelligence"
+    "id": "resume:Business Planning",
+    "label": "Business Planning",
+    "value": "resume:Business Planning"
    },
    {
-    "id": "resume:Performance Testing",
-    "label": "Performance Testing",
-    "value": "resume:Performance Testing"
+    "id": "resume:SaaS",
+    "label": "Software as a Service",
+    "value": "resume:SaaS"
    },
    {
-    "id": "resume:Performance Metrics",
-    "label": "Performance Metrics",
-    "value": "resume:Performance Metrics"
+    "id": "resume:Human Resources",
+    "label": "Human Resources",
+    "value": "resume:Human Resources"
    },
    {
-    "id": "resume:Athena",
-    "label": "Athena",
-    "value": "resume:Athena"
+    "id": "resume:Valuation",
+    "label": "Valuation",
+    "value": "resume:Valuation"
    }
   ],
-  "manager": true,
+  "manager": false,
   "consultant": false,
   "contractor": false,
-  "considerLevels": [
-   [
-    5,
-    6
-   ],
-   [
-    7,
-    8
-   ]
-  ],
-  "minYearsExp": 8,
+  "considerLevels": [],
   "regions": [
    {
-    "id": "North America",
-    "label": "North America",
-    "value": "North America"
+    "id": "EMEA",
+    "label": "EMEA",
+    "value": "EMEA"
+   },
+   {
+    "id": "Western Europe",
+    "label": "Western Europe",
+    "value": "Western Europe"
    }
   ],
   "stages": [
    {
-    "id": "1000+ employees",
-    "label": "1000+ employees",
-    "value": "1000+ employees"
+    "id": "100-1000 employees",
+    "label": "100-1000 employees",
+    "value": "100-1000 employees"
+   },
+   {
+    "id": "Growth",
+    "label": "Growth",
+    "value": "Growth"
    }
   ],
+  "fundingLV": "{'id': 'Growth', 'label': 'Growth', 'value': 'Growth'}",
   "markets": [
    {
-    "id": "Hospital & Health Care",
-    "label": "Hospital & Health Care",
-    "value": "Hospital & Health Care"
+    "id": "AI",
+    "label": "AI",
+    "value": "AI"
+   },
+   {
+    "id": "Enterprise Software",
+    "label": "Enterprise Software",
+    "value": "Enterprise Software"
+   },
+   {
+    "id": "SaaS",
+    "label": "SaaS",
+    "value": "SaaS"
    }
   ],
-  "timeStamp": "2026-12-18T05:02:09Z",
-  "title": "Manager, Practice Health (Remote)",
-  "url": "https://jobs.lever.co/aledade/f3aa4e62-b4bf-45bd-afde-ae379534eed9",
-  "jobId": "f3aa4e62-b4bf-45bd-afde-ae379534eed9",
-  "remote": true,
+  "timeStamp": "2026-12-18T11:12:17Z",
+  "title": "Chief of Staff to R&D",
+  "url": "https://jobs.lever.co/pigment/54590fd0-21db-452c-8df7-0df9334ffe11",
+  "jobId": "54590fd0-21db-452c-8df7-0df9334ffe11",
+  "remote": false,
   "hybrid": false,
-  "scores": "{'score': 1001.1866279585536, 'matchScore': 0, 'ageScore': 0.9866279585536265, 'richnessScore': 2}",
+  "scores": "{'score': 1001.1911484456574, 'matchScore': 0, 'ageScore': 0.9911484456574075, 'richnessScore': 2}",
   "atsJobs": [],
   "matchingTalent": "{'count': 0, 'matches': []}",
   "jobSeniorities": [
    {
-    "id": "manager",
-    "label": "Manager/Senior Manager",
-    "value": "manager"
+    "id": "mid",
+    "label": "Mid",
+    "value": "mid"
+   },
+   {
+    "id": "senior",
+    "label": "Senior",
+    "value": "senior"
    }
   ],
   "jobSeniorityIds": [
-   "manager"
+   "mid",
+   "senior"
   ],
   "isFeatured": false
  },

@@ -1,6 +1,6 @@
 {
  "board": "bcv",
- "run": "2026-12-18T16:23:04Z",
+ "run": "2026-12-18T20:41:38Z",
  "homepage": {
   "status": 200,
   "bytes": 20865
@@ -50,7 +50,7 @@
  ],
  "cookies": {
   "session": "eyJmbGFzaC\u2026",
-  "session.sig": "KCK38efTWn\u2026",
+  "session.sig": "7mv_L1FZdQ\u2026",
   "AWSALBAPP-0": "AAAAAAAAAA\u2026",
   "AWSALBAPP-1": "_remove_",
   "AWSALBAPP-2": "_remove_",
@@ -135,7 +135,7 @@
   ],
   "meta": {
    "size": 100,
-   "sequence": "eyJfaWQiOiAiOGU2NjUzNjY5OWVjMWI3NDI4ZTU1YmEwOTMyNGE2NDIiLCAic2NvcmUiOiAxLjExMjk3ODAzNjMwNTk0MTR9"
+   "sequence": "eyJfaWQiOiAiZGUwZmRlZTZmZGQyMjNkNDYwZTY5Y2M1MmJiMDcwMTMiLCAic2NvcmUiOiAxLjEwOTA0Nzk1NjI5OTM4Mjd9"
   },
   "job_keys": [
    "applicationWindow",
@@ -152,137 +152,154 @@
    "consultant",
    "contractor",
    "departments",
-   "fundingLV",
    "hybrid",
    "isFeatured",
    "jobFunctions",
    "jobId",
-   "jobSeniorities"
+   "jobSeniorities",
+   "jobSeniorityIds"
   ],
   "job_count": 100
  },
  "sample_job": {
   "applicationWindow": "{'status': 'accepting'}",
-  "applyUrl": "https://jobs.cvshealth.com/us/en/job/R0952770/In-Home-Health-NP-PA-Part-Time-Nassau-County-New-York",
-  "companyDomain": "signifyhealth.com",
-  "companyLogos": "{'manual': {'height': 160, 'src': 'https://dzh2zima160vx.cloudfront.net/logo/99c6eb3fb8f6516bd248544cef759df3_320_160?Expires=1861920000&Signature=ftG2yoquWQ77fhZJlIDtDtJjH0EkrbN-V-l5EkosBrwWnHIsKX3Yj",
-  "companyId": "Signify Health",
-  "companySlug": "signify-health",
-  "companyName": "Signify Health",
-  "companyStaffCount": 3625,
+  "applyUrl": "https://jobs.ashbyhq.com/Crusoe/6e602643-8cbf-4cb0-9afa-7e91fad7243f?utm_source=jobs.baincapitalventures.com",
+  "companyDomain": "crusoe.ai",
+  "companyLogos": "{'manual': {'height': 160, 'src': 'https://dzh2zima160vx.cloudfront.net/logo/83e047ed53d48955e1e39bdd6f3f660f_256_160?Expires=1861920000&Signature=r2eU4jRX2uOXV1AaZbtY7Z5mnhoWhTY0I1PFAYujsp5lQ9CiX1iiB",
+  "companyId": "Crusoe",
+  "companySlug": "crusoe",
+  "companyName": "Crusoe",
+  "companyStaffCount": 1693,
   "considerHosted": false,
   "departments": [
-   ""
+   "Finance"
   ],
   "jobTypes": [
    {
-    "id": "freelance",
-    "label": "Contractor",
-    "value": "freelance"
+    "id": "people-manager",
+    "label": "People Manager",
+    "value": "people-manager"
+   },
+   {
+    "id": "finance-professional",
+    "label": "Finance",
+    "value": "finance-professional"
    }
   ],
-  "jobFunctions": [],
+  "jobFunctions": [
+   {
+    "id": "Finance",
+    "label": "Finance",
+    "value": "Finance"
+   }
+  ],
   "locations": [
-   "Work\u00a0at Home, New York, United States"
+   "Sunnyvale, California, United States"
   ],
   "normalizedLocations": [
    {
-    "id": "New York",
-    "label": "New York",
-    "value": "New York"
+    "id": "Sunnyvale, California",
+    "label": "Sunnyvale, California",
+    "value": "Sunnyvale, California"
    }
   ],
-  "salary": "{'period': {'label': 'Hour', 'value': 'hour'}, 'minValue': 46.03, 'maxValue': 99.14, 'currency': {'label': 'USD', 'value': 'USD'}, 'isOriginal': True}",
+  "salary": "{'period': {'label': 'Year', 'value': 'year'}, 'minValue': 195000, 'maxValue': 235000, 'currency': {'label': 'USD', 'value': 'USD'}, 'isOriginal': True}",
   "skills": [
    {
-    "id": "resume:CVS",
-    "label": "CVS",
-    "value": "resume:CVS"
+    "id": "resume:Google Sheets",
+    "label": "Google Sheets",
+    "value": "resume:Google Sheets"
    },
    {
-    "id": "resume:State & Local",
-    "label": "State & Local",
-    "value": "resume:State & Local"
+    "id": "resume:SAP",
+    "label": "SAP",
+    "value": "resume:SAP"
    },
    {
-    "id": "resume:Health/Human Services",
-    "label": "Health/Human Services",
-    "value": "resume:Health/Human Services"
+    "id": "resume:Finance",
+    "label": "Finance",
+    "value": "resume:Finance"
    },
    {
-    "id": "resume:iPad",
-    "label": "iPad",
-    "value": "resume:iPad"
+    "id": "resume:Supply Chain Management",
+    "label": "Supply Chain Management",
+    "value": "resume:Supply Chain Management"
    },
    {
-    "id": "resume:Medicine",
-    "label": "Medicine",
-    "value": "resume:Medicine"
+    "id": "resume:Infrastructure",
+    "label": "Infrastructure",
+    "value": "resume:Infrastructure"
    }
   ],
   "requiredSkills": [
    {
-    "id": "resume:CVS",
-    "label": "CVS",
-    "value": "resume:CVS"
+    "id": "resume:Google Sheets",
+    "label": "Google Sheets",
+    "value": "resume:Google Sheets"
    },
    {
-    "id": "resume:State & Local",
-    "label": "State & Local",
-    "value": "resume:State & Local"
+    "id": "resume:SAP",
+    "label": "SAP",
+    "value": "resume:SAP"
    },
    {
-    "id": "resume:Health/Human Services",
-    "label": "Health/Human Services",
-    "value": "resume:Health/Human Services"
+    "id": "resume:Finance",
+    "label": "Finance",
+    "value": "resume:Finance"
    }
   ],
   "preferredSkills": [
    {
-    "id": "resume:iPad",
-    "label": "iPad",
-    "value": "resume:iPad"
+    "id": "resume:Supply Chain Management",
+    "label": "Supply Chain Management",
+    "value": "resume:Supply Chain Management"
    },
    {
-    "id": "resume:Medicine",
-    "label": "Medicine",
-    "value": "resume:Medicine"
+    "id": "resume:Infrastructure",
+    "label": "Infrastructure",
+    "value": "resume:Infrastructure"
    },
    {
-    "id": "resume:NPS",
-    "label": "NPS",
-    "value": "resume:NPS"
+    "id": "resume:NetSuite",
+    "label": "NetSuite",
+    "value": "resume:NetSuite"
    },
    {
-    "id": "resume:Treatment",
-    "label": "Treatment",
-    "value": "resume:Treatment"
+    "id": "resume:ERP",
+    "label": "ERP",
+    "value": "resume:ERP"
+   },
+   {
+    "id": "resume:CPA",
+    "label": "CPA",
+    "value": "resume:CPA"
    }
   ],
-  "manager": false,
+  "manager": true,
   "consultant": false,
-  "contractor": true,
-  "considerLevels": [],
+  "contractor": false,
+  "considerLevels": [
+   [
+    5,
+    6
+   ]
+  ],
+  "minYearsExp": 7,
   "regions": [
-   {
-    "id": "Northeast",
-    "label": "Northeast",
-    "value": "Northeast"
-   },
-   {
-    "id": "Mid Atlantic",
-    "label": "Mid Atlantic",
-    "value": "Mid Atlantic"
-   },
    {
     "id": "North America",
     "label": "North America",
     "value": "North America"
    },
    {
-    "id": "East Coast",
-    "label": "East Coast",
-    "value": "East Coast"
+    "id": "West Coast",
+    "label": "West Coast",
+    "value": "West Coast"
+   },
+   {
+    "id": "Pacific States",
+    "label": "Pacific States",
+    "value": "Pacific States"
    }
   ],
   "stages": [
@@ -290,32 +307,39 @@
     "id": "1000+ employees",
     "label": "1000+ employees",
     "value": "1000+ employees"
-   },
-   {
-    "id": "Public",
-    "label": "Public",
-    "value": "Public"
    }
   ],
-  "fundingLV": "{'id': 'Public', 'label': 'Public', 'value': 'Public'}",
   "markets": [
    {
-    "id": "Hospital & Health Care",
-    "label": "Hospital & Health Care",
-    "value": "Hospital & Health Care"
+    "id": "AI",
+    "label": "AI",
+    "value": "AI"
+   },
+   {
+    "id": "Energy",
+    "label": "Energy",
+    "value": "Energy"
    }
   ],
   "timeStamp": "2026-12-18T00:00:00Z",
-  "title": "In-Home Health - NP/PA (Part Time) - Nassau County, New York",
-  "url": "https://jobs.cvshealth.com/us/en/job/R0952770/In-Home-Health-NP-PA-Part-Time-Nassau-County-New-York",
-  "jobId": "R0952770",
-  "remote": true,
+  "title": "Senior Manager, Finance - Supply Chain",
+  "url": "https://jobs.ashbyhq.com/Crusoe/6e602643-8cbf-4cb0-9afa-7e91fad7243f",
+  "jobId": "6e602643-8cbf-4cb0-9afa-7e91fad7243f",
+  "remote": false,
   "hybrid": false,
-  "scores": "{'score': 1001.1803705202439, 'matchScore': 0, 'ageScore': 0.9803705202438272, 'richnessScore': 2}",
+  "scores": "{'score': 1001.1762825679552, 'matchScore': 0, 'ageScore': 0.9762825679552469, 'richnessScore': 2}",
   "atsJobs": [],
   "matchingTalent": "{'count': 0, 'matches': []}",
-  "jobSeniorities": [],
-  "jobSeniorityIds": [],
+  "jobSeniorities": [
+   {
+    "id": "manager",
+    "label": "Manager/Senior Manager",
+    "value": "manager"
+   }
+  ],
+  "jobSeniorityIds": [
+   "manager"
+  ],
   "isFeatured": false
  },
  "search_mode": {
