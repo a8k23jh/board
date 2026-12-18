@@ -1,5 +1,310 @@
 {
  "board": "gv",
- "run": "2026-12-18T02:30:45Z",
- "first_attempt_error": "HTTPSConnectionPool(host='jobs.gv.com', port=443): Max retries exceeded with url: /jobs (Caused by ProtocolError('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer')))"
+ "run": "2026-12-18T09:52:04Z",
+ "homepage": {
+  "status": 200,
+  "bytes": 26344
+ },
+ "slugs_tried": [
+  "gv",
+  "google-ventures"
+ ],
+ "attempts": [
+  {
+   "endpoint": "https://jobs.gv.com/api-boards/search-jobs",
+   "slug": "gv",
+   "csrf_header": null,
+   "status": 412,
+   "body_head": "{\"error\":\"INVALID_CSRF\"}"
+  },
+  {
+   "endpoint": "https://jobs.gv.com/api-boards/search-jobs",
+   "slug": "google-ventures",
+   "csrf_header": null,
+   "status": 412,
+   "body_head": "{\"error\":\"INVALID_CSRF\"}"
+  },
+  {
+   "endpoint": "https://jobs.gv.com/api-boards/search-jobs",
+   "slug": "gv",
+   "csrf_header": "x-csrf-token",
+   "status": 200,
+   "body_head": "{\"version\":{\"client\":{\"git\":\"0031b4963a53db33d12aa06fc3524debfd203616\",\"date\":\"2026-12-17T19:31:19.451Z\"},\"server\":{\"git\":\"0031b4963a53db33d12aa06fc3524debfd203616\",\"date\":\"2026-12-17T19:31:19.451Z\"}}"
+  }
+ ],
+ "cookies": {
+  "session": "eyJmbGFzaC\u2026",
+  "session.sig": "tNnt6VUzuc\u2026",
+  "AWSALBAPP-0": "AAAAAAAAAA\u2026",
+  "AWSALBAPP-1": "_remove_",
+  "AWSALBAPP-2": "_remove_",
+  "AWSALBAPP-3": "_remove_"
+ },
+ "token_endpoints": [
+  {
+   "path": "/api-boards/csrf",
+   "status": 200,
+   "head": "<!DOCTYPE html>\n<html class=\"no-js\" lang=\"\">\n    <head>\n        <meta charset=\"utf-8\" />\n        <meta http-equiv=\"x-ua-"
+  },
+  {
+   "path": "/api-boards/csrf-token",
+   "status": 200,
+   "head": "<!DOCTYPE html>\n<html class=\"no-js\" lang=\"\">\n    <head>\n        <meta charset=\"utf-8\" />\n        <meta http-equiv=\"x-ua-"
+  },
+  {
+   "path": "/csrf",
+   "status": 200,
+   "head": "<!DOCTYPE html>\n<html class=\"no-js\" lang=\"\">\n    <head>\n        <meta charset=\"utf-8\" />\n        <meta http-equiv=\"x-ua-"
+  }
+ ],
+ "csrf_candidates": [
+  {
+   "src": "html",
+   "len": 36
+  }
+ ],
+ "working": {
+  "endpoint": "https://jobs.gv.com/api-boards/search-jobs",
+  "slug": "gv",
+  "csrf_header": [
+   "x-csrf-token"
+  ]
+ },
+ "search_probe": [
+  {
+   "variant": "query.searchQuery+promote",
+   "jobs": 100,
+   "kw_hit_rate": 0.0
+  },
+  {
+   "variant": "query.searchQuery",
+   "jobs": 100,
+   "kw_hit_rate": 0.0
+  },
+  {
+   "variant": "query.search",
+   "jobs": 100,
+   "kw_hit_rate": 0.0
+  },
+  {
+   "variant": "query.text",
+   "jobs": 100,
+   "kw_hit_rate": 0.0
+  },
+  {
+   "variant": "query.q",
+   "jobs": 100,
+   "kw_hit_rate": 0.0
+  },
+  {
+   "variant": "top.searchQuery",
+   "jobs": 100,
+   "kw_hit_rate": 0.0
+  },
+  {
+   "variant": "query.keywords",
+   "jobs": 100,
+   "kw_hit_rate": 0.0
+  }
+ ],
+ "response_shape": {
+  "keys": [
+   "availableFilters",
+   "debug",
+   "errors",
+   "jobs",
+   "meta",
+   "total",
+   "version"
+  ],
+  "meta": {
+   "size": 100,
+   "sequence": "eyJfaWQiOiAiMTg5MDg2ZGU3NTIzODk1YzE5OTBlMDgzYjUyZTllYjEiLCAic2NvcmUiOiAxLjE0Mjc5ODAxNzg5MzUxODR9"
+  },
+  "job_keys": [
+   "applicationWindow",
+   "applyUrl",
+   "atsJobs",
+   "companyDomain",
+   "companyId",
+   "companyLogos",
+   "companyName",
+   "companySlug",
+   "companyStaffCount",
+   "considerHosted",
+   "considerLevels",
+   "consultant",
+   "contractor",
+   "departments",
+   "hybrid",
+   "isFeatured",
+   "jobFunctions",
+   "jobId",
+   "jobSeniorities",
+   "jobSeniorityIds"
+  ],
+  "job_count": 100
+ },
+ "sample_job": {
+  "applicationWindow": "{'status': 'accepting'}",
+  "applyUrl": "https://jobs.lever.co/aledade/f3aa4e62-b4bf-45bd-afde-ae379534eed9?lever-source%5B%5D=jobs.gv.com",
+  "companyDomain": "aledade.com",
+  "companyLogos": "{'manual': {'height': 160, 'src': 'https://dzh2zima160vx.cloudfront.net/logo/bd2138c964bd6433d2b5ea9e1f86b4fe_208_160?Expires=1861920000&Signature=JIApJVTZcWDUh2ZJdjxx7LblqnyA0ExTC7wBbmfP7rRc5pkveyKXy",
+  "companyId": "Aledade",
+  "companySlug": "aledade",
+  "companyName": "Aledade",
+  "companyStaffCount": 1964,
+  "considerHosted": false,
+  "departments": [
+   "Business Operations"
+  ],
+  "jobTypes": [
+   {
+    "id": "people-manager",
+    "label": "People Manager",
+    "value": "people-manager"
+   }
+  ],
+  "jobFunctions": [],
+  "locations": [
+   "Remote, United States"
+  ],
+  "normalizedLocations": [
+   {
+    "id": "United States",
+    "label": "United States",
+    "value": "United States"
+   }
+  ],
+  "salary": "{'period': {'label': 'Year', 'value': 'year'}, 'minValue': 115000, 'maxValue': 150000, 'currency': {'label': 'USD', 'value': 'USD'}, 'isOriginal': True}",
+  "skills": [
+   {
+    "id": "resume:Performance Metrics",
+    "label": "Performance Metrics",
+    "value": "resume:Performance Metrics"
+   },
+   {
+    "id": "resume:Performance Testing",
+    "label": "Performance Testing",
+    "value": "resume:Performance Testing"
+   },
+   {
+    "id": "resume:Public Health",
+    "label": "Public Health",
+    "value": "resume:Public Health"
+   },
+   {
+    "id": "resume:Nursing",
+    "label": "Nursing",
+    "value": "resume:Nursing"
+   },
+   {
+    "id": "resume:Analytics",
+    "label": "Analytics",
+    "value": "resume:Analytics"
+   }
+  ],
+  "requiredSkills": [
+   {
+    "id": "resume:Performance Metrics",
+    "label": "Performance Metrics",
+    "value": "resume:Performance Metrics"
+   },
+   {
+    "id": "resume:Performance Testing",
+    "label": "Performance Testing",
+    "value": "resume:Performance Testing"
+   },
+   {
+    "id": "resume:Public Health",
+    "label": "Public Health",
+    "value": "resume:Public Health"
+   }
+  ],
+  "preferredSkills": [
+   {
+    "id": "resume:Nursing",
+    "label": "Nursing",
+    "value": "resume:Nursing"
+   },
+   {
+    "id": "resume:Analytics",
+    "label": "Analytics",
+    "value": "resume:Analytics"
+   },
+   {
+    "id": "resume:Primary Care",
+    "label": "Primary Care",
+    "value": "resume:Primary Care"
+   },
+   {
+    "id": "resume:Account Management",
+    "label": "Account Management",
+    "value": "resume:Account Management"
+   },
+   {
+    "id": "resume:Athena",
+    "label": "Athena",
+    "value": "resume:Athena"
+   }
+  ],
+  "manager": true,
+  "consultant": false,
+  "contractor": false,
+  "considerLevels": [
+   [
+    5,
+    6
+   ],
+   [
+    7,
+    8
+   ]
+  ],
+  "minYearsExp": 8,
+  "regions": [
+   {
+    "id": "North America",
+    "label": "North America",
+    "value": "North America"
+   }
+  ],
+  "stages": [
+   {
+    "id": "1000+ employees",
+    "label": "1000+ employees",
+    "value": "1000+ employees"
+   }
+  ],
+  "markets": [
+   {
+    "id": "Hospital & Health Care",
+    "label": "Hospital & Health Care",
+    "value": "Hospital & Health Care"
+   }
+  ],
+  "timeStamp": "2026-12-18T05:02:09Z",
+  "title": "Manager, Practice Health (Remote)",
+  "url": "https://jobs.lever.co/aledade/f3aa4e62-b4bf-45bd-afde-ae379534eed9",
+  "jobId": "f3aa4e62-b4bf-45bd-afde-ae379534eed9",
+  "remote": true,
+  "hybrid": false,
+  "scores": "{'score': 1001.1948379152395, 'matchScore': 0, 'ageScore': 0.9948379152395833, 'richnessScore': 2}",
+  "atsJobs": [],
+  "matchingTalent": "{'count': 0, 'matches': []}",
+  "jobSeniorities": [
+   {
+    "id": "manager",
+    "label": "Manager/Senior Manager",
+    "value": "manager"
+   }
+  ],
+  "jobSeniorityIds": [
+   "manager"
+  ],
+  "isFeatured": false
+ },
+ "search_mode": {
+  "variant": "cursor:meta.sequence"
+ }
 }
