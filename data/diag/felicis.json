@@ -1,6 +1,6 @@
 {
  "board": "felicis",
- "run": "2026-12-19T06:31:07Z",
+ "run": "2026-12-19T13:24:29Z",
  "homepage": {
   "status": 200,
   "bytes": 25408
@@ -34,7 +34,7 @@
  ],
  "cookies": {
   "session": "eyJmbGFzaC\u2026",
-  "session.sig": "clKI-lbmJr\u2026",
+  "session.sig": "vmvn9JT76y\u2026",
   "AWSALBAPP-0": "AAAAAAAAAA\u2026",
   "AWSALBAPP-1": "_remove_",
   "AWSALBAPP-2": "_remove_",
@@ -119,7 +119,7 @@
   ],
   "meta": {
    "size": 100,
-   "sequence": "eyJfaWQiOiAiZTM0NjE0MWY2NzI2OTU2YjhmNGJjMzgwZmI4YjZjYjAiLCAic2NvcmUiOiAxLjA5MjMyNzgwODEyMzQ1Njl9"
+   "sequence": "eyJfaWQiOiAiZTM0NjE0MWY2NzI2OTU2YjhmNGJjMzgwZmI4YjZjYjAiLCAic2NvcmUiOiAxLjA4Mzg1MzczMzIzNjExMTF9"
   },
   "job_keys": [
    "applicationWindow",
@@ -147,25 +147,38 @@
  },
  "sample_job": {
   "applicationWindow": "{'status': 'accepting'}",
-  "applyUrl": "https://job-boards.greenhouse.io/gusto/jobs/8417572",
-  "companyDomain": "gusto.com",
-  "companyLogos": "{'manual': {'height': 160, 'src': 'https://dzh2zima160vx.cloudfront.net/logo/19a422e68b3e25e5c86870a9db150998_144_160?Expires=1861920000&Signature=CN-UUjGowYONjxHqRtVNezWXCZFUjW~rtftm9Cpvq935lA9FO8r1h",
-  "companyId": "Gusto ZenPayroll",
-  "companySlug": "gusto-zenpayroll",
-  "companyName": "Gusto",
-  "companyStaffCount": 7887,
+  "applyUrl": "https://jobs.lever.co/ethena/43cbbee0-d7c1-4f70-b731-ba7eeea75ab6?lever-source%5B%5D=jobs.felicis.com",
+  "companyDomain": "goethena.com",
+  "companyLogos": "{'manual': {'height': 160, 'src': 'https://dzh2zima160vx.cloudfront.net/logo/ce832a9032c484c6007df5c40e6b8656_238_160?Expires=1861920000&Signature=VEPOfsQR6EO3HBC~KrEp04FoH~Yr-SWiXEeX2OMo9le6AJExQcYbj",
+  "companyId": "Ethena",
+  "companySlug": "ethena",
+  "companyName": "Ethena",
+  "companyStaffCount": 86,
   "considerHosted": false,
-  "departments": [
-   "Engineering"
-  ],
+  "departments": [],
   "jobTypes": [
    {
-    "id": "software-engineer",
-    "label": "Software Engineer",
-    "value": "software-engineer"
+    "id": "compliance-risk",
+    "label": "Risk & Compliance Manager",
+    "value": "compliance-risk"
+   },
+   {
+    "id": "it-engineer",
+    "label": "IT Support Engineer",
+    "value": "it-engineer"
+   },
+   {
+    "id": "lead",
+    "label": "Lead",
+    "value": "lead"
    }
   ],
   "jobFunctions": [
+   {
+    "id": "Auditing",
+    "label": "Auditing",
+    "value": "Auditing"
+   },
    {
     "id": "Engineering",
     "label": "Engineering",
@@ -173,93 +186,74 @@
    }
   ],
   "locations": [
-   "Denver, CO - Hybrid",
-   "New York, NY - Hybrid",
-   "San Francisco, CA - Hybrid",
-   "Toronto, ON - Hybrid"
+   "Remote"
   ],
-  "normalizedLocations": [
-   {
-    "id": "New York",
-    "label": "New York",
-    "value": "New York"
-   },
-   {
-    "id": "Denver, Colorado",
-    "label": "Denver, Colorado",
-    "value": "Denver, Colorado"
-   },
-   {
-    "id": "San Francisco, California",
-    "label": "San Francisco, California",
-    "value": "San Francisco, California"
-   },
-   {
-    "id": "Toronto, Ontario, Canada",
-    "label": "Toronto",
-    "value": "Toronto, Ontario, Canada"
-   }
-  ],
-  "salary": "{'period': {'label': 'Year', 'value': 'year'}, 'minValue': 180625, 'maxValue': 228438, 'currency': {'label': 'USD', 'value': 'USD'}, 'isOriginal': True}",
+  "normalizedLocations": [],
+  "salary": "{'period': {'label': 'Year', 'value': 'year'}, 'minValue': 90000, 'maxValue': 120000, 'currency': {'label': 'USD', 'value': 'USD'}, 'isOriginal': True}",
   "skills": [
    {
-    "id": "resume:Ruby on Rails",
-    "label": "Ruby on Rails",
-    "value": "resume:Ruby on Rails"
+    "id": "resume:Early Stage",
+    "label": "Early-Stage",
+    "value": "resume:Early Stage"
    },
    {
-    "id": "resume:JavaScript",
-    "label": "JavaScript",
-    "value": "resume:JavaScript"
+    "id": "resume:MDM",
+    "label": "MDM",
+    "value": "resume:MDM"
    },
    {
-    "id": "resume:React.js",
-    "label": "React.js",
-    "value": "resume:React.js"
+    "id": "resume:JAMF",
+    "label": "JAMF",
+    "value": "resume:JAMF"
    },
    {
-    "id": "resume:GraphQL",
-    "label": "GraphQL",
-    "value": "resume:GraphQL"
+    "id": "resume:Audit",
+    "label": "Audit",
+    "value": "resume:Audit"
    },
    {
-    "id": "resume:Microsoft Certified Professional",
-    "label": "Microsoft Certified Professional",
-    "value": "resume:Microsoft Certified Professional"
+    "id": "resume:ISO 27001",
+    "label": "ISO 27001",
+    "value": "resume:ISO 27001"
    }
   ],
   "requiredSkills": [
    {
-    "id": "resume:Ruby on Rails",
-    "label": "Ruby on Rails",
-    "value": "resume:Ruby on Rails"
+    "id": "resume:Early Stage",
+    "label": "Early-Stage",
+    "value": "resume:Early Stage"
    },
    {
-    "id": "resume:JavaScript",
-    "label": "JavaScript",
-    "value": "resume:JavaScript"
+    "id": "resume:MDM",
+    "label": "MDM",
+    "value": "resume:MDM"
    },
    {
-    "id": "resume:React.js",
-    "label": "React.js",
-    "value": "resume:React.js"
+    "id": "resume:JAMF",
+    "label": "JAMF",
+    "value": "resume:JAMF"
    }
   ],
   "preferredSkills": [
    {
-    "id": "resume:GraphQL",
-    "label": "GraphQL",
-    "value": "resume:GraphQL"
+    "id": "resume:Audit",
+    "label": "Audit",
+    "value": "resume:Audit"
    },
    {
-    "id": "resume:Microsoft Certified Professional",
-    "label": "Microsoft Certified Professional",
-    "value": "resume:Microsoft Certified Professional"
+    "id": "resume:ISO 27001",
+    "label": "ISO 27001",
+    "value": "resume:ISO 27001"
    },
    {
-    "id": "resume:Full Stack Development",
-    "label": "Full Stack Development",
-    "value": "resume:Full Stack Development"
+    "id": "resume:Compliance",
+    "label": "Compliance",
+    "value": "resume:Compliance"
+   },
+   {
+    "id": "resume:SOC 2",
+    "label": "SOC 2",
+    "value": "resume:SOC 2"
    }
   ],
   "manager": false,
@@ -267,47 +261,20 @@
   "contractor": false,
   "considerLevels": [
    [
-    5,
-    6
+    3,
+    4
    ],
    [
-    7,
-    8
+    5,
+    6
    ]
   ],
-  "minYearsExp": 8,
-  "regions": [
-   {
-    "id": "North America",
-    "label": "North America",
-    "value": "North America"
-   },
-   {
-    "id": "Northeast",
-    "label": "Northeast",
-    "value": "Northeast"
-   },
-   {
-    "id": "West Coast",
-    "label": "West Coast",
-    "value": "West Coast"
-   },
-   {
-    "id": "Pacific States",
-    "label": "Pacific States",
-    "value": "Pacific States"
-   },
-   {
-    "id": "East Coast",
-    "label": "East Coast",
-    "value": "East Coast"
-   }
-  ],
+  "regions": [],
   "stages": [
    {
-    "id": "1000+ employees",
-    "label": "1000+ employees",
-    "value": "1000+ employees"
+    "id": "10-100 employees",
+    "label": "10-100 employees",
+    "value": "10-100 employees"
    },
    {
     "id": "Growth",
@@ -318,26 +285,26 @@
   "fundingLV": "{'id': 'Growth', 'label': 'Growth', 'value': 'Growth'}",
   "markets": [
    {
-    "id": "Fintech",
-    "label": "FinTech",
-    "value": "Fintech"
-   },
-   {
-    "id": "HR and Recruiting",
-    "label": "HR and Recruiting",
-    "value": "HR and Recruiting"
+    "id": "E-Learning",
+    "label": "E-Learning",
+    "value": "E-Learning"
    }
   ],
-  "timeStamp": "2026-12-18T17:06:07Z",
-  "title": "Staff Software Engineer, Gustie Assist",
-  "url": "https://job-boards.greenhouse.io/gusto/jobs/8417572",
-  "jobId": "8417572",
-  "remote": false,
-  "hybrid": true,
-  "scores": "{'score': 1001.1830309792755, 'matchScore': 0, 'ageScore': 0.983030979275463, 'richnessScore': 2}",
+  "timeStamp": "2026-12-18T23:44:54Z",
+  "title": "IT & Compliance Operations Lead",
+  "url": "https://jobs.lever.co/ethena/43cbbee0-d7c1-4f70-b731-ba7eeea75ab6",
+  "jobId": "43cbbee0-d7c1-4f70-b731-ba7eeea75ab6",
+  "remote": true,
+  "hybrid": false,
+  "scores": "{'score': 1001.1832042292828, 'matchScore': 0, 'ageScore': 0.9832042292827932, 'richnessScore': 2}",
   "atsJobs": [],
   "matchingTalent": "{'count': 0, 'matches': []}",
   "jobSeniorities": [
+   {
+    "id": "mid",
+    "label": "Mid",
+    "value": "mid"
+   },
    {
     "id": "senior",
     "label": "Senior",
@@ -345,6 +312,7 @@
    }
   ],
   "jobSeniorityIds": [
+   "mid",
    "senior"
   ],
   "isFeatured": false

@@ -1,6 +1,6 @@
 {
  "board": "sequoia",
- "run": "2026-12-19T06:31:07Z",
+ "run": "2026-12-19T13:24:29Z",
  "homepage": {
   "status": 200,
   "bytes": 20389
@@ -42,7 +42,7 @@
  ],
  "cookies": {
   "session": "eyJmbGFzaC\u2026",
-  "session.sig": "2Coht994CC\u2026",
+  "session.sig": "v1rB-NHvlQ\u2026",
   "AWSALBAPP-0": "AAAAAAAAAA\u2026",
   "AWSALBAPP-1": "_remove_",
   "AWSALBAPP-2": "_remove_",
@@ -127,7 +127,7 @@
   ],
   "meta": {
    "size": 100,
-   "sequence": "eyJfaWQiOiAiZjA3YTA4NGNiOWQxYjdmYzE2ZTA0ZGQ3NGU2ZWMwNjQiLCAic2NvcmUiOiAxLjE1Mjk3MjE3MjIyODAwOTN9"
+   "sequence": "eyJfaWQiOiAiNjdkZWY2NzFlOGQ4YjM0NmZhYWEzN2Y4MGVlNzkwMGEiLCAic2NvcmUiOiAxLjE0MjI3MjA4MzAyNjIzNDV9"
   },
   "job_keys": [
    "applicationWindow",
@@ -144,184 +144,165 @@
    "consultant",
    "contractor",
    "departments",
-   "fundingLV",
    "hybrid",
    "isFeatured",
    "jobFunctions",
    "jobId",
-   "jobSeniorities"
+   "jobSeniorities",
+   "jobSeniorityIds"
   ],
   "job_count": 100
  },
  "sample_job": {
   "applicationWindow": "{'status': 'accepting'}",
-  "applyUrl": "https://www.comeet.com/jobs/cyera/17.008/revenue-operations-analyst/FF.577",
-  "companyDomain": "cyera.io",
-  "companyLogos": "{'manual': {'height': 160, 'src': 'https://dzh2zima160vx.cloudfront.net/logo/ec6d92aec09bf6716dbbd9d50089a4ec_208_160?Expires=1861920000&Signature=hr9QoUI4iKYF8Hn~HoiixG3elVHvWPoII2QRBQjO8zeSQJpeGQNuP",
-  "companyId": "Cyera",
-  "companySlug": "cyera",
-  "companyName": "Cyera",
-  "companyStaffCount": 1776,
+  "applyUrl": "https://jobs.lever.co/goodeggs/0a414f30-87c2-48a8-b27c-0c135602fed3?lever-source%5B%5D=jobs.sequoiacap.com",
+  "companyDomain": "goodeggs.com",
+  "companyLogos": "{'manual': {'height': 160, 'src': 'https://dzh2zima160vx.cloudfront.net/logo/3bed86466e8c8f430079fbe0b2699783_176_160?Expires=1861920000&Signature=nuvHW3n5l4FD5LhZOLslDWnOwrhcXRr-zAGK-8JYq0rz3ufksgjpV",
+  "companyId": "Good Eggs",
+  "companySlug": "good-eggs",
+  "companyName": "Good Eggs",
+  "companyStaffCount": 369,
   "considerHosted": false,
   "departments": [
-   "Sales"
+   "Marketing & Merchandising"
   ],
   "jobTypes": [
    {
-    "id": "revenue-operations",
-    "label": "Revenue Operations",
-    "value": "revenue-operations"
+    "id": "social-media-manager",
+    "label": "Social Media Manager",
+    "value": "social-media-manager"
    },
    {
-    "id": "Analyst",
-    "label": "Analyst",
-    "value": "Analyst"
+    "id": "freelance",
+    "label": "Contractor",
+    "value": "freelance"
    }
   ],
   "jobFunctions": [
    {
-    "id": "Analyst",
-    "label": "Analyst",
-    "value": "Analyst"
+    "id": "Marketing",
+    "label": "Marketing",
+    "value": "Marketing"
    }
   ],
   "locations": [
-   "NY Metro (US)"
+   "Oakland, California"
   ],
   "normalizedLocations": [
    {
-    "id": "New York, New York",
-    "label": "New York, New York",
-    "value": "New York, New York"
+    "id": "Oakland, California",
+    "label": "Oakland, California",
+    "value": "Oakland, California"
    }
   ],
-  "salary": "{'period': {'label': 'Year', 'value': 'year'}, 'minValue': 60000, 'maxValue': 80000, 'currency': {'label': 'USD', 'value': 'USD'}, 'isOriginal': True}",
+  "salary": "{'period': {'label': 'Hour', 'value': 'hour'}, 'minValue': 40, 'maxValue': 60, 'currency': {'label': 'USD', 'value': 'USD'}, 'isOriginal': True}",
   "skills": [
    {
-    "id": "resume:Business Intelligence",
-    "label": "Business Intelligence",
-    "value": "resume:Business Intelligence"
+    "id": "resume:Graphics",
+    "label": "Graphics",
+    "value": "resume:Graphics"
    },
    {
-    "id": "resume:Revenue Operations",
-    "label": "Revenue Operations",
-    "value": "resume:Revenue Operations"
+    "id": "resume:Sketch App",
+    "label": "Sketch App",
+    "value": "resume:Sketch App"
    },
    {
-    "id": "resume:Enterprise Software",
-    "label": "Enterprise Software",
-    "value": "resume:Enterprise Software"
+    "id": "resume:Scheduling",
+    "label": "Scheduling",
+    "value": "resume:Scheduling"
    },
    {
-    "id": "resume:Follow through",
-    "label": "Follow through",
-    "value": "resume:Follow through"
+    "id": "resume:Farming",
+    "label": "Farming",
+    "value": "resume:Farming"
    },
    {
-    "id": "resume:SQL",
-    "label": "SQL",
-    "value": "resume:SQL"
+    "id": "resume:Social Media",
+    "label": "Social Media",
+    "value": "resume:Social Media"
    }
   ],
   "requiredSkills": [
    {
-    "id": "resume:Business Intelligence",
-    "label": "Business Intelligence",
-    "value": "resume:Business Intelligence"
+    "id": "resume:Graphics",
+    "label": "Graphics",
+    "value": "resume:Graphics"
    },
    {
-    "id": "resume:Revenue Operations",
-    "label": "Revenue Operations",
-    "value": "resume:Revenue Operations"
+    "id": "resume:Sketch App",
+    "label": "Sketch App",
+    "value": "resume:Sketch App"
    },
    {
-    "id": "resume:Enterprise Software",
-    "label": "Enterprise Software",
-    "value": "resume:Enterprise Software"
+    "id": "resume:Scheduling",
+    "label": "Scheduling",
+    "value": "resume:Scheduling"
    }
   ],
   "preferredSkills": [
    {
-    "id": "resume:Follow through",
-    "label": "Follow through",
-    "value": "resume:Follow through"
+    "id": "resume:Farming",
+    "label": "Farming",
+    "value": "resume:Farming"
    },
    {
-    "id": "resume:SQL",
-    "label": "SQL",
-    "value": "resume:SQL"
-   },
-   {
-    "id": "resume:Spreadsheets",
-    "label": "Spreadsheets",
-    "value": "resume:Spreadsheets"
-   },
-   {
-    "id": "resume:Automation",
-    "label": "Automation",
-    "value": "resume:Automation"
-   },
-   {
-    "id": "resume:Modeling",
-    "label": "Modeling",
-    "value": "resume:Modeling"
+    "id": "resume:Social Media",
+    "label": "Social Media",
+    "value": "resume:Social Media"
    }
   ],
   "manager": false,
   "consultant": false,
-  "contractor": false,
-  "considerLevels": [],
-  "minYearsExp": 0,
-  "maxYearsExp": 2,
+  "contractor": true,
+  "considerLevels": [
+   [
+    3,
+    4
+   ],
+   [
+    5,
+    6
+   ]
+  ],
   "regions": [
+   {
+    "id": "West Coast",
+    "label": "West Coast",
+    "value": "West Coast"
+   },
+   {
+    "id": "Pacific States",
+    "label": "Pacific States",
+    "value": "Pacific States"
+   },
    {
     "id": "North America",
     "label": "North America",
     "value": "North America"
-   },
-   {
-    "id": "East Coast",
-    "label": "East Coast",
-    "value": "East Coast"
-   },
-   {
-    "id": "Northeast",
-    "label": "Northeast",
-    "value": "Northeast"
-   },
-   {
-    "id": "Mid Atlantic",
-    "label": "Mid Atlantic",
-    "value": "Mid Atlantic"
    }
   ],
   "stages": [
    {
-    "id": "1000+ employees",
-    "label": "1000+ employees",
-    "value": "1000+ employees"
-   },
-   {
-    "id": "Growth",
-    "label": "Growth",
-    "value": "Growth"
+    "id": "100-1000 employees",
+    "label": "100-1000 employees",
+    "value": "100-1000 employees"
    }
   ],
-  "fundingLV": "{'id': 'Growth', 'label': 'Growth', 'value': 'Growth'}",
   "markets": [
    {
-    "id": "Computer & Network Security",
-    "label": "Computer & Network Security",
-    "value": "Computer & Network Security"
+    "id": "Food & Beverages",
+    "label": "Food & Beverages",
+    "value": "Food & Beverages"
    }
   ],
-  "timeStamp": "2026-12-18T21:43:03Z",
-  "title": "Revenue Operations Analyst",
-  "url": "https://www.comeet.com/jobs/cyera/17.008/revenue-operations-analyst/FF.577",
-  "jobId": "FF.577",
+  "timeStamp": "2026-12-19T00:51:20Z",
+  "title": "Social Media Manager (Part-Time)",
+  "url": "https://jobs.lever.co/goodeggs/0a414f30-87c2-48a8-b27c-0c135602fed3",
+  "jobId": "0a414f30-87c2-48a8-b27c-0c135602fed3",
   "remote": false,
   "hybrid": false,
-  "scores": "{'score': 1001.1974574768291, 'matchScore': 0, 'ageScore': 0.9974574768290895, 'richnessScore': 2}",
+  "scores": "{'score': 1001.1848622602959, 'matchScore': 0, 'ageScore': 0.9848622602959105, 'richnessScore': 2}",
   "atsJobs": [],
   "matchingTalent": "{'count': 0, 'matches': []}",
   "jobSeniorities": [
@@ -329,10 +310,16 @@
     "id": "mid",
     "label": "Mid",
     "value": "mid"
+   },
+   {
+    "id": "manager",
+    "label": "Manager/Senior Manager",
+    "value": "manager"
    }
   ],
   "jobSeniorityIds": [
-   "mid"
+   "mid",
+   "manager"
   ],
   "isFeatured": false
  },

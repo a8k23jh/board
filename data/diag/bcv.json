@@ -1,6 +1,6 @@
 {
  "board": "bcv",
- "run": "2026-12-19T06:31:07Z",
+ "run": "2026-12-19T13:24:29Z",
  "homepage": {
   "status": 200,
   "bytes": 20865
@@ -50,7 +50,7 @@
  ],
  "cookies": {
   "session": "eyJmbGFzaC\u2026",
-  "session.sig": "47j-9bOW9N\u2026",
+  "session.sig": "sHVBLFV7fF\u2026",
   "AWSALBAPP-0": "AAAAAAAAAA\u2026",
   "AWSALBAPP-1": "_remove_",
   "AWSALBAPP-2": "_remove_",
@@ -90,37 +90,37 @@
   {
    "variant": "query.searchQuery+promote",
    "jobs": 100,
-   "kw_hit_rate": 0.0
+   "kw_hit_rate": 0.01
   },
   {
    "variant": "query.searchQuery",
    "jobs": 100,
-   "kw_hit_rate": 0.0
+   "kw_hit_rate": 0.01
   },
   {
    "variant": "query.search",
    "jobs": 100,
-   "kw_hit_rate": 0.0
+   "kw_hit_rate": 0.01
   },
   {
    "variant": "query.text",
    "jobs": 100,
-   "kw_hit_rate": 0.0
+   "kw_hit_rate": 0.01
   },
   {
    "variant": "query.q",
    "jobs": 100,
-   "kw_hit_rate": 0.0
+   "kw_hit_rate": 0.01
   },
   {
    "variant": "top.searchQuery",
    "jobs": 100,
-   "kw_hit_rate": 0.0
+   "kw_hit_rate": 0.01
   },
   {
    "variant": "query.keywords",
    "jobs": 100,
-   "kw_hit_rate": 0.0
+   "kw_hit_rate": 0.01
   }
  ],
  "response_shape": {
@@ -135,7 +135,7 @@
   ],
   "meta": {
    "size": 100,
-   "sequence": "eyJfaWQiOiAiZDRjZTlhZTA4NzdlNDkyMWFhYmEyZWRjM2I1MDcyMjUiLCAic2NvcmUiOiAxLjEwMDk3Nzk5OTQ4MDcwOTh9"
+   "sequence": "eyJfaWQiOiAiODYyNDFhY2I3MmJkMWIyYmJlNGFhMjU1ZTEzOGMxZDgiLCAic2NvcmUiOiAxLjA5Nzk1MDkyMjE5MjkwMTF9"
   },
   "job_keys": [
    "applicationWindow",
@@ -163,137 +163,143 @@
  },
  "sample_job": {
   "applicationWindow": "{'status': 'accepting'}",
-  "applyUrl": "https://job-boards.greenhouse.io/veranahealth/jobs/8984036002",
-  "companyDomain": "veranahealth.com",
-  "companyLogos": "{'manual': {'height': 160, 'src': 'https://dzh2zima160vx.cloudfront.net/logo/df1f6a9fca9e11a55b49809feef4e45a_320_160?Expires=1861920000&Signature=OVukEvDasDCJxvocgxb0qCFVmRc660pzp5MzMlneOBpT6MOcWrV0J",
-  "companyId": "Verana Health",
-  "companySlug": "verana-health",
-  "companyName": "Verana Health",
-  "companyStaffCount": 186,
+  "applyUrl": "https://job-boards.greenhouse.io/cssmerge/jobs/8994316002",
+  "companyDomain": "atoms.co",
+  "companyLogos": "{'manual': {'height': 160, 'src': 'https://dzh2zima160vx.cloudfront.net/logo/3cc9893803603be8019577b22d13305b_224_160?Expires=1861920000&Signature=KjP2~ozJDSSgsg4QEhzSo8TfSjXjFt4hzi8III0z1uF0gf-SIQo~5",
+  "companyId": "Atoms co",
+  "companySlug": "atoms-co",
+  "companyName": "Atoms",
+  "companyStaffCount": 1040,
   "considerHosted": false,
   "departments": [
-   "Engineering"
+   "Construction"
   ],
   "jobTypes": [
    {
-    "id": "backend-engineer",
-    "label": "Backend Engineer",
-    "value": "backend-engineer"
+    "id": "people-manager",
+    "label": "People Manager",
+    "value": "people-manager"
+   },
+   {
+    "id": "real-estate",
+    "label": "Real Estate Professional",
+    "value": "real-estate"
    }
   ],
   "jobFunctions": [
    {
-    "id": "Engineering",
-    "label": "Engineering",
-    "value": "Engineering"
+    "id": "Sales",
+    "label": "Sales",
+    "value": "Sales"
    }
   ],
   "locations": [
-   "New York, New York, United States, San Francisco, California, United States"
+   "Austin, TX"
   ],
   "normalizedLocations": [
    {
-    "id": "San Francisco, California",
-    "label": "San Francisco, California",
-    "value": "San Francisco, California"
+    "id": "Austin, Texas",
+    "label": "Austin, Texas",
+    "value": "Austin, Texas"
    }
   ],
-  "salary": "{'period': {'label': 'Year', 'value': 'year'}, 'minValue': 141600, 'maxValue': 200000, 'currency': {'label': 'USD', 'value': 'USD'}, 'isOriginal': True}",
+  "salary": "{'period': {'label': 'Year', 'value': 'year'}, 'minValue': 150000, 'maxValue': 200000, 'currency': {'label': 'USD', 'value': 'USD'}, 'isOriginal': True}",
   "skills": [
-   {
-    "id": "resume:Google Cloud Platform",
-    "label": "Google Cloud Platform",
-    "value": "resume:Google Cloud Platform"
-   },
-   {
-    "id": "resume:SQL",
-    "label": "SQL",
-    "value": "resume:SQL"
-   },
-   {
-    "id": "resume:Apache Kafka",
-    "label": "Apache Kafka",
-    "value": "resume:Apache Kafka"
-   },
-   {
-    "id": "resume:C#",
-    "label": "C#",
-    "value": "resume:C#"
-   },
-   {
-    "id": "resume:Elixir",
-    "label": "Elixir",
-    "value": "resume:Elixir"
-   }
-  ],
-  "requiredSkills": [
-   {
-    "id": "resume:Google Cloud Platform",
-    "label": "Google Cloud Platform",
-    "value": "resume:Google Cloud Platform"
-   },
-   {
-    "id": "resume:SQL",
-    "label": "SQL",
-    "value": "resume:SQL"
-   },
-   {
-    "id": "resume:Apache Kafka",
-    "label": "Apache Kafka",
-    "value": "resume:Apache Kafka"
-   }
-  ],
-  "preferredSkills": [
-   {
-    "id": "resume:C#",
-    "label": "C#",
-    "value": "resume:C#"
-   },
-   {
-    "id": "resume:Elixir",
-    "label": "Elixir",
-    "value": "resume:Elixir"
-   },
    {
     "id": "resume:Infrastructure",
     "label": "Infrastructure",
     "value": "resume:Infrastructure"
    },
    {
-    "id": "resume:Amazon SQS",
-    "label": "Amazon SQS",
-    "value": "resume:Amazon SQS"
+    "id": "resume:Cross-functional Team Leadership",
+    "label": "Cross-functional Team Leadership",
+    "value": "resume:Cross-functional Team Leadership"
    },
    {
-    "id": "resume:TypeScript",
-    "label": "TypeScript",
-    "value": "resume:TypeScript"
+    "id": "resume:Project Management",
+    "label": "Project Management",
+    "value": "resume:Project Management"
+   },
+   {
+    "id": "resume:Zoning",
+    "label": "Zoning",
+    "value": "resume:Zoning"
+   },
+   {
+    "id": "resume:Real Estate",
+    "label": "Real Estate",
+    "value": "resume:Real Estate"
    }
   ],
-  "manager": false,
+  "requiredSkills": [
+   {
+    "id": "resume:Infrastructure",
+    "label": "Infrastructure",
+    "value": "resume:Infrastructure"
+   },
+   {
+    "id": "resume:Cross-functional Team Leadership",
+    "label": "Cross-functional Team Leadership",
+    "value": "resume:Cross-functional Team Leadership"
+   },
+   {
+    "id": "resume:Project Management",
+    "label": "Project Management",
+    "value": "resume:Project Management"
+   }
+  ],
+  "preferredSkills": [
+   {
+    "id": "resume:Zoning",
+    "label": "Zoning",
+    "value": "resume:Zoning"
+   },
+   {
+    "id": "resume:Real Estate",
+    "label": "Real Estate",
+    "value": "resume:Real Estate"
+   },
+   {
+    "id": "resume:Decision-Making",
+    "label": "Decision-Making",
+    "value": "resume:Decision-Making"
+   },
+   {
+    "id": "resume:State & Local",
+    "label": "State & Local",
+    "value": "resume:State & Local"
+   },
+   {
+    "id": "resume:Vendor Management",
+    "label": "Vendor Management",
+    "value": "resume:Vendor Management"
+   }
+  ],
+  "manager": true,
   "consultant": false,
   "contractor": false,
   "considerLevels": [
    [
-    3,
-    4
-   ],
-   [
     5,
     6
+   ],
+   [
+    7,
+    8
    ]
   ],
-  "minYearsExp": 6,
+  "minYearsExp": 10,
+  "maxYearsExp": 15,
   "regions": [
    {
-    "id": "Pacific States",
-    "label": "Pacific States",
-    "value": "Pacific States"
+    "id": "West South",
+    "label": "Southwestern US",
+    "value": "West South"
    },
    {
-    "id": "West Coast",
-    "label": "West Coast",
-    "value": "West Coast"
+    "id": "Central US",
+    "label": "Central US",
+    "value": "Central US"
    },
    {
     "id": "North America",
@@ -303,9 +309,9 @@
   ],
   "stages": [
    {
-    "id": "100-1000 employees",
-    "label": "100-1000 employees",
-    "value": "100-1000 employees"
+    "id": "1000+ employees",
+    "label": "1000+ employees",
+    "value": "1000+ employees"
    },
    {
     "id": "Growth",
@@ -316,40 +322,34 @@
   "fundingLV": "{'id': 'Growth', 'label': 'Growth', 'value': 'Growth'}",
   "markets": [
    {
-    "id": "Data & Analytics",
-    "label": "Data & Analytics",
-    "value": "Data & Analytics"
+    "id": "Automation & Robotics",
+    "label": "Automation & Robotics",
+    "value": "Automation & Robotics"
    },
    {
-    "id": "Hospital & Health Care",
-    "label": "Hospital & Health Care",
-    "value": "Hospital & Health Care"
+    "id": "Logistics and Supply Chain",
+    "label": "Logistics and Supply Chain",
+    "value": "Logistics and Supply Chain"
    }
   ],
-  "timeStamp": "2026-12-18T17:23:50Z",
-  "title": "Staff Backend Engineer, Platform",
-  "url": "https://job-boards.greenhouse.io/veranahealth/jobs/8984036002",
-  "jobId": "8984036002",
-  "remote": true,
+  "timeStamp": "2026-12-18T21:11:45Z",
+  "title": "Real Estate Development Manager",
+  "url": "https://job-boards.greenhouse.io/cssmerge/jobs/8994316002",
+  "jobId": "8994316002",
+  "remote": false,
   "hybrid": false,
-  "scores": "{'score': 1001.1913581110316, 'matchScore': 0, 'ageScore': 0.9913581110316358, 'richnessScore': 2}",
+  "scores": "{'score': 1001.1800862978095, 'matchScore': 0, 'ageScore': 0.9800862978094136, 'richnessScore': 2}",
   "atsJobs": [],
   "matchingTalent": "{'count': 0, 'matches': []}",
   "jobSeniorities": [
    {
-    "id": "mid",
-    "label": "Mid",
-    "value": "mid"
-   },
-   {
-    "id": "senior",
-    "label": "Senior",
-    "value": "senior"
+    "id": "manager",
+    "label": "Manager/Senior Manager",
+    "value": "manager"
    }
   ],
   "jobSeniorityIds": [
-   "mid",
-   "senior"
+   "manager"
   ],
   "isFeatured": false
  },
