@@ -1,6 +1,6 @@
 {
  "board": "ivp",
- "run": "2026-12-18T20:41:38Z",
+ "run": "2026-12-19T00:43:04Z",
  "homepage": {
   "status": 200,
   "bytes": 19672
@@ -26,7 +26,7 @@
  ],
  "cookies": {
   "session": "eyJmbGFzaC\u2026",
-  "session.sig": "nYwS_lorM3\u2026",
+  "session.sig": "L6YMi6jVcn\u2026",
   "AWSALBAPP-0": "AAAAAAAAAA\u2026",
   "AWSALBAPP-1": "_remove_",
   "AWSALBAPP-2": "_remove_",
@@ -111,7 +111,7 @@
   ],
   "meta": {
    "size": 100,
-   "sequence": "eyJfaWQiOiAiYjAwNzgxM2Q0NzEwYjVlYTU4ZDk3ZTQ5YTg4MDlmMzUiLCAic2NvcmUiOiAxLjEyNjUxMzQxNTM0MTA0OTR9"
+   "sequence": "eyJfaWQiOiAiZjcyZWJiYzY5OWEzOTViODAxODAwZDQ0OTEzMzhjMzEiLCAic2NvcmUiOiAxLjEyNjgyNDI2NTMwMjA4MzJ9"
   },
   "job_keys": [
    "applicationWindow",
@@ -128,46 +128,36 @@
    "consultant",
    "contractor",
    "departments",
-   "fundingLV",
    "hybrid",
    "isFeatured",
    "jobFunctions",
    "jobId",
-   "jobSeniorities"
+   "jobSeniorities",
+   "jobSeniorityIds"
   ],
   "job_count": 100
  },
  "sample_job": {
   "applicationWindow": "{'status': 'accepting'}",
-  "applyUrl": "https://jobs.lever.co/pigment/54590fd0-21db-452c-8df7-0df9334ffe11?lever-source%5B%5D=careers.ivp.com",
-  "companyDomain": "pigment.com",
-  "companyLogos": "{'manual': {'height': 160, 'src': 'https://dzh2zima160vx.cloudfront.net/logo/d8454e7d73e0751aca5245ab594f64c5_272_160?Expires=1861920000&Signature=Scz9RpS4mWlxhSeX-qbas9xSYxTWdr3xQaV7RPNNsu4Q9WiQ2Yqrv",
-  "companyId": "Pigment",
-  "companySlug": "pigment",
-  "companyName": "Pigment",
-  "companyStaffCount": 826,
+  "applyUrl": "https://jobs.lever.co/aledade/797e906f-de6b-4f7b-b9f1-c1a5b26f6397?lever-source%5B%5D=careers.ivp.com",
+  "companyDomain": "aledade.com",
+  "companyLogos": "{'manual': {'height': 160, 'src': 'https://dzh2zima160vx.cloudfront.net/logo/bd2138c964bd6433d2b5ea9e1f86b4fe_208_160?Expires=1861920000&Signature=JIApJVTZcWDUh2ZJdjxx7LblqnyA0ExTC7wBbmfP7rRc5pkveyKXy",
+  "companyId": "Aledade",
+  "companySlug": "aledade",
+  "companyName": "Aledade",
+  "companyStaffCount": 1964,
   "considerHosted": false,
   "departments": [
-   "Tech"
+   "Technology"
   ],
   "jobTypes": [
    {
-    "id": "engineer",
-    "label": "Engineer",
-    "value": "engineer"
-   },
-   {
-    "id": "chief-of-staff",
-    "label": "Chief of Staff",
-    "value": "chief-of-staff"
+    "id": "platform-engineer",
+    "label": "Platform Engineer",
+    "value": "platform-engineer"
    }
   ],
   "jobFunctions": [
-   {
-    "id": "Administrative",
-    "label": "Administrative",
-    "value": "Administrative"
-   },
    {
     "id": "Engineering",
     "label": "Engineering",
@@ -175,148 +165,132 @@
    }
   ],
   "locations": [
-   "Paris"
+   "Remote, United States"
   ],
   "normalizedLocations": [
    {
-    "id": "Paris Area, France",
-    "label": "Paris, France",
-    "value": "Paris Area, France"
+    "id": "United States",
+    "label": "United States",
+    "value": "United States"
    }
   ],
-  "salary": "{'period': {'label': 'Year', 'value': 'year'}, 'minValue': 80000, 'maxValue': 110000, 'currency': {'label': 'EUR', 'value': 'EUR'}, 'isOriginal': True}",
+  "salary": "{'period': {'label': 'Year', 'value': 'year'}, 'minValue': 153000, 'maxValue': 207000, 'currency': {'label': 'USD', 'value': 'USD'}, 'isOriginal': True}",
   "skills": [
    {
-    "id": "resume:Legal Writing",
-    "label": "Legal Writing",
-    "value": "resume:Legal Writing"
+    "id": "resume:SOX",
+    "label": "SOX",
+    "value": "resume:SOX"
    },
    {
-    "id": "resume:Change Management",
-    "label": "Change Management",
-    "value": "resume:Change Management"
+    "id": "resume:Data Management",
+    "label": "Data Engineering",
+    "value": "resume:Data Management"
    },
    {
-    "id": "resume:Financial Planning",
-    "label": "Financial Planning",
-    "value": "resume:Financial Planning"
+    "id": "resume:ELT",
+    "label": "ELT",
+    "value": "resume:ELT"
    },
    {
-    "id": "resume:Finance",
-    "label": "Finance",
-    "value": "resume:Finance"
+    "id": "resume:Access Control",
+    "label": "Access Control",
+    "value": "resume:Access Control"
    },
    {
-    "id": "resume:Business Planning",
-    "label": "Business Planning",
-    "value": "resume:Business Planning"
+    "id": "resume:SQL",
+    "label": "SQL",
+    "value": "resume:SQL"
    }
   ],
   "requiredSkills": [
    {
-    "id": "resume:Legal Writing",
-    "label": "Legal Writing",
-    "value": "resume:Legal Writing"
+    "id": "resume:SOX",
+    "label": "SOX",
+    "value": "resume:SOX"
    },
    {
-    "id": "resume:Change Management",
-    "label": "Change Management",
-    "value": "resume:Change Management"
+    "id": "resume:Data Management",
+    "label": "Data Engineering",
+    "value": "resume:Data Management"
    },
    {
-    "id": "resume:Financial Planning",
-    "label": "Financial Planning",
-    "value": "resume:Financial Planning"
+    "id": "resume:ELT",
+    "label": "ELT",
+    "value": "resume:ELT"
    }
   ],
   "preferredSkills": [
    {
-    "id": "resume:Finance",
-    "label": "Finance",
-    "value": "resume:Finance"
+    "id": "resume:Access Control",
+    "label": "Access Control",
+    "value": "resume:Access Control"
    },
    {
-    "id": "resume:Business Planning",
-    "label": "Business Planning",
-    "value": "resume:Business Planning"
+    "id": "resume:SQL",
+    "label": "SQL",
+    "value": "resume:SQL"
    },
    {
-    "id": "resume:SaaS",
-    "label": "Software as a Service",
-    "value": "resume:SaaS"
+    "id": "resume:Clustering",
+    "label": "Clustering",
+    "value": "resume:Clustering"
    },
    {
-    "id": "resume:Human Resources",
-    "label": "Human Resources",
-    "value": "resume:Human Resources"
+    "id": "resume:Apache Kafka",
+    "label": "Apache Kafka",
+    "value": "resume:Apache Kafka"
    },
    {
-    "id": "resume:Valuation",
-    "label": "Valuation",
-    "value": "resume:Valuation"
+    "id": "resume:Warehouse Management",
+    "label": "Warehouse Management",
+    "value": "resume:Warehouse Management"
    }
   ],
   "manager": false,
   "consultant": false,
   "contractor": false,
-  "considerLevels": [],
+  "considerLevels": [
+   [
+    3,
+    4
+   ],
+   [
+    5,
+    6
+   ]
+  ],
+  "minYearsExp": 6,
   "regions": [
    {
-    "id": "EMEA",
-    "label": "EMEA",
-    "value": "EMEA"
-   },
-   {
-    "id": "Western Europe",
-    "label": "Western Europe",
-    "value": "Western Europe"
+    "id": "North America",
+    "label": "North America",
+    "value": "North America"
    }
   ],
   "stages": [
    {
-    "id": "100-1000 employees",
-    "label": "100-1000 employees",
-    "value": "100-1000 employees"
-   },
-   {
-    "id": "Growth",
-    "label": "Growth",
-    "value": "Growth"
+    "id": "1000+ employees",
+    "label": "1000+ employees",
+    "value": "1000+ employees"
    }
   ],
-  "fundingLV": "{'id': 'Growth', 'label': 'Growth', 'value': 'Growth'}",
   "markets": [
    {
-    "id": "AI",
-    "label": "AI",
-    "value": "AI"
-   },
-   {
-    "id": "Enterprise Software",
-    "label": "Enterprise Software",
-    "value": "Enterprise Software"
-   },
-   {
-    "id": "SaaS",
-    "label": "SaaS",
-    "value": "SaaS"
+    "id": "Hospital & Health Care",
+    "label": "Hospital & Health Care",
+    "value": "Hospital & Health Care"
    }
   ],
-  "timeStamp": "2026-12-18T11:12:17Z",
-  "title": "Chief of Staff to R&D",
-  "url": "https://jobs.lever.co/pigment/54590fd0-21db-452c-8df7-0df9334ffe11",
-  "jobId": "54590fd0-21db-452c-8df7-0df9334ffe11",
-  "remote": false,
+  "timeStamp": "2026-12-18T20:03:18Z",
+  "title": "Senior Data Platform Engineer II (Snowflake)",
+  "url": "https://jobs.lever.co/aledade/797e906f-de6b-4f7b-b9f1-c1a5b26f6397",
+  "jobId": "797e906f-de6b-4f7b-b9f1-c1a5b26f6397",
+  "remote": true,
   "hybrid": false,
-  "scores": "{'score': 1001.1911484456574, 'matchScore': 0, 'ageScore': 0.9911484456574075, 'richnessScore': 2}",
+  "scores": "{'score': 1001.1954485205189, 'matchScore': 0, 'ageScore': 0.9954485205189043, 'richnessScore': 2}",
   "atsJobs": [],
   "matchingTalent": "{'count': 0, 'matches': []}",
   "jobSeniorities": [
-   {
-    "id": "mid",
-    "label": "Mid",
-    "value": "mid"
-   },
    {
     "id": "senior",
     "label": "Senior",
@@ -324,7 +298,6 @@
    }
   ],
   "jobSeniorityIds": [
-   "mid",
    "senior"
   ],
   "isFeatured": false

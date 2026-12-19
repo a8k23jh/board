@@ -1,6 +1,6 @@
 {
  "board": "lightspeed",
- "run": "2026-12-18T20:41:38Z",
+ "run": "2026-12-19T00:43:04Z",
  "homepage": {
   "status": 200,
   "bytes": 21358
@@ -42,7 +42,7 @@
  ],
  "cookies": {
   "session": "eyJmbGFzaC\u2026",
-  "session.sig": "gr_u-XLBAx\u2026",
+  "session.sig": "nZLrime-x7\u2026",
   "AWSALBAPP-0": "AAAAAAAAAA\u2026",
   "AWSALBAPP-1": "_remove_",
   "AWSALBAPP-2": "_remove_",
@@ -127,7 +127,7 @@
   ],
   "meta": {
    "size": 100,
-   "sequence": "eyJfaWQiOiAiOWYxZDJiN2FiMDQ1NmRhMmRjNzBlMmViZDczZjQ3NDQiLCAic2NvcmUiOiAxLjE2MDY0OTI5NjMyMjkxNjd9"
+   "sequence": "eyJfaWQiOiAiMmY2YjlhZTkyZmRmYmJkNDM0OTU5OWZmZDU1ZTA1MjkiLCAic2NvcmUiOiAxLjE1NDM3MzA3NjE0NTgzMzN9"
   },
   "job_keys": [
    "applicationWindow",
@@ -155,120 +155,124 @@
  },
  "sample_job": {
   "applicationWindow": "{'status': 'accepting'}",
-  "applyUrl": "https://job-boards.greenhouse.io/pacificfusion/jobs/4558952009",
-  "companyDomain": "pacificfusion.com",
-  "companyLogos": "{'manual': {'height': 160, 'src': 'https://dzh2zima160vx.cloudfront.net/logo/b03cfced18b2da33b0a3c237ef4c8983_240_160?Expires=1861920000&Signature=gNCEw598G8Csv-cyRtGPVYQeuEfVHHzZ8r2Iaynyq7Hl5XNWmwg0F",
-  "companyId": "Pacific Fusion",
-  "companySlug": "pacific-fusion",
-  "companyName": "Pacific Fusion",
-  "companyStaffCount": 230,
+  "applyUrl": "https://www.comeet.com/jobs/cyera/17.008/revenue-operations-analyst/FF.577",
+  "companyDomain": "cyera.io",
+  "companyLogos": "{'manual': {'height': 160, 'src': 'https://dzh2zima160vx.cloudfront.net/logo/ec6d92aec09bf6716dbbd9d50089a4ec_208_160?Expires=1861920000&Signature=hr9QoUI4iKYF8Hn~HoiixG3elVHvWPoII2QRBQjO8zeSQJpeGQNuP",
+  "companyId": "Cyera",
+  "companySlug": "cyera",
+  "companyName": "Cyera",
+  "companyStaffCount": 1776,
   "considerHosted": false,
   "departments": [
-   "Finance"
+   "Sales"
   ],
   "jobTypes": [
    {
-    "id": "lead",
-    "label": "Lead",
-    "value": "lead"
+    "id": "revenue-operations",
+    "label": "Revenue Operations",
+    "value": "revenue-operations"
+   },
+   {
+    "id": "Analyst",
+    "label": "Analyst",
+    "value": "Analyst"
    }
   ],
-  "jobFunctions": [],
+  "jobFunctions": [
+   {
+    "id": "Analyst",
+    "label": "Analyst",
+    "value": "Analyst"
+   }
+  ],
   "locations": [
-   "San Leandro, CA"
+   "NY Metro (US)"
   ],
   "normalizedLocations": [
    {
-    "id": "San Leandro, California",
-    "label": "San Leandro, California",
-    "value": "San Leandro, California"
+    "id": "New York, New York",
+    "label": "New York, New York",
+    "value": "New York, New York"
    }
   ],
-  "salary": "{'period': {'label': 'Year', 'value': 'year'}, 'minValue': 150000, 'maxValue': 160000, 'currency': {'label': 'USD', 'value': 'USD'}, 'isOriginal': True}",
+  "salary": "{'period': {'label': 'Year', 'value': 'year'}, 'minValue': 60000, 'maxValue': 80000, 'currency': {'label': 'USD', 'value': 'USD'}, 'isOriginal': True}",
   "skills": [
    {
-    "id": "resume:Spreadsheets",
-    "label": "Spreadsheets",
-    "value": "resume:Spreadsheets"
+    "id": "resume:Business Intelligence",
+    "label": "Business Intelligence",
+    "value": "resume:Business Intelligence"
    },
    {
-    "id": "resume:Decision-Making",
-    "label": "Decision-Making",
-    "value": "resume:Decision-Making"
+    "id": "resume:Revenue Operations",
+    "label": "Revenue Operations",
+    "value": "resume:Revenue Operations"
    },
    {
-    "id": "resume:Fusion",
-    "label": "Fusion",
-    "value": "resume:Fusion"
+    "id": "resume:Enterprise Software",
+    "label": "Enterprise Software",
+    "value": "resume:Enterprise Software"
    },
    {
-    "id": "resume:Export Control Compliance",
-    "label": "Export Control Compliance",
-    "value": "resume:Export Control Compliance"
+    "id": "resume:Follow through",
+    "label": "Follow through",
+    "value": "resume:Follow through"
    },
    {
-    "id": "resume:Cross-functional Team Leadership",
-    "label": "Cross-functional Team Leadership",
-    "value": "resume:Cross-functional Team Leadership"
+    "id": "resume:SQL",
+    "label": "SQL",
+    "value": "resume:SQL"
    }
   ],
   "requiredSkills": [
    {
+    "id": "resume:Business Intelligence",
+    "label": "Business Intelligence",
+    "value": "resume:Business Intelligence"
+   },
+   {
+    "id": "resume:Revenue Operations",
+    "label": "Revenue Operations",
+    "value": "resume:Revenue Operations"
+   },
+   {
+    "id": "resume:Enterprise Software",
+    "label": "Enterprise Software",
+    "value": "resume:Enterprise Software"
+   }
+  ],
+  "preferredSkills": [
+   {
+    "id": "resume:Follow through",
+    "label": "Follow through",
+    "value": "resume:Follow through"
+   },
+   {
+    "id": "resume:SQL",
+    "label": "SQL",
+    "value": "resume:SQL"
+   },
+   {
     "id": "resume:Spreadsheets",
     "label": "Spreadsheets",
     "value": "resume:Spreadsheets"
    },
    {
-    "id": "resume:Decision-Making",
-    "label": "Decision-Making",
-    "value": "resume:Decision-Making"
+    "id": "resume:Automation",
+    "label": "Automation",
+    "value": "resume:Automation"
    },
    {
-    "id": "resume:Fusion",
-    "label": "Fusion",
-    "value": "resume:Fusion"
-   }
-  ],
-  "preferredSkills": [
-   {
-    "id": "resume:Export Control Compliance",
-    "label": "Export Control Compliance",
-    "value": "resume:Export Control Compliance"
-   },
-   {
-    "id": "resume:Cross-functional Team Leadership",
-    "label": "Cross-functional Team Leadership",
-    "value": "resume:Cross-functional Team Leadership"
-   },
-   {
-    "id": "resume:Climate Change",
-    "label": "Climate Change",
-    "value": "resume:Climate Change"
-   },
-   {
-    "id": "resume:Finance",
-    "label": "Finance",
-    "value": "resume:Finance"
-   },
-   {
-    "id": "resume:Cash Flow",
-    "label": "Cash Flow",
-    "value": "resume:Cash Flow"
+    "id": "resume:Modeling",
+    "label": "Modeling",
+    "value": "resume:Modeling"
    }
   ],
   "manager": false,
   "consultant": false,
   "contractor": false,
-  "considerLevels": [
-   [
-    3,
-    4
-   ],
-   [
-    5,
-    6
-   ]
-  ],
+  "considerLevels": [],
+  "minYearsExp": 0,
+  "maxYearsExp": 2,
   "regions": [
    {
     "id": "North America",
@@ -276,48 +280,48 @@
     "value": "North America"
    },
    {
-    "id": "West Coast",
-    "label": "West Coast",
-    "value": "West Coast"
+    "id": "East Coast",
+    "label": "East Coast",
+    "value": "East Coast"
    },
    {
-    "id": "Pacific States",
-    "label": "Pacific States",
-    "value": "Pacific States"
+    "id": "Northeast",
+    "label": "Northeast",
+    "value": "Northeast"
+   },
+   {
+    "id": "Mid Atlantic",
+    "label": "Mid Atlantic",
+    "value": "Mid Atlantic"
    }
   ],
   "stages": [
    {
-    "id": "100-1000 employees",
-    "label": "100-1000 employees",
-    "value": "100-1000 employees"
+    "id": "1000+ employees",
+    "label": "1000+ employees",
+    "value": "1000+ employees"
    },
    {
-    "id": "Series A",
-    "label": "Series A",
-    "value": "Series A"
+    "id": "Growth",
+    "label": "Growth",
+    "value": "Growth"
    }
   ],
-  "fundingLV": "{'id': 'Series A', 'label': 'Series A', 'value': 'Series A'}",
+  "fundingLV": "{'id': 'Growth', 'label': 'Growth', 'value': 'Growth'}",
   "markets": [
    {
-    "id": "Energy",
-    "label": "Energy",
-    "value": "Energy"
-   },
-   {
-    "id": "Renewables & Environment",
-    "label": "Renewables & Environment",
-    "value": "Renewables & Environment"
+    "id": "Computer & Network Security",
+    "label": "Computer & Network Security",
+    "value": "Computer & Network Security"
    }
   ],
-  "timeStamp": "2026-12-18T08:50:28Z",
-  "title": "Capital Planning Lead",
-  "url": "https://job-boards.greenhouse.io/pacificfusion/jobs/4558952009",
-  "jobId": "4558952009",
+  "timeStamp": "2026-12-18T21:43:03Z",
+  "title": "Revenue Operations Analyst",
+  "url": "https://www.comeet.com/jobs/cyera/17.008/revenue-operations-analyst/FF.577",
+  "jobId": "FF.577",
   "remote": false,
   "hybrid": false,
-  "scores": "{'score': 1001.1879412536682, 'matchScore': 0, 'ageScore': 0.9879412536682098, 'richnessScore': 2}",
+  "scores": "{'score': 1001.1974574768291, 'matchScore': 0, 'ageScore': 0.9974574768290895, 'richnessScore': 2}",
   "atsJobs": [],
   "matchingTalent": "{'count': 0, 'matches': []}",
   "jobSeniorities": [
@@ -325,16 +329,10 @@
     "id": "mid",
     "label": "Mid",
     "value": "mid"
-   },
-   {
-    "id": "senior",
-    "label": "Senior",
-    "value": "senior"
    }
   ],
   "jobSeniorityIds": [
-   "mid",
-   "senior"
+   "mid"
   ],
   "isFeatured": false
  },
