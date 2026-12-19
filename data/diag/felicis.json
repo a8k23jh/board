@@ -1,6 +1,6 @@
 {
  "board": "felicis",
- "run": "2026-12-19T00:43:04Z",
+ "run": "2026-12-19T06:31:07Z",
  "homepage": {
   "status": 200,
   "bytes": 25408
@@ -29,12 +29,12 @@
    "slug": "felicis",
    "csrf_header": "x-csrf-token",
    "status": 200,
-   "body_head": "{\"version\":{\"client\":{\"git\":\"0031b4963a53db33d12aa06fc3524debfd203616\",\"date\":\"2026-12-17T19:31:19.451Z\"},\"server\":{\"git\":\"0031b4963a53db33d12aa06fc3524debfd203616\",\"date\":\"2026-12-17T19:31:19.451Z\"}}"
+   "body_head": "{\"version\":{\"client\":{\"git\":\"f4be28ec50231a323fdbb8440011e4d1379f7652\",\"date\":\"2026-12-19T01:23:57.937Z\"},\"server\":{\"git\":\"f4be28ec50231a323fdbb8440011e4d1379f7652\",\"date\":\"2026-12-19T01:23:57.937Z\"}}"
   }
  ],
  "cookies": {
   "session": "eyJmbGFzaC\u2026",
-  "session.sig": "PUQIujWVsT\u2026",
+  "session.sig": "clKI-lbmJr\u2026",
   "AWSALBAPP-0": "AAAAAAAAAA\u2026",
   "AWSALBAPP-1": "_remove_",
   "AWSALBAPP-2": "_remove_",
@@ -119,7 +119,7 @@
   ],
   "meta": {
    "size": 100,
-   "sequence": "eyJfaWQiOiAiZmZkZDA5YzM0NWMyOGEwNjFmMWQ3OGZmYWZlZmI4OGMiLCAic2NvcmUiOiAxLjEwMDU1NTE4Mjc0NjUyNzl9"
+   "sequence": "eyJfaWQiOiAiZTM0NjE0MWY2NzI2OTU2YjhmNGJjMzgwZmI4YjZjYjAiLCAic2NvcmUiOiAxLjA5MjMyNzgwODEyMzQ1Njl9"
   },
   "job_keys": [
    "applicationWindow",
@@ -180,11 +180,6 @@
   ],
   "normalizedLocations": [
    {
-    "id": "Toronto, Ontario, Canada",
-    "label": "Toronto",
-    "value": "Toronto, Ontario, Canada"
-   },
-   {
     "id": "New York",
     "label": "New York",
     "value": "New York"
@@ -198,24 +193,19 @@
     "id": "San Francisco, California",
     "label": "San Francisco, California",
     "value": "San Francisco, California"
+   },
+   {
+    "id": "Toronto, Ontario, Canada",
+    "label": "Toronto",
+    "value": "Toronto, Ontario, Canada"
    }
   ],
   "salary": "{'period': {'label': 'Year', 'value': 'year'}, 'minValue': 180625, 'maxValue': 228438, 'currency': {'label': 'USD', 'value': 'USD'}, 'isOriginal': True}",
   "skills": [
    {
-    "id": "resume:GraphQL",
-    "label": "GraphQL",
-    "value": "resume:GraphQL"
-   },
-   {
-    "id": "resume:Full Stack Development",
-    "label": "Full Stack Development",
-    "value": "resume:Full Stack Development"
-   },
-   {
-    "id": "resume:React.js",
-    "label": "React.js",
-    "value": "resume:React.js"
+    "id": "resume:Ruby on Rails",
+    "label": "Ruby on Rails",
+    "value": "resume:Ruby on Rails"
    },
    {
     "id": "resume:JavaScript",
@@ -223,21 +213,31 @@
     "value": "resume:JavaScript"
    },
    {
-    "id": "resume:Ruby on Rails",
-    "label": "Ruby on Rails",
-    "value": "resume:Ruby on Rails"
-   }
-  ],
-  "requiredSkills": [
+    "id": "resume:React.js",
+    "label": "React.js",
+    "value": "resume:React.js"
+   },
    {
     "id": "resume:GraphQL",
     "label": "GraphQL",
     "value": "resume:GraphQL"
    },
    {
-    "id": "resume:Full Stack Development",
-    "label": "Full Stack Development",
-    "value": "resume:Full Stack Development"
+    "id": "resume:Microsoft Certified Professional",
+    "label": "Microsoft Certified Professional",
+    "value": "resume:Microsoft Certified Professional"
+   }
+  ],
+  "requiredSkills": [
+   {
+    "id": "resume:Ruby on Rails",
+    "label": "Ruby on Rails",
+    "value": "resume:Ruby on Rails"
+   },
+   {
+    "id": "resume:JavaScript",
+    "label": "JavaScript",
+    "value": "resume:JavaScript"
    },
    {
     "id": "resume:React.js",
@@ -247,19 +247,19 @@
   ],
   "preferredSkills": [
    {
-    "id": "resume:JavaScript",
-    "label": "JavaScript",
-    "value": "resume:JavaScript"
-   },
-   {
-    "id": "resume:Ruby on Rails",
-    "label": "Ruby on Rails",
-    "value": "resume:Ruby on Rails"
+    "id": "resume:GraphQL",
+    "label": "GraphQL",
+    "value": "resume:GraphQL"
    },
    {
     "id": "resume:Microsoft Certified Professional",
     "label": "Microsoft Certified Professional",
     "value": "resume:Microsoft Certified Professional"
+   },
+   {
+    "id": "resume:Full Stack Development",
+    "label": "Full Stack Development",
+    "value": "resume:Full Stack Development"
    }
   ],
   "manager": false,
@@ -278,11 +278,6 @@
   "minYearsExp": 8,
   "regions": [
    {
-    "id": "Pacific States",
-    "label": "Pacific States",
-    "value": "Pacific States"
-   },
-   {
     "id": "North America",
     "label": "North America",
     "value": "North America"
@@ -296,6 +291,11 @@
     "id": "West Coast",
     "label": "West Coast",
     "value": "West Coast"
+   },
+   {
+    "id": "Pacific States",
+    "label": "Pacific States",
+    "value": "Pacific States"
    },
    {
     "id": "East Coast",
@@ -334,7 +334,7 @@
   "jobId": "8417572",
   "remote": false,
   "hybrid": true,
-  "scores": "{'score': 1001.1911515044086, 'matchScore': 0, 'ageScore': 0.9911515044085648, 'richnessScore': 2}",
+  "scores": "{'score': 1001.1830309792755, 'matchScore': 0, 'ageScore': 0.983030979275463, 'richnessScore': 2}",
   "atsJobs": [],
   "matchingTalent": "{'count': 0, 'matches': []}",
   "jobSeniorities": [
