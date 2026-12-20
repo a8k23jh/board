@@ -1,6 +1,6 @@
 {
  "board": "lightspeed",
- "run": "2026-12-20T06:39:16Z",
+ "run": "2026-12-20T13:34:20Z",
  "homepage": {
   "status": 200,
   "bytes": 21358
@@ -42,7 +42,7 @@
  ],
  "cookies": {
   "session": "eyJmbGFzaC\u2026",
-  "session.sig": "c2GAaOctF3\u2026",
+  "session.sig": "tr5iH0x96G\u2026",
   "AWSALBAPP-0": "AAAAAAAAAA\u2026",
   "AWSALBAPP-1": "_remove_",
   "AWSALBAPP-2": "_remove_",
@@ -127,7 +127,7 @@
   ],
   "meta": {
    "size": 100,
-   "sequence": "eyJfaWQiOiAiM2U3MWE0NjI0NjE2MDJlNTNlM2NkOTJkMGFjM2Y1MjUiLCAic2NvcmUiOiAxLjEzNzg1ODg4MjMyOTQ3NTN9"
+   "sequence": "eyJfaWQiOiAiMjhmY2RhM2VlNjc2Zjg3OGVmNDVhN2E5MzE0ZDY3NTIiLCAic2NvcmUiOiAxLjEyMzY1MDQ3NzE4MzY0Mn0="
   },
   "job_keys": [
    "applicationWindow",
@@ -144,31 +144,38 @@
    "consultant",
    "contractor",
    "departments",
+   "fundingLV",
    "hybrid",
    "isFeatured",
    "jobFunctions",
    "jobId",
-   "jobSeniorities",
-   "jobSeniorityIds"
+   "jobSeniorities"
   ],
   "job_count": 100
  },
  "sample_job": {
   "applicationWindow": "{'status': 'accepting'}",
-  "applyUrl": "https://www.linkedin.com/jobs/view/mechanical-engineer-at-science-4504197857",
-  "companyDomain": "science.xyz",
-  "companyLogos": "{'manual': {'height': 160, 'src': 'https://dzh2zima160vx.cloudfront.net/logo/2617d725b95ea3f155cd834ae5647c23_256_160?Expires=1861920000&Signature=raThcN~qQQGso7SbKxRkzW8bwiyA9WRh0yKqP4~q2bflkoM5qE4SU",
-  "companyId": "Science.xyz",
-  "companySlug": "science.xyz",
-  "companyName": "Science Corporation",
-  "companyStaffCount": 339,
+  "applyUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5332352007?gh_jid=5332352007",
+  "companyDomain": "anduril.com",
+  "companyLogos": "{'manual': {'height': 160, 'src': 'https://dzh2zima160vx.cloudfront.net/logo/1d88ae975c1da94cefaeb3234d6fb00f_238_160?Expires=1861920000&Signature=nPYp1JlJZNMHspk2VuS1aXOsrIHWSiYZCa1mo5aQgLIbL2xCLdDD0",
+  "companyId": "Anduril Industries",
+  "companySlug": "anduril-industries",
+  "companyName": "Anduril Industries",
+  "companyStaffCount": 10148,
   "considerHosted": false,
-  "departments": [],
+  "departments": [
+   "Manufacturing : Imaging Production : Imaging - Manufacturing"
+  ],
   "jobTypes": [
    {
     "id": "mechanical-engineer",
     "label": "Mechanical Engineer",
     "value": "mechanical-engineer"
+   },
+   {
+    "id": "mechatronics-engineer",
+    "label": "Mechatronics Engineer",
+    "value": "mechatronics-engineer"
    }
   ],
   "jobFunctions": [
@@ -179,140 +186,156 @@
    }
   ],
   "locations": [
-   "Alameda, CA, US"
+   "Waltham, Massachusetts, United States"
   ],
   "normalizedLocations": [
    {
-    "id": "California",
-    "label": "California",
-    "value": "California"
+    "id": "Waltham, Massachusetts",
+    "label": "Waltham, Massachusetts",
+    "value": "Waltham, Massachusetts"
    }
   ],
-  "salary": "{'period': {'label': 'Year', 'value': 'year'}, 'minValue': 110000, 'maxValue': 180000, 'currency': {'label': 'USD', 'value': 'USD'}, 'isOriginal': True}",
+  "salary": "{'period': {'label': 'Year', 'value': 'year'}, 'minValue': 147000, 'maxValue': 196000, 'currency': {'label': 'USD', 'value': 'USD'}, 'isOriginal': True}",
   "skills": [
    {
-    "id": "resume:Electromechanics",
-    "label": "Electromechanics",
-    "value": "resume:Electromechanics"
+    "id": "resume:Machining",
+    "label": "Machining",
+    "value": "resume:Machining"
    },
    {
-    "id": "resume:Infrastructure",
-    "label": "Infrastructure",
-    "value": "resume:Infrastructure"
+    "id": "resume:Assembly",
+    "label": "Assembly",
+    "value": "resume:Assembly"
    },
    {
-    "id": "resume:SolidWorks",
-    "label": "SolidWorks",
-    "value": "resume:SolidWorks"
-   },
-   {
-    "id": "resume:Treatment",
-    "label": "Treatment",
-    "value": "resume:Treatment"
+    "id": "resume:Product Lifecycle Management",
+    "label": "Product Lifecycle Management",
+    "value": "resume:Product Lifecycle Management"
    },
    {
     "id": "resume:Equity",
     "label": "Equity",
     "value": "resume:Equity"
+   },
+   {
+    "id": "resume:Electro-Optical",
+    "label": "Electro-Optical",
+    "value": "resume:Electro-Optical"
    }
   ],
   "requiredSkills": [
    {
-    "id": "resume:Electromechanics",
-    "label": "Electromechanics",
-    "value": "resume:Electromechanics"
+    "id": "resume:Machining",
+    "label": "Machining",
+    "value": "resume:Machining"
    },
    {
-    "id": "resume:Infrastructure",
-    "label": "Infrastructure",
-    "value": "resume:Infrastructure"
+    "id": "resume:Assembly",
+    "label": "Assembly",
+    "value": "resume:Assembly"
    },
    {
-    "id": "resume:SolidWorks",
-    "label": "SolidWorks",
-    "value": "resume:SolidWorks"
+    "id": "resume:Product Lifecycle Management",
+    "label": "Product Lifecycle Management",
+    "value": "resume:Product Lifecycle Management"
    }
   ],
   "preferredSkills": [
-   {
-    "id": "resume:Treatment",
-    "label": "Treatment",
-    "value": "resume:Treatment"
-   },
    {
     "id": "resume:Equity",
     "label": "Equity",
     "value": "resume:Equity"
    },
    {
-    "id": "resume:Biology",
-    "label": "Biology",
-    "value": "resume:Biology"
+    "id": "resume:Electro-Optical",
+    "label": "Electro-Optical",
+    "value": "resume:Electro-Optical"
    },
    {
-    "id": "resume:Operating Room",
-    "label": "Operating Room",
-    "value": "resume:Operating Room"
+    "id": "resume:Sensors",
+    "label": "Sensors",
+    "value": "resume:Sensors"
    },
    {
-    "id": "resume:in vivo",
-    "label": "in vivo",
-    "value": "resume:in vivo"
+    "id": "resume:Mixed Signal",
+    "label": "Mixed Signal",
+    "value": "resume:Mixed Signal"
+   },
+   {
+    "id": "resume:Operational Excellence",
+    "label": "Operational Excellence",
+    "value": "resume:Operational Excellence"
    }
   ],
   "manager": false,
   "consultant": false,
   "contractor": false,
-  "considerLevels": [],
+  "considerLevels": [
+   [
+    5,
+    6
+   ],
+   [
+    7,
+    8
+   ]
+  ],
+  "minYearsExp": 8,
   "regions": [
+   {
+    "id": "Northeast",
+    "label": "Northeast",
+    "value": "Northeast"
+   },
    {
     "id": "North America",
     "label": "North America",
     "value": "North America"
    },
    {
-    "id": "West Coast",
-    "label": "West Coast",
-    "value": "West Coast"
-   },
-   {
-    "id": "Pacific States",
-    "label": "Pacific States",
-    "value": "Pacific States"
+    "id": "East Coast",
+    "label": "East Coast",
+    "value": "East Coast"
    }
   ],
   "stages": [
    {
-    "id": "100-1000 employees",
-    "label": "100-1000 employees",
-    "value": "100-1000 employees"
+    "id": "1000+ employees",
+    "label": "1000+ employees",
+    "value": "1000+ employees"
+   },
+   {
+    "id": "Growth",
+    "label": "Growth",
+    "value": "Growth"
    }
   ],
+  "fundingLV": "{'id': 'Growth', 'label': 'Growth', 'value': 'Growth'}",
   "markets": [
    {
-    "id": "Biotech/Pharma",
-    "label": "Biotech/Pharma",
-    "value": "Biotech/Pharma"
+    "id": "Defense & Space",
+    "label": "Defense & Space",
+    "value": "Defense & Space"
    }
   ],
-  "timeStamp": "2026-12-19T02:49:26Z",
-  "title": "Mechanical Engineer",
-  "url": "https://www.linkedin.com/jobs/view/mechanical-engineer-at-science-4504197857",
-  "jobId": "4504197857",
+  "timeStamp": "2026-12-19T16:13:11Z",
+  "title": "Senior Manufacturing Engineer, Electro-Mechanical",
+  "url": "https://boards.greenhouse.io/andurilindustries/jobs/5332352007?gh_jid=5332352007",
+  "jobId": "5332352007",
   "remote": false,
   "hybrid": false,
-  "scores": "{'score': 1001.1711556548885, 'matchScore': 0, 'ageScore': 0.9711556548885031, 'richnessScore': 2}",
+  "scores": "{'score': 1001.1730060184175, 'matchScore': 0, 'ageScore': 0.9730060184174383, 'richnessScore': 2}",
   "atsJobs": [],
   "matchingTalent": "{'count': 0, 'matches': []}",
   "jobSeniorities": [
    {
-    "id": "mid",
-    "label": "Mid",
-    "value": "mid"
+    "id": "senior",
+    "label": "Senior",
+    "value": "senior"
    }
   ],
   "jobSeniorityIds": [
-   "mid"
+   "senior"
   ],
   "isFeatured": false
  },
