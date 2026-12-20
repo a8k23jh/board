@@ -1,6 +1,6 @@
 {
  "board": "firstround",
- "run": "2026-12-20T18:38:39Z",
+ "run": "2026-12-20T22:35:17Z",
  "homepage": {
   "status": 200,
   "bytes": 17419
@@ -42,7 +42,7 @@
  ],
  "cookies": {
   "session": "eyJmbGFzaC\u2026",
-  "session.sig": "F4hjyeszo0\u2026",
+  "session.sig": "WGMiLwqnxz\u2026",
   "AWSALBAPP-0": "AAAAAAAAAA\u2026",
   "AWSALBAPP-1": "_remove_",
   "AWSALBAPP-2": "_remove_",
@@ -127,7 +127,7 @@
   ],
   "meta": {
    "size": 100,
-   "sequence": "eyJfaWQiOiAiYWRkYzViMTU0ZDFlMzA4NmJhZjZmYzQ4YTNjNDFhOTEiLCAic2NvcmUiOiAxLjAwNzc3MTg5MTA2OTQ0NDR9"
+   "sequence": "eyJfaWQiOiAiYWRkYzViMTU0ZDFlMzA4NmJhZjZmYzQ4YTNjNDFhOTEiLCAic2NvcmUiOiAxLjAwMzIyOTU1Nzg4NDI1OTR9"
   },
   "job_keys": [
    "applicationWindow",
@@ -155,7 +155,7 @@
  },
  "sample_job": {
   "applicationWindow": "{'status': 'accepting'}",
-  "applyUrl": "https://jobs.ashbyhq.com/Serval/a760beb3-ce7d-45da-a37e-91fefdfd2a1a?utm_source=jobs.firstround.com",
+  "applyUrl": "https://jobs.ashbyhq.com/Serval/9b9316ed-c6e3-4bac-82ba-7af16f50822f?utm_source=jobs.firstround.com",
   "companyDomain": "serval.com",
   "companyLogos": "{'manual': {'height': 160, 'src': 'https://dzh2zima160vx.cloudfront.net/logo/d777c777f21f635fa2b513de602489ce_256_160?Expires=1861920000&Signature=ISs4wGUzQhSggP9-XfJG6DcFlf3Yya4Sp8JS8jWlzq~w4apN5OKCL",
   "companyId": "Serval",
@@ -171,6 +171,11 @@
     "id": "software-engineer",
     "label": "Software Engineer",
     "value": "software-engineer"
+   },
+   {
+    "id": "backend-engineer",
+    "label": "Backend Engineer",
+    "value": "backend-engineer"
    }
   ],
   "jobFunctions": [
@@ -193,58 +198,14 @@
   "salary": "{'period': {'label': 'Year', 'value': 'year'}, 'minValue': 250000, 'maxValue': 325000, 'currency': {'label': 'USD', 'value': 'USD'}, 'isOriginal': True}",
   "skills": [
    {
-    "id": "resume:Storage",
-    "label": "Storage",
-    "value": "resume:Storage"
+    "id": "resume:State & Local",
+    "label": "State & Local",
+    "value": "resume:State & Local"
    },
    {
-    "id": "resume:Amazon Web Services",
-    "label": "Amazon Web Services",
-    "value": "resume:Amazon Web Services"
-   },
-   {
-    "id": "resume:Human Resources",
-    "label": "Human Resources",
-    "value": "resume:Human Resources"
-   },
-   {
-    "id": "resume:Datadog",
-    "label": "Datadog",
-    "value": "resume:Datadog"
-   },
-   {
-    "id": "resume:C",
-    "label": "C",
-    "value": "resume:C"
-   }
-  ],
-  "requiredSkills": [
-   {
-    "id": "resume:Storage",
-    "label": "Storage",
-    "value": "resume:Storage"
-   },
-   {
-    "id": "resume:Amazon Web Services",
-    "label": "Amazon Web Services",
-    "value": "resume:Amazon Web Services"
-   },
-   {
-    "id": "resume:Human Resources",
-    "label": "Human Resources",
-    "value": "resume:Human Resources"
-   }
-  ],
-  "preferredSkills": [
-   {
-    "id": "resume:Datadog",
-    "label": "Datadog",
-    "value": "resume:Datadog"
-   },
-   {
-    "id": "resume:C",
-    "label": "C",
-    "value": "resume:C"
+    "id": "resume:Finance",
+    "label": "Finance",
+    "value": "resume:Finance"
    },
    {
     "id": "resume:Valuation",
@@ -252,14 +213,53 @@
     "value": "resume:Valuation"
    },
    {
-    "id": "resume:Docker",
-    "label": "Docker",
-    "value": "resume:Docker"
+    "id": "resume:C",
+    "label": "C",
+    "value": "resume:C"
+   },
+   {
+    "id": "resume:IT Management",
+    "label": "IT Management",
+    "value": "resume:IT Management"
+   }
+  ],
+  "requiredSkills": [
+   {
+    "id": "resume:State & Local",
+    "label": "State & Local",
+    "value": "resume:State & Local"
    },
    {
     "id": "resume:Finance",
     "label": "Finance",
     "value": "resume:Finance"
+   },
+   {
+    "id": "resume:Valuation",
+    "label": "Valuation",
+    "value": "resume:Valuation"
+   }
+  ],
+  "preferredSkills": [
+   {
+    "id": "resume:C",
+    "label": "C",
+    "value": "resume:C"
+   },
+   {
+    "id": "resume:IT Management",
+    "label": "IT Management",
+    "value": "resume:IT Management"
+   },
+   {
+    "id": "resume:Human Resources",
+    "label": "Human Resources",
+    "value": "resume:Human Resources"
+   },
+   {
+    "id": "resume:Artificial Intelligence",
+    "label": "Artificial Intelligence",
+    "value": "resume:Artificial Intelligence"
    }
   ],
   "manager": false,
@@ -267,18 +267,11 @@
   "contractor": false,
   "considerLevels": [
    [
-    1,
-    2
-   ],
-   [
     3,
     4
-   ],
-   [
-    5,
-    6
    ]
   ],
+  "minYearsExp": 4,
   "regions": [
    {
     "id": "North America",
@@ -322,12 +315,12 @@
    }
   ],
   "timeStamp": "2026-12-19T00:00:00Z",
-  "title": "Software Engineer, Infrastructure, Public Sector",
-  "url": "https://jobs.ashbyhq.com/Serval/a760beb3-ce7d-45da-a37e-91fefdfd2a1a",
-  "jobId": "a760beb3-ce7d-45da-a37e-91fefdfd2a1a",
+  "title": "Software Engineer, Backend, Public Sector",
+  "url": "https://jobs.ashbyhq.com/Serval/9b9316ed-c6e3-4bac-82ba-7af16f50822f",
+  "jobId": "9b9316ed-c6e3-4bac-82ba-7af16f50822f",
   "remote": false,
   "hybrid": false,
-  "scores": "{'score': 1001.1422190557543, 'matchScore': 0, 'ageScore': 0.9422190557542438, 'richnessScore': 2}",
+  "scores": "{'score': 1001.1381178240841, 'matchScore': 0, 'ageScore': 0.9381178240841049, 'richnessScore': 2}",
   "atsJobs": [],
   "matchingTalent": "{'count': 0, 'matches': []}",
   "jobSeniorities": [

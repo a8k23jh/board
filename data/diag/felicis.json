@@ -1,6 +1,6 @@
 {
  "board": "felicis",
- "run": "2026-12-20T18:38:39Z",
+ "run": "2026-12-20T22:35:17Z",
  "homepage": {
   "status": 200,
   "bytes": 25408
@@ -34,7 +34,7 @@
  ],
  "cookies": {
   "session": "eyJmbGFzaC\u2026",
-  "session.sig": "pTd-UB8oCt\u2026",
+  "session.sig": "k32w36fiio\u2026",
   "AWSALBAPP-0": "AAAAAAAAAA\u2026",
   "AWSALBAPP-1": "_remove_",
   "AWSALBAPP-2": "_remove_",
@@ -119,7 +119,7 @@
   ],
   "meta": {
    "size": 100,
-   "sequence": "eyJfaWQiOiAiMjc1MGM0Y2EyZTkyOGE1NjNjMTA1N2YwZWNjNjI0ZDYiLCAic2NvcmUiOiAxLjA0MjYwNTYwMzg5MTIwMzd9"
+   "sequence": "eyJfaWQiOiAiZTM0NjE0MWY2NzI2OTU2YjhmNGJjMzgwZmI4YjZjYjAiLCAic2NvcmUiOiAxLjAzNzk0Mzk1MTIzNTMzOTR9"
   },
   "job_keys": [
    "applicationWindow",
@@ -158,9 +158,9 @@
   "departments": [],
   "jobTypes": [
    {
-    "id": "lead",
-    "label": "Lead",
-    "value": "lead"
+    "id": "it-engineer",
+    "label": "IT Support Engineer",
+    "value": "it-engineer"
    },
    {
     "id": "compliance-risk",
@@ -168,9 +168,9 @@
     "value": "compliance-risk"
    },
    {
-    "id": "it-engineer",
-    "label": "IT Support Engineer",
-    "value": "it-engineer"
+    "id": "lead",
+    "label": "Lead",
+    "value": "lead"
    }
   ],
   "jobFunctions": [
@@ -192,19 +192,19 @@
   "salary": "{'period': {'label': 'Year', 'value': 'year'}, 'minValue': 90000, 'maxValue': 120000, 'currency': {'label': 'USD', 'value': 'USD'}, 'isOriginal': True}",
   "skills": [
    {
-    "id": "resume:JAMF",
-    "label": "JAMF",
-    "value": "resume:JAMF"
-   },
-   {
     "id": "resume:Audit",
     "label": "Audit",
     "value": "resume:Audit"
    },
    {
-    "id": "resume:SOC 2",
-    "label": "SOC 2",
-    "value": "resume:SOC 2"
+    "id": "resume:MDM",
+    "label": "MDM",
+    "value": "resume:MDM"
+   },
+   {
+    "id": "resume:ISO 27001",
+    "label": "ISO 27001",
+    "value": "resume:ISO 27001"
    },
    {
     "id": "resume:Early Stage",
@@ -212,26 +212,26 @@
     "value": "resume:Early Stage"
    },
    {
-    "id": "resume:ISO 27001",
-    "label": "ISO 27001",
-    "value": "resume:ISO 27001"
+    "id": "resume:Compliance",
+    "label": "Compliance",
+    "value": "resume:Compliance"
    }
   ],
   "requiredSkills": [
-   {
-    "id": "resume:JAMF",
-    "label": "JAMF",
-    "value": "resume:JAMF"
-   },
    {
     "id": "resume:Audit",
     "label": "Audit",
     "value": "resume:Audit"
    },
    {
-    "id": "resume:SOC 2",
-    "label": "SOC 2",
-    "value": "resume:SOC 2"
+    "id": "resume:MDM",
+    "label": "MDM",
+    "value": "resume:MDM"
+   },
+   {
+    "id": "resume:ISO 27001",
+    "label": "ISO 27001",
+    "value": "resume:ISO 27001"
    }
   ],
   "preferredSkills": [
@@ -241,19 +241,19 @@
     "value": "resume:Early Stage"
    },
    {
-    "id": "resume:ISO 27001",
-    "label": "ISO 27001",
-    "value": "resume:ISO 27001"
-   },
-   {
-    "id": "resume:MDM",
-    "label": "MDM",
-    "value": "resume:MDM"
-   },
-   {
     "id": "resume:Compliance",
     "label": "Compliance",
     "value": "resume:Compliance"
+   },
+   {
+    "id": "resume:SOC 2",
+    "label": "SOC 2",
+    "value": "resume:SOC 2"
+   },
+   {
+    "id": "resume:JAMF",
+    "label": "JAMF",
+    "value": "resume:JAMF"
    }
   ],
   "manager": false,
@@ -296,24 +296,24 @@
   "jobId": "43cbbee0-d7c1-4f70-b731-ba7eeea75ab6",
   "remote": true,
   "hybrid": false,
-  "scores": "{'score': 1001.1425581919594, 'matchScore': 0, 'ageScore': 0.9425581919594908, 'richnessScore': 2}",
+  "scores": "{'score': 1001.1379667278935, 'matchScore': 0, 'ageScore': 0.9379667278935185, 'richnessScore': 2}",
   "atsJobs": [],
   "matchingTalent": "{'count': 0, 'matches': []}",
   "jobSeniorities": [
    {
-    "id": "mid",
-    "label": "Mid",
-    "value": "mid"
-   },
-   {
     "id": "senior",
     "label": "Senior",
     "value": "senior"
+   },
+   {
+    "id": "mid",
+    "label": "Mid",
+    "value": "mid"
    }
   ],
   "jobSeniorityIds": [
-   "mid",
-   "senior"
+   "senior",
+   "mid"
   ],
   "isFeatured": false
  },
