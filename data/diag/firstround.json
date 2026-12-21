@@ -1,6 +1,6 @@
 {
  "board": "firstround",
- "run": "2026-12-21T02:22:17Z",
+ "run": "2026-12-21T09:20:07Z",
  "homepage": {
   "status": 200,
   "bytes": 17419
@@ -42,7 +42,7 @@
  ],
  "cookies": {
   "session": "eyJmbGFzaC\u2026",
-  "session.sig": "TVs5MItLjq\u2026",
+  "session.sig": "ua6ba73J8Y\u2026",
   "AWSALBAPP-0": "AAAAAAAAAA\u2026",
   "AWSALBAPP-1": "_remove_",
   "AWSALBAPP-2": "_remove_",
@@ -127,7 +127,7 @@
   ],
   "meta": {
    "size": 100,
-   "sequence": "eyJfaWQiOiAiYWRkYzViMTU0ZDFlMzA4NmJhZjZmYzQ4YTNjNDFhOTEiLCAic2NvcmUiOiAwLjk5ODU5MjYwNDQwODk1MDZ9"
+   "sequence": "eyJfaWQiOiAiYWRkYzViMTU0ZDFlMzA4NmJhZjZmYzQ4YTNjNDFhOTEiLCAic2NvcmUiOiAwLjk5MTMzNzc3MzQwMzkzNTF9"
   },
   "job_keys": [
    "applicationWindow",
@@ -193,53 +193,58 @@
   "salary": "{'period': {'label': 'Year', 'value': 'year'}, 'minValue': 250000, 'maxValue': 325000, 'currency': {'label': 'USD', 'value': 'USD'}, 'isOriginal': True}",
   "skills": [
    {
+    "id": "resume:Databases",
+    "label": "Databases",
+    "value": "resume:Databases"
+   },
+   {
+    "id": "resume:Amazon Web Services",
+    "label": "Amazon Web Services",
+    "value": "resume:Amazon Web Services"
+   },
+   {
+    "id": "resume:PagerDuty",
+    "label": "PagerDuty",
+    "value": "resume:PagerDuty"
+   },
+   {
     "id": "resume:Microsoft Azure",
     "label": "Microsoft Azure",
     "value": "resume:Microsoft Azure"
    },
    {
-    "id": "resume:Kubernetes",
-    "label": "Kubernetes",
-    "value": "resume:Kubernetes"
-   },
-   {
-    "id": "resume:Infrastructure",
-    "label": "Infrastructure",
-    "value": "resume:Infrastructure"
-   },
-   {
-    "id": "resume:Human Resources",
-    "label": "Human Resources",
-    "value": "resume:Human Resources"
-   },
-   {
-    "id": "resume:Google Cloud Platform",
-    "label": "Google Cloud Platform",
-    "value": "resume:Google Cloud Platform"
+    "id": "resume:Prometheus",
+    "label": "Prometheus",
+    "value": "resume:Prometheus"
    }
   ],
   "requiredSkills": [
    {
+    "id": "resume:Databases",
+    "label": "Databases",
+    "value": "resume:Databases"
+   },
+   {
+    "id": "resume:Amazon Web Services",
+    "label": "Amazon Web Services",
+    "value": "resume:Amazon Web Services"
+   },
+   {
+    "id": "resume:PagerDuty",
+    "label": "PagerDuty",
+    "value": "resume:PagerDuty"
+   }
+  ],
+  "preferredSkills": [
+   {
     "id": "resume:Microsoft Azure",
     "label": "Microsoft Azure",
     "value": "resume:Microsoft Azure"
    },
    {
-    "id": "resume:Kubernetes",
-    "label": "Kubernetes",
-    "value": "resume:Kubernetes"
-   },
-   {
-    "id": "resume:Infrastructure",
-    "label": "Infrastructure",
-    "value": "resume:Infrastructure"
-   }
-  ],
-  "preferredSkills": [
-   {
-    "id": "resume:Human Resources",
-    "label": "Human Resources",
-    "value": "resume:Human Resources"
+    "id": "resume:Prometheus",
+    "label": "Prometheus",
+    "value": "resume:Prometheus"
    },
    {
     "id": "resume:Google Cloud Platform",
@@ -247,19 +252,14 @@
     "value": "resume:Google Cloud Platform"
    },
    {
-    "id": "resume:Virtualization",
-    "label": "Virtualization",
-    "value": "resume:Virtualization"
+    "id": "resume:Grafana",
+    "label": "Grafana",
+    "value": "resume:Grafana"
    },
    {
     "id": "resume:Docker",
     "label": "Docker",
     "value": "resume:Docker"
-   },
-   {
-    "id": "resume:Storage",
-    "label": "Storage",
-    "value": "resume:Storage"
    }
   ],
   "manager": false,
@@ -281,14 +281,14 @@
   ],
   "regions": [
    {
-    "id": "North America",
-    "label": "North America",
-    "value": "North America"
-   },
-   {
     "id": "West Coast",
     "label": "West Coast",
     "value": "West Coast"
+   },
+   {
+    "id": "North America",
+    "label": "North America",
+    "value": "North America"
    },
    {
     "id": "Pacific States",
@@ -327,7 +327,7 @@
   "jobId": "a760beb3-ce7d-45da-a37e-91fefdfd2a1a",
   "remote": false,
   "hybrid": false,
-  "scores": "{'score': 1001.1337073053303, 'matchScore': 0, 'ageScore': 0.9337073053302469, 'richnessScore': 2}",
+  "scores": "{'score': 1001.125585106824, 'matchScore': 0, 'ageScore': 0.9255851068240741, 'richnessScore': 2}",
   "atsJobs": [],
   "matchingTalent": "{'count': 0, 'matches': []}",
   "jobSeniorities": [
