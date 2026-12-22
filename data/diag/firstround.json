@@ -1,6 +1,6 @@
 {
  "board": "firstround",
- "run": "2026-12-22T16:59:06Z",
+ "run": "2026-12-22T22:12:37Z",
  "homepage": {
   "status": 200,
   "bytes": 17419
@@ -42,7 +42,7 @@
  ],
  "cookies": {
   "session": "eyJmbGFzaC\u2026",
-  "session.sig": "yoOXmD9xqM\u2026",
+  "session.sig": "bsfnEtXRKd\u2026",
   "AWSALBAPP-0": "AAAAAAAAAA\u2026",
   "AWSALBAPP-1": "_remove_",
   "AWSALBAPP-2": "_remove_",
@@ -127,7 +127,7 @@
   ],
   "meta": {
    "size": 100,
-   "sequence": "eyJfaWQiOiAiNGVmMjNkZDE5NzcwOTQxZmExYjJlOWUwMTFlNzE4NWYiLCAic2NvcmUiOiAwLjk5OTc4NzEwMzE1MDA3NzF9"
+   "sequence": "eyJfaWQiOiAiYjM0MzU2MmE4YzY2ZTNkZWE4NTE5YTAyNGE5ZjQ3NzMiLCAic2NvcmUiOiAwLjk5NDQyMjg1MzI4NDcyMjF9"
   },
   "job_keys": [
    "applicationWindow",
@@ -168,14 +168,14 @@
   ],
   "jobTypes": [
    {
-    "id": "lead",
-    "label": "Lead",
-    "value": "lead"
-   },
-   {
     "id": "medical-professional",
     "label": "Medical Professional",
     "value": "medical-professional"
+   },
+   {
+    "id": "lead",
+    "label": "Lead",
+    "value": "lead"
    }
   ],
   "jobFunctions": [],
@@ -192,9 +192,9 @@
   "salary": "{'period': {'label': 'Year', 'value': 'year'}, 'minValue': 135000, 'maxValue': 145000, 'currency': {'label': 'USD', 'value': 'USD'}, 'isOriginal': True}",
   "skills": [
    {
-    "id": "resume:Board Certified",
-    "label": "Board Certified",
-    "value": "resume:Board Certified"
+    "id": "resume:Equity",
+    "label": "Equity",
+    "value": "resume:Equity"
    },
    {
     "id": "resume:Team Leadership",
@@ -202,26 +202,26 @@
     "value": "resume:Team Leadership"
    },
    {
-    "id": "resume:Equity",
-    "label": "Equity",
-    "value": "resume:Equity"
-   },
-   {
     "id": "resume:Primary Care",
     "label": "Primary Care",
     "value": "resume:Primary Care"
    },
    {
-    "id": "resume:Clinical Supervision",
-    "label": "Clinical Supervision",
-    "value": "resume:Clinical Supervision"
+    "id": "resume:Reproductive Health",
+    "label": "Reproductive Health",
+    "value": "resume:Reproductive Health"
+   },
+   {
+    "id": "resume:Governance",
+    "label": "Governance",
+    "value": "resume:Governance"
    }
   ],
   "requiredSkills": [
    {
-    "id": "resume:Board Certified",
-    "label": "Board Certified",
-    "value": "resume:Board Certified"
+    "id": "resume:Equity",
+    "label": "Equity",
+    "value": "resume:Equity"
    },
    {
     "id": "resume:Team Leadership",
@@ -229,21 +229,16 @@
     "value": "resume:Team Leadership"
    },
    {
-    "id": "resume:Equity",
-    "label": "Equity",
-    "value": "resume:Equity"
+    "id": "resume:Primary Care",
+    "label": "Primary Care",
+    "value": "resume:Primary Care"
    }
   ],
   "preferredSkills": [
    {
-    "id": "resume:Primary Care",
-    "label": "Primary Care",
-    "value": "resume:Primary Care"
-   },
-   {
-    "id": "resume:Clinical Supervision",
-    "label": "Clinical Supervision",
-    "value": "resume:Clinical Supervision"
+    "id": "resume:Reproductive Health",
+    "label": "Reproductive Health",
+    "value": "resume:Reproductive Health"
    },
    {
     "id": "resume:Governance",
@@ -251,14 +246,19 @@
     "value": "resume:Governance"
    },
    {
-    "id": "resume:Pediatrics",
-    "label": "Pediatrics",
-    "value": "resume:Pediatrics"
+    "id": "resume:Board Certified",
+    "label": "Board Certified",
+    "value": "resume:Board Certified"
    },
    {
     "id": "resume:Medicaid",
     "label": "Medicaid",
     "value": "resume:Medicaid"
+   },
+   {
+    "id": "resume:Clinical Supervision",
+    "label": "Clinical Supervision",
+    "value": "resume:Clinical Supervision"
    }
   ],
   "manager": false,
@@ -308,24 +308,24 @@
   "jobId": "e96417f8-f31a-4b2a-a0af-613aa0c2b24c",
   "remote": true,
   "hybrid": false,
-  "scores": "{'score': 1001.1796402006747, 'matchScore': 0, 'ageScore': 0.9796402006747685, 'richnessScore': 2}",
+  "scores": "{'score': 1001.1719654222893, 'matchScore': 0, 'ageScore': 0.9719654222893519, 'richnessScore': 2}",
   "atsJobs": [],
   "matchingTalent": "{'count': 0, 'matches': []}",
   "jobSeniorities": [
    {
-    "id": "mid",
-    "label": "Mid",
-    "value": "mid"
-   },
-   {
     "id": "senior",
     "label": "Senior",
     "value": "senior"
+   },
+   {
+    "id": "mid",
+    "label": "Mid",
+    "value": "mid"
    }
   ],
   "jobSeniorityIds": [
-   "mid",
-   "senior"
+   "senior",
+   "mid"
   ],
   "isFeatured": false
  },
