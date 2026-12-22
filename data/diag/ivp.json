@@ -1,6 +1,6 @@
 {
  "board": "ivp",
- "run": "2026-12-22T09:13:00Z",
+ "run": "2026-12-22T16:59:06Z",
  "homepage": {
   "status": 200,
   "bytes": 19672
@@ -26,7 +26,7 @@
  ],
  "cookies": {
   "session": "eyJmbGFzaC\u2026",
-  "session.sig": "s_pbFJcwOg\u2026",
+  "session.sig": "6RjKiMj7ld\u2026",
   "AWSALBAPP-0": "AAAAAAAAAA\u2026",
   "AWSALBAPP-1": "_remove_",
   "AWSALBAPP-2": "_remove_",
@@ -111,7 +111,7 @@
   ],
   "meta": {
    "size": 100,
-   "sequence": "eyJfaWQiOiAiNDM2N2NmYmExN2Y2MTY5NDEwZTc1ZDcwMzZiZWRmYTYiLCAic2NvcmUiOiAxLjA4MTU5ODEzNzM5OTMwNTV9"
+   "sequence": "eyJfaWQiOiAiMjI2YmMxNGIzYmNmMDBmMWI1ZWQzNTkzYWNjNGYzOWEiLCAic2NvcmUiOiAxLjA3MjI2MTA5MjU3NDA3NH0="
   },
   "job_keys": [
    "applicationWindow",
@@ -139,7 +139,7 @@
  },
  "sample_job": {
   "applicationWindow": "{'status': 'accepting'}",
-  "applyUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5515838008",
+  "applyUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5514581008",
   "companyDomain": "anthropic.com",
   "companyLogos": "{'manual': {'height': 160, 'src': 'https://dzh2zima160vx.cloudfront.net/logo/55fc5f77dff7f0e2dfe40423100d146b_272_160?Expires=1861920000&Signature=kGZPUyCnBlXeK8DK15OAIuXkSfAoDgEPiYc6gakA4nKV18j3V9X0S",
   "companyId": "Anthropic",
@@ -148,53 +148,56 @@
   "companyStaffCount": 6584,
   "considerHosted": false,
   "departments": [
-   "Legal"
+   "Safeguards (Trust & Safety)"
   ],
   "jobTypes": [
    {
     "id": "lead",
     "label": "Lead",
     "value": "lead"
-   },
-   {
-    "id": "privacy-analyst",
-    "label": "Privacy Analyst",
-    "value": "privacy-analyst"
    }
   ],
-  "jobFunctions": [
-   {
-    "id": "Analyst",
-    "label": "Analyst",
-    "value": "Analyst"
-   }
-  ],
+  "jobFunctions": [],
   "locations": [
-   "Dublin, IE"
+   "Boston, MA",
+   "New York City, NY",
+   "San Francisco, CA",
+   "Seattle, WA",
+   "Washington, DC"
   ],
   "normalizedLocations": [
    {
-    "id": "Dublin, Leinster, Ireland",
-    "label": "Dublin, Ireland",
-    "value": "Dublin, Leinster, Ireland"
+    "id": "Washington, District Of Columbia",
+    "label": "Washington, DC",
+    "value": "Washington, District Of Columbia"
+   },
+   {
+    "id": "Greater Boston Area",
+    "label": "Boston",
+    "value": "Greater Boston Area"
+   },
+   {
+    "id": "San Francisco, California",
+    "label": "San Francisco, California",
+    "value": "San Francisco, California"
+   },
+   {
+    "id": "Seattle, Washington",
+    "label": "Seattle, Washington",
+    "value": "Seattle, Washington"
+   },
+   {
+    "id": "New York, New York",
+    "label": "New York, New York",
+    "value": "New York, New York"
    }
   ],
-  "salary": "{'period': {'label': 'Year', 'value': 'year'}, 'minValue': 200000, 'maxValue': 255000, 'currency': {'label': 'EUR', 'value': 'EUR'}, 'isOriginal': True}",
+  "salary": "{'period': {'label': 'Year', 'value': 'year'}, 'minValue': 245000, 'maxValue': 285000, 'currency': {'label': 'USD', 'value': 'USD'}, 'isOriginal': True}",
   "skills": [
-   {
-    "id": "resume:Data Protection",
-    "label": "Data Protection",
-    "value": "resume:Data Protection"
-   },
    {
     "id": "resume:Biology",
     "label": "Biology",
     "value": "resume:Biology"
-   },
-   {
-    "id": "resume:CCPA",
-    "label": "CCPA",
-    "value": "resume:CCPA"
    },
    {
     "id": "resume:Physics",
@@ -202,53 +205,63 @@
     "value": "resume:Physics"
    },
    {
-    "id": "resume:Machine Learning",
-    "label": "Machine Learning",
-    "value": "resume:Machine Learning"
+    "id": "resume:SQL",
+    "label": "SQL",
+    "value": "resume:SQL"
+   },
+   {
+    "id": "resume:Trust and Safety",
+    "label": "Trust and Safety",
+    "value": "resume:Trust and Safety"
+   },
+   {
+    "id": "resume:Exploit Development",
+    "label": "Exploit Development",
+    "value": "resume:Exploit Development"
    }
   ],
   "requiredSkills": [
    {
-    "id": "resume:Data Protection",
-    "label": "Data Protection",
-    "value": "resume:Data Protection"
-   },
-   {
     "id": "resume:Biology",
     "label": "Biology",
     "value": "resume:Biology"
    },
-   {
-    "id": "resume:CCPA",
-    "label": "CCPA",
-    "value": "resume:CCPA"
-   }
-  ],
-  "preferredSkills": [
    {
     "id": "resume:Physics",
     "label": "Physics",
     "value": "resume:Physics"
    },
    {
-    "id": "resume:Machine Learning",
-    "label": "Machine Learning",
-    "value": "resume:Machine Learning"
+    "id": "resume:SQL",
+    "label": "SQL",
+    "value": "resume:SQL"
+   }
+  ],
+  "preferredSkills": [
+   {
+    "id": "resume:Trust and Safety",
+    "label": "Trust and Safety",
+    "value": "resume:Trust and Safety"
    },
    {
-    "id": "resume:Sales Commission",
-    "label": "Sales Commission",
-    "value": "resume:Sales Commission"
+    "id": "resume:Exploit Development",
+    "label": "Exploit Development",
+    "value": "resume:Exploit Development"
    },
    {
-    "id": "resume:Data Processing",
-    "label": "Data Processing",
-    "value": "resume:Data Processing"
+    "id": "resume:Contractors",
+    "label": "Contractors",
+    "value": "resume:Contractors"
    },
    {
-    "id": "resume:Governance",
-    "label": "Governance",
-    "value": "resume:Governance"
+    "id": "resume:Equity",
+    "label": "Equity",
+    "value": "resume:Equity"
+   },
+   {
+    "id": "resume:Research",
+    "label": "Research",
+    "value": "resume:Research"
    }
   ],
   "manager": false,
@@ -266,14 +279,29 @@
   ],
   "regions": [
    {
-    "id": "Western Europe",
-    "label": "Western Europe",
-    "value": "Western Europe"
+    "id": "North America",
+    "label": "North America",
+    "value": "North America"
    },
    {
-    "id": "EMEA",
-    "label": "EMEA",
-    "value": "EMEA"
+    "id": "East Coast",
+    "label": "East Coast",
+    "value": "East Coast"
+   },
+   {
+    "id": "Northeast",
+    "label": "Northeast",
+    "value": "Northeast"
+   },
+   {
+    "id": "Mid Atlantic",
+    "label": "Mid Atlantic",
+    "value": "Mid Atlantic"
+   },
+   {
+    "id": "Pacific States",
+    "label": "Pacific States",
+    "value": "Pacific States"
    }
   ],
   "stages": [
@@ -301,13 +329,13 @@
     "value": "Research"
    }
   ],
-  "timeStamp": "2026-12-21T17:52:36Z",
-  "title": "Privacy Governance Lead",
-  "url": "https://job-boards.greenhouse.io/anthropic/jobs/5515838008",
-  "jobId": "5515838008",
+  "timeStamp": "2026-12-22T00:15:57Z",
+  "title": "Enforcement Lead, Agentic Alignment and Frontier Technical Harms",
+  "url": "https://job-boards.greenhouse.io/anthropic/jobs/5514581008",
+  "jobId": "5514581008",
   "remote": false,
   "hybrid": false,
-  "scores": "{'score': 1001.1835558306578, 'matchScore': 0, 'ageScore': 0.9835558306577932, 'richnessScore': 2}",
+  "scores": "{'score': 1001.1797304116254, 'matchScore': 0, 'ageScore': 0.9797304116253858, 'richnessScore': 2}",
   "atsJobs": [],
   "matchingTalent": "{'count': 0, 'matches': []}",
   "jobSeniorities": [

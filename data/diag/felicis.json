@@ -1,6 +1,6 @@
 {
  "board": "felicis",
- "run": "2026-12-22T09:13:00Z",
+ "run": "2026-12-22T16:59:06Z",
  "homepage": {
   "status": 200,
   "bytes": 25408
@@ -34,7 +34,7 @@
  ],
  "cookies": {
   "session": "eyJmbGFzaC\u2026",
-  "session.sig": "nv64i9mRNa\u2026",
+  "session.sig": "DbgyOyvcyc\u2026",
   "AWSALBAPP-0": "AAAAAAAAAA\u2026",
   "AWSALBAPP-1": "_remove_",
   "AWSALBAPP-2": "_remove_",
@@ -119,7 +119,7 @@
   ],
   "meta": {
    "size": 100,
-   "sequence": "eyJfaWQiOiAiOGRhOGY4MDg1MzVmYzI0YTJlNDNmYjg5MTYzMTQ5MWQiLCAic2NvcmUiOiAxLjAyNTE3NTc0MzYzNzczMTZ9"
+   "sequence": "eyJfaWQiOiAiOTVkMjE3ODRjMWY1ZWYwOWFiZTdlODE3NzlmODY5M2UiLCAic2NvcmUiOiAxLjAxMzAzNjc4MTkwODk1MDV9"
   },
   "job_keys": [
    "applicationWindow",
@@ -147,7 +147,7 @@
  },
  "sample_job": {
   "applicationWindow": "{'status': 'accepting'}",
-  "applyUrl": "https://jobs.lever.co/orcabiosystems/15b0f6cb-319b-4608-8436-166dc1b08325?lever-source%5B%5D=jobs.felicis.com",
+  "applyUrl": "https://jobs.lever.co/orcabiosystems/45c7890c-f2cf-4362-bfa1-27979b46e2cf?lever-source%5B%5D=jobs.felicis.com",
   "companyDomain": "orcabio.com",
   "companyLogos": "{'manual': {'height': 160, 'src': 'https://dzh2zima160vx.cloudfront.net/logo/57f096748d0755a61625cce65323397d_304_160?Expires=1861920000&Signature=VK3GmGTzObzyLIYDtNSLvipDrisWDOUjEteC6K0~t5Y1y80Djz9g2",
   "companyId": "Orca Bio",
@@ -156,23 +156,18 @@
   "companyStaffCount": 288,
   "considerHosted": false,
   "departments": [
-   "Regulatory Affairs"
+   "Quality"
   ],
   "jobTypes": [
    {
-    "id": "process-engineer",
-    "label": "Process Engineer",
-    "value": "process-engineer"
+    "id": "quality-assurance",
+    "label": "Quality Assurance",
+    "value": "quality-assurance"
    },
    {
-    "id": "regulatory-affairs",
-    "label": "Regulatory Affairs",
-    "value": "regulatory-affairs"
-   },
-   {
-    "id": "people-manager",
-    "label": "People Manager",
-    "value": "people-manager"
+    "id": "qa-engineer",
+    "label": "QA Engineer",
+    "value": "qa-engineer"
    }
   ],
   "jobFunctions": [
@@ -183,96 +178,124 @@
    }
   ],
   "locations": [
-   "Remote"
+   "Princeton, NJ"
   ],
-  "normalizedLocations": [],
-  "salary": "{'period': {'label': 'Year', 'value': 'year'}, 'minValue': 120000, 'maxValue': 155000, 'currency': {'label': 'USD', 'value': 'USD'}, 'isOriginal': True}",
+  "normalizedLocations": [
+   {
+    "id": "New Jersey",
+    "label": "New Jersey",
+    "value": "New Jersey"
+   }
+  ],
+  "salary": "{'period': {'label': 'Year', 'value': 'year'}, 'minValue': 75000, 'maxValue': 100000, 'currency': {'label': 'USD', 'value': 'USD'}, 'isOriginal': True}",
   "skills": [
    {
-    "id": "resume:Regulatory Compliance",
-    "label": "Regulatory Compliance",
-    "value": "resume:Regulatory Compliance"
+    "id": "resume:Biology",
+    "label": "Biology",
+    "value": "resume:Biology"
    },
    {
-    "id": "resume:cGMP manufacturing",
-    "label": "cGMP manufacturing",
-    "value": "resume:cGMP manufacturing"
+    "id": "resume:Biochemistry",
+    "label": "Biochemistry",
+    "value": "resume:Biochemistry"
    },
    {
-    "id": "resume:Pre-IPO",
-    "label": "Pre-IPO",
-    "value": "resume:Pre-IPO"
+    "id": "resume:Manufacturing Operations Management",
+    "label": "Manufacturing Operations Management",
+    "value": "resume:Manufacturing Operations Management"
+   },
+   {
+    "id": "resume:cGMP",
+    "label": "cGMP",
+    "value": "resume:cGMP"
    },
    {
     "id": "resume:Regulatory Requirements",
     "label": "Regulatory Requirements",
     "value": "resume:Regulatory Requirements"
-   },
-   {
-    "id": "resume:Treatment",
-    "label": "Treatment",
-    "value": "resume:Treatment"
    }
   ],
   "requiredSkills": [
    {
-    "id": "resume:Regulatory Compliance",
-    "label": "Regulatory Compliance",
-    "value": "resume:Regulatory Compliance"
+    "id": "resume:Biology",
+    "label": "Biology",
+    "value": "resume:Biology"
    },
    {
-    "id": "resume:cGMP manufacturing",
-    "label": "cGMP manufacturing",
-    "value": "resume:cGMP manufacturing"
+    "id": "resume:Biochemistry",
+    "label": "Biochemistry",
+    "value": "resume:Biochemistry"
    },
    {
-    "id": "resume:Pre-IPO",
-    "label": "Pre-IPO",
-    "value": "resume:Pre-IPO"
+    "id": "resume:Manufacturing Operations Management",
+    "label": "Manufacturing Operations Management",
+    "value": "resume:Manufacturing Operations Management"
    }
   ],
   "preferredSkills": [
+   {
+    "id": "resume:cGMP",
+    "label": "cGMP",
+    "value": "resume:cGMP"
+   },
    {
     "id": "resume:Regulatory Requirements",
     "label": "Regulatory Requirements",
     "value": "resume:Regulatory Requirements"
    },
    {
-    "id": "resume:Treatment",
-    "label": "Treatment",
-    "value": "resume:Treatment"
+    "id": "resume:FDA",
+    "label": "FDA",
+    "value": "resume:FDA"
    },
    {
-    "id": "resume:Regulatory Affairs",
-    "label": "Regulatory Affairs",
-    "value": "resume:Regulatory Affairs"
+    "id": "resume:Pre-IPO",
+    "label": "Pre-IPO",
+    "value": "resume:Pre-IPO"
    },
    {
-    "id": "resume:Human Resources",
-    "label": "Human Resources",
-    "value": "resume:Human Resources"
-   },
-   {
-    "id": "resume:Life Sciences",
-    "label": "Life Sciences",
-    "value": "resume:Life Sciences"
+    "id": "resume:Stem Cell Transplant",
+    "label": "Stem Cell Transplant",
+    "value": "resume:Stem Cell Transplant"
    }
   ],
-  "manager": true,
+  "manager": false,
   "consultant": false,
   "contractor": false,
   "considerLevels": [
    [
-    3,
-    4
+    1,
+    2
    ],
    [
-    5,
-    6
+    3,
+    4
    ]
   ],
-  "minYearsExp": 5,
-  "regions": [],
+  "minYearsExp": 1,
+  "maxYearsExp": 3,
+  "regions": [
+   {
+    "id": "North America",
+    "label": "North America",
+    "value": "North America"
+   },
+   {
+    "id": "Northeast",
+    "label": "Northeast",
+    "value": "Northeast"
+   },
+   {
+    "id": "Mid Atlantic",
+    "label": "Mid Atlantic",
+    "value": "Mid Atlantic"
+   },
+   {
+    "id": "East Coast",
+    "label": "East Coast",
+    "value": "East Coast"
+   }
+  ],
   "stages": [
    {
     "id": "100-1000 employees",
@@ -298,24 +321,24 @@
     "value": "Pharmaceuticals"
    }
   ],
-  "timeStamp": "2026-12-21T18:00:31Z",
-  "title": "Manager, Regulatory CMC",
-  "url": "https://jobs.lever.co/orcabiosystems/15b0f6cb-319b-4608-8436-166dc1b08325",
-  "jobId": "15b0f6cb-319b-4608-8436-166dc1b08325",
-  "remote": true,
+  "timeStamp": "2026-12-21T23:11:35Z",
+  "title": "Specialist, Quality Assurance, Swing Shift",
+  "url": "https://jobs.lever.co/orcabiosystems/45c7890c-f2cf-4362-bfa1-27979b46e2cf",
+  "jobId": "45c7890c-f2cf-4362-bfa1-27979b46e2cf",
+  "remote": false,
   "hybrid": false,
-  "scores": "{'score': 1001.1835505182573, 'matchScore': 0, 'ageScore': 0.9835505182573302, 'richnessScore': 2}",
+  "scores": "{'score': 1001.178805228632, 'matchScore': 0, 'ageScore': 0.9788052286319444, 'richnessScore': 2}",
   "atsJobs": [],
   "matchingTalent": "{'count': 0, 'matches': []}",
   "jobSeniorities": [
    {
-    "id": "manager",
-    "label": "Manager/Senior Manager",
-    "value": "manager"
+    "id": "mid",
+    "label": "Mid",
+    "value": "mid"
    }
   ],
   "jobSeniorityIds": [
-   "manager"
+   "mid"
   ],
   "isFeatured": false
  },
