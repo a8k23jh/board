@@ -1,6 +1,6 @@
 {
  "board": "bessemer",
- "run": "2026-12-22T01:38:55Z",
+ "run": "2026-12-22T09:13:00Z",
  "homepage": {
   "status": 200,
   "bytes": 21542
@@ -50,7 +50,7 @@
  ],
  "cookies": {
   "session": "eyJmbGFzaC\u2026",
-  "session.sig": "Bpn__PQ_d8\u2026",
+  "session.sig": "yZRcVmJ-qc\u2026",
   "AWSALBAPP-0": "AAAAAAAAAA\u2026",
   "AWSALBAPP-1": "_remove_",
   "AWSALBAPP-2": "_remove_",
@@ -135,7 +135,7 @@
   ],
   "meta": {
    "size": 100,
-   "sequence": "eyJfaWQiOiAiMmE0ZjBmOTJiYzBmZmI2NjhkNTJhOWQ2YTMxY2Q4MzQiLCAic2NvcmUiOiAxLjA2Njc3Njg3MjQwNTg2NDJ9"
+   "sequence": "eyJfaWQiOiAiNmRmY2IyMDI3OWZhMjI1ZjJkM2FiNzNiZDJhMmRhYzMiLCAic2NvcmUiOiAxLjA1OTA4MDM1NDQ3MTA2NDd9"
   },
   "job_keys": [
    "applicationWindow",
@@ -163,74 +163,101 @@
  },
  "sample_job": {
   "applicationWindow": "{'status': 'accepting'}",
-  "applyUrl": "https://job-boards.greenhouse.io/anthropic/jobs/5511175008",
-  "companyDomain": "anthropic.com",
-  "companyLogos": "{'manual': {'height': 160, 'src': 'https://dzh2zima160vx.cloudfront.net/logo/55fc5f77dff7f0e2dfe40423100d146b_272_160?Expires=1861920000&Signature=kGZPUyCnBlXeK8DK15OAIuXkSfAoDgEPiYc6gakA4nKV18j3V9X0S",
-  "companyId": "Anthropic",
-  "companySlug": "anthropic",
-  "companyName": "Anthropic",
-  "companyStaffCount": 6584,
+  "applyUrl": "https://subtlemedical.com/careers/research-scientist-foundation-models",
+  "companyDomain": "subtlemedical.com",
+  "companyLogos": "{'manual': {'height': 160, 'src': 'https://dzh2zima160vx.cloudfront.net/logo/ec38665110802a8f31011453cdefac63_320_160?Expires=1861920000&Signature=ptb~1-o-RrjIohjRIYcIQl2MxsAhn7gf3Tk~G6Lh4jCGtE1pTg-zh",
+  "companyId": "Subtle Medical",
+  "companySlug": "subtle-medical",
+  "companyName": "Subtle Medical",
+  "companyStaffCount": 78,
   "considerHosted": false,
   "departments": [
-   "Finance"
+   "Engineering"
   ],
   "jobTypes": [
    {
-    "id": "revenue-accountant",
-    "label": "Revenue Accountant",
-    "value": "revenue-accountant"
+    "id": "biotech-scientist",
+    "label": "Scientist",
+    "value": "biotech-scientist"
+   },
+   {
+    "id": "research-scientist",
+    "label": "Research Scientist",
+    "value": "research-scientist"
    }
   ],
   "jobFunctions": [
    {
-    "id": "Accounting",
-    "label": "Accounting",
-    "value": "Accounting"
+    "id": "Science",
+    "label": "Science",
+    "value": "Science"
    }
   ],
   "locations": [
-   "Dublin, IE"
+   "USA"
   ],
   "normalizedLocations": [
    {
-    "id": "Dublin, Leinster, Ireland",
-    "label": "Dublin, Ireland",
-    "value": "Dublin, Leinster, Ireland"
+    "id": "United States",
+    "label": "United States",
+    "value": "United States"
    }
   ],
-  "salary": "{'period': {'label': 'Year', 'value': 'year'}, 'minValue': 140000, 'maxValue': 170000, 'currency': {'label': 'EUR', 'value': 'EUR'}, 'isOriginal': True}",
+  "salary": "{'period': {'label': 'Year', 'value': 'year'}, 'minValue': 150000, 'maxValue': 180000, 'currency': {'label': 'USD', 'value': 'USD'}, 'isOriginal': True}",
   "skills": [
    {
-    "id": "resume:Biology",
-    "label": "Biology",
-    "value": "resume:Biology"
+    "id": "resume:Quality Assurance",
+    "label": "Quality Assurance",
+    "value": "resume:Quality Assurance"
    },
    {
-    "id": "resume:Physics",
-    "label": "Physics",
-    "value": "resume:Physics"
+    "id": "resume:Git",
+    "label": "Git",
+    "value": "resume:Git"
    },
    {
-    "id": "resume:Flux Analysis",
-    "label": "Flux Analysis",
-    "value": "resume:Flux Analysis"
+    "id": "resume:Open Source Software",
+    "label": "Open Source Software",
+    "value": "resume:Open Source Software"
    },
    {
-    "id": "resume:Sales Commission",
-    "label": "Sales Commission",
-    "value": "resume:Sales Commission"
+    "id": "resume:Imaging",
+    "label": "Imaging",
+    "value": "resume:Imaging"
    },
    {
-    "id": "resume:State & Local",
-    "label": "State & Local",
-    "value": "resume:State & Local"
+    "id": "resume:Linux",
+    "label": "Linux",
+    "value": "resume:Linux"
    }
   ],
   "requiredSkills": [
    {
-    "id": "resume:Biology",
-    "label": "Biology",
-    "value": "resume:Biology"
+    "id": "resume:Quality Assurance",
+    "label": "Quality Assurance",
+    "value": "resume:Quality Assurance"
+   },
+   {
+    "id": "resume:Git",
+    "label": "Git",
+    "value": "resume:Git"
+   },
+   {
+    "id": "resume:Open Source Software",
+    "label": "Open Source Software",
+    "value": "resume:Open Source Software"
+   }
+  ],
+  "preferredSkills": [
+   {
+    "id": "resume:Imaging",
+    "label": "Imaging",
+    "value": "resume:Imaging"
+   },
+   {
+    "id": "resume:Linux",
+    "label": "Linux",
+    "value": "resume:Linux"
    },
    {
     "id": "resume:Physics",
@@ -238,67 +265,50 @@
     "value": "resume:Physics"
    },
    {
-    "id": "resume:Flux Analysis",
-    "label": "Flux Analysis",
-    "value": "resume:Flux Analysis"
-   }
-  ],
-  "preferredSkills": [
-   {
-    "id": "resume:Sales Commission",
-    "label": "Sales Commission",
-    "value": "resume:Sales Commission"
+    "id": "resume:Machine Learning",
+    "label": "Machine Learning",
+    "value": "resume:Machine Learning"
    },
    {
-    "id": "resume:State & Local",
-    "label": "State & Local",
-    "value": "resume:State & Local"
-   },
-   {
-    "id": "resume:Taxes",
-    "label": "Taxes",
-    "value": "resume:Taxes"
-   },
-   {
-    "id": "resume:ASC 606",
-    "label": "ASC 606",
-    "value": "resume:ASC 606"
-   },
-   {
-    "id": "resume:IFRS",
-    "label": "IFRS",
-    "value": "resume:IFRS"
+    "id": "resume:Language Models",
+    "label": "Language Models",
+    "value": "resume:Language Models"
    }
   ],
   "manager": false,
   "consultant": false,
   "contractor": false,
-  "considerLevels": [],
+  "considerLevels": [
+   [
+    1,
+    2
+   ],
+   [
+    3,
+    4
+   ]
+  ],
+  "minYearsExp": 3,
   "regions": [
    {
-    "id": "Western Europe",
-    "label": "Western Europe",
-    "value": "Western Europe"
-   },
-   {
-    "id": "EMEA",
-    "label": "EMEA",
-    "value": "EMEA"
+    "id": "North America",
+    "label": "North America",
+    "value": "North America"
    }
   ],
   "stages": [
    {
-    "id": "1000+ employees",
-    "label": "1000+ employees",
-    "value": "1000+ employees"
+    "id": "10-100 employees",
+    "label": "10-100 employees",
+    "value": "10-100 employees"
    },
    {
-    "id": "Public",
-    "label": "Public",
-    "value": "Public"
+    "id": "Growth",
+    "label": "Growth",
+    "value": "Growth"
    }
   ],
-  "fundingLV": "{'id': 'Public', 'label': 'Public', 'value': 'Public'}",
+  "fundingLV": "{'id': 'Growth', 'label': 'Growth', 'value': 'Growth'}",
   "markets": [
    {
     "id": "AI",
@@ -306,22 +316,30 @@
     "value": "AI"
    },
    {
-    "id": "Research",
-    "label": "Research",
-    "value": "Research"
+    "id": "Medical Devices",
+    "label": "Medical Devices",
+    "value": "Medical Devices"
    }
   ],
-  "timeStamp": "2026-12-21T05:42:53Z",
-  "title": "International Revenue Accounting",
-  "url": "https://job-boards.greenhouse.io/anthropic/jobs/5511175008",
-  "jobId": "5511175008",
+  "timeStamp": "2026-12-22T00:01:44Z",
+  "title": "Research Scientist, Foundation Models",
+  "url": "https://subtlemedical.com/careers/research-scientist-foundation-models",
+  "jobId": "research-scientist-foundation-models",
   "remote": false,
   "hybrid": false,
-  "scores": "{'score': 1001.1747122399861, 'matchScore': 0, 'ageScore': 0.9747122399861111, 'richnessScore': 2}",
+  "scores": "{'score': 1001.1925660987758, 'matchScore': 0, 'ageScore': 0.9925660987758488, 'richnessScore': 2}",
   "atsJobs": [],
   "matchingTalent": "{'count': 0, 'matches': []}",
-  "jobSeniorities": [],
-  "jobSeniorityIds": [],
+  "jobSeniorities": [
+   {
+    "id": "mid",
+    "label": "Mid",
+    "value": "mid"
+   }
+  ],
+  "jobSeniorityIds": [
+   "mid"
+  ],
   "isFeatured": false
  },
  "search_mode": {
