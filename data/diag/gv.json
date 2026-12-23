@@ -1,6 +1,6 @@
 {
  "board": "gv",
- "run": "2026-12-22T22:12:37Z",
+ "run": "2026-12-23T02:38:01Z",
  "homepage": {
   "status": 200,
   "bytes": 26344
@@ -34,7 +34,7 @@
  ],
  "cookies": {
   "session": "eyJmbGFzaC\u2026",
-  "session.sig": "6vY4j9dI7h\u2026",
+  "session.sig": "foqCo6MmMm\u2026",
   "AWSALBAPP-0": "AAAAAAAAAA\u2026",
   "AWSALBAPP-1": "_remove_",
   "AWSALBAPP-2": "_remove_",
@@ -119,7 +119,7 @@
   ],
   "meta": {
    "size": 100,
-   "sequence": "eyJfaWQiOiAiY2Q0NDcwYjc3NmMxZmJmYWZlYTVjN2ZjYjU0MTVmMWQiLCAic2NvcmUiOiAxLjExMTYyOTE4MjU0MTY2NjZ9"
+   "sequence": "eyJfaWQiOiAiNDA4NmJjZGNiNDVkZWZlMDIyNDYzNTZlM2FiZGRkMzMiLCAic2NvcmUiOiAxLjEzNDU1NTExNDU0ODk5N30="
   },
   "job_keys": [
    "applicationWindow",
@@ -136,79 +136,107 @@
    "consultant",
    "contractor",
    "departments",
-   "fundingLV",
    "hybrid",
    "isFeatured",
    "jobFunctions",
    "jobId",
-   "jobSeniorities"
+   "jobSeniorities",
+   "jobSeniorityIds"
   ],
   "job_count": 100
  },
  "sample_job": {
   "applicationWindow": "{'status': 'accepting'}",
-  "applyUrl": "http://divergehealth.org/jobs/5326123007?gh_jid=5326123007",
-  "companyDomain": "divergecares.com",
-  "companyLogos": "{'manual': {'height': 160, 'src': 'https://dzh2zima160vx.cloudfront.net/logo/372629cff78db3e3b9e109612af5e471_256_160?Expires=1861920000&Signature=C3-P-U8Go~jqm8gVlNsK16Kzz1LUoboPvrcGuS4QIZ5b7ZnZ0JiqT",
-  "companyId": "Diverge Health",
-  "companySlug": "diverge-health",
-  "companyName": "Diverge Health",
-  "companyStaffCount": 120,
+  "applyUrl": "https://about.nextdoor.com/careers-list/?gh_jid=8510173",
+  "companyDomain": "nextdoor.com",
+  "companyLogos": "{'manual': {'height': 160, 'src': 'https://dzh2zima160vx.cloudfront.net/logo/48a3657f2a129ba34bc095541a6a442f_288_160?Expires=1861920000&Signature=JVwWJ2wBFfzeXGyUSS4gfxSjuE70iDbl18EIvKS8bqKjHI9uzokK9",
+  "companyId": "Nextdoor",
+  "companySlug": "nextdoor",
+  "companyName": "Nextdoor",
+  "companyStaffCount": 954,
   "considerHosted": false,
   "departments": [
-   "Market Operations"
+   "People Team"
   ],
   "jobTypes": [
    {
-    "id": "people-manager",
-    "label": "People Manager",
-    "value": "people-manager"
+    "id": "recruiter",
+    "label": "Recruiter",
+    "value": "recruiter"
    }
   ],
-  "jobFunctions": [],
+  "jobFunctions": [
+   {
+    "id": "Human Resources",
+    "label": "Human Resources",
+    "value": "Human Resources"
+   }
+  ],
   "locations": [
-   "Chicago"
+   "Dallas, TX"
   ],
   "normalizedLocations": [
    {
-    "id": "Chicago, Illinois",
-    "label": "Chicago, Illinois",
-    "value": "Chicago, Illinois"
+    "id": "Dallas, Texas",
+    "label": "Dallas, Texas",
+    "value": "Dallas, Texas"
    }
   ],
-  "salary": "{'period': {'label': 'Year', 'value': 'year'}, 'minValue': 80000, 'maxValue': 90000, 'currency': {'label': 'USD', 'value': 'USD'}, 'isOriginal': True}",
+  "salary": "{'period': {'label': 'Year', 'value': 'year'}, 'minValue': 125000, 'maxValue': 140000, 'currency': {'label': 'USD', 'value': 'USD'}, 'isOriginal': True}",
   "skills": [
    {
-    "id": "resume:Strategic Partnerships",
-    "label": "Strategic Partnerships",
-    "value": "resume:Strategic Partnerships"
+    "id": "resume:Emerging Technologies",
+    "label": "Emerging Technologies",
+    "value": "resume:Emerging Technologies"
    },
    {
-    "id": "resume:Recruiting",
-    "label": "Recruiting",
-    "value": "resume:Recruiting"
+    "id": "resume:Organization Skills",
+    "label": "Organization Skills",
+    "value": "resume:Organization Skills"
    },
    {
-    "id": "resume:Fraud",
-    "label": "Fraud",
-    "value": "resume:Fraud"
+    "id": "resume:Data Driven",
+    "label": "Data Driven",
+    "value": "resume:Data Driven"
    },
    {
-    "id": "resume:Equity",
-    "label": "Equity",
-    "value": "resume:Equity"
+    "id": "resume:Artificial Intelligence",
+    "label": "Artificial Intelligence",
+    "value": "resume:Artificial Intelligence"
    },
    {
-    "id": "resume:Mobile",
-    "label": "Mobile",
-    "value": "resume:Mobile"
+    "id": "resume:Sourcing",
+    "label": "Sourcing",
+    "value": "resume:Sourcing"
    }
   ],
   "requiredSkills": [
    {
-    "id": "resume:Strategic Partnerships",
-    "label": "Strategic Partnerships",
-    "value": "resume:Strategic Partnerships"
+    "id": "resume:Emerging Technologies",
+    "label": "Emerging Technologies",
+    "value": "resume:Emerging Technologies"
+   },
+   {
+    "id": "resume:Organization Skills",
+    "label": "Organization Skills",
+    "value": "resume:Organization Skills"
+   },
+   {
+    "id": "resume:Data Driven",
+    "label": "Data Driven",
+    "value": "resume:Data Driven"
+   }
+  ],
+  "preferredSkills": [
+   {
+    "id": "resume:Artificial Intelligence",
+    "label": "Artificial Intelligence",
+    "value": "resume:Artificial Intelligence"
+   },
+   {
+    "id": "resume:Sourcing",
+    "label": "Sourcing",
+    "value": "resume:Sourcing"
    },
    {
     "id": "resume:Recruiting",
@@ -216,72 +244,41 @@
     "value": "resume:Recruiting"
    },
    {
-    "id": "resume:Fraud",
-    "label": "Fraud",
-    "value": "resume:Fraud"
+    "id": "resume:Account Management",
+    "label": "Account Management",
+    "value": "resume:Account Management"
+   },
+   {
+    "id": "resume:Machine Learning",
+    "label": "Machine Learning",
+    "value": "resume:Machine Learning"
    }
   ],
-  "preferredSkills": [
-   {
-    "id": "resume:Equity",
-    "label": "Equity",
-    "value": "resume:Equity"
-   },
-   {
-    "id": "resume:Mobile",
-    "label": "Mobile",
-    "value": "resume:Mobile"
-   },
-   {
-    "id": "resume:Genetics",
-    "label": "Genetics",
-    "value": "resume:Genetics"
-   },
-   {
-    "id": "resume:Psychology",
-    "label": "Psychology",
-    "value": "resume:Psychology"
-   },
-   {
-    "id": "resume:Inpatient",
-    "label": "Inpatient",
-    "value": "resume:Inpatient"
-   }
-  ],
-  "manager": true,
+  "manager": false,
   "consultant": false,
   "contractor": false,
   "considerLevels": [
-   [
-    1,
-    2
-   ],
    [
     3,
     4
    ]
   ],
-  "minYearsExp": 2,
+  "minYearsExp": 4,
   "regions": [
-   {
-    "id": "Central US",
-    "label": "Central US",
-    "value": "Central US"
-   },
    {
     "id": "North America",
     "label": "North America",
     "value": "North America"
    },
    {
-    "id": "Rust Belt",
-    "label": "Great Lakes Region",
-    "value": "Rust Belt"
+    "id": "West South",
+    "label": "Southwestern US",
+    "value": "West South"
    },
    {
-    "id": "Midwest",
-    "label": "Midwest",
-    "value": "Midwest"
+    "id": "Central US",
+    "label": "Central US",
+    "value": "Central US"
    }
   ],
   "stages": [
@@ -289,45 +286,33 @@
     "id": "100-1000 employees",
     "label": "100-1000 employees",
     "value": "100-1000 employees"
-   },
-   {
-    "id": "Series A",
-    "label": "Series A",
-    "value": "Series A"
    }
   ],
-  "fundingLV": "{'id': 'Series A', 'label': 'Series A', 'value': 'Series A'}",
   "markets": [
    {
-    "id": "Hospital & Health Care",
-    "label": "Hospital & Health Care",
-    "value": "Hospital & Health Care"
+    "id": "Social Networking",
+    "label": "Social Networking",
+    "value": "Social Networking"
    }
   ],
-  "timeStamp": "2026-12-22T09:19:37Z",
-  "title": "Senior Mobile Crisis Case Manager",
-  "url": "http://divergehealth.org/jobs/5326123007?gh_jid=5326123007",
-  "jobId": "5326123007",
+  "timeStamp": "2026-12-22T16:54:04Z",
+  "title": "Fixed-Term Recruiter",
+  "url": "https://about.nextdoor.com/careers-list/?gh_jid=8510173",
+  "jobId": "8510173",
   "remote": false,
-  "hybrid": false,
-  "scores": "{'score': 1001.1845501024487, 'matchScore': 0, 'ageScore': 0.9845501024486882, 'richnessScore': 2}",
+  "hybrid": true,
+  "scores": "{'score': 1001.1910572755845, 'matchScore': 0, 'ageScore': 0.9910572755844907, 'richnessScore': 2}",
   "atsJobs": [],
   "matchingTalent": "{'count': 0, 'matches': []}",
   "jobSeniorities": [
    {
-    "id": "manager",
-    "label": "Manager/Senior Manager",
-    "value": "manager"
-   },
-   {
-    "id": "senior",
-    "label": "Senior",
-    "value": "senior"
+    "id": "mid",
+    "label": "Mid",
+    "value": "mid"
    }
   ],
   "jobSeniorityIds": [
-   "manager",
-   "senior"
+   "mid"
   ],
   "isFeatured": false
  },

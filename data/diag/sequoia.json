@@ -1,6 +1,6 @@
 {
  "board": "sequoia",
- "run": "2026-12-22T22:12:37Z",
+ "run": "2026-12-23T02:38:01Z",
  "homepage": {
   "status": 200,
   "bytes": 20389
@@ -42,7 +42,7 @@
  ],
  "cookies": {
   "session": "eyJmbGFzaC\u2026",
-  "session.sig": "zTxkTZGLK2\u2026",
+  "session.sig": "qJbO-AdhJl\u2026",
   "AWSALBAPP-0": "AAAAAAAAAA\u2026",
   "AWSALBAPP-1": "_remove_",
   "AWSALBAPP-2": "_remove_",
@@ -127,7 +127,7 @@
   ],
   "meta": {
    "size": 100,
-   "sequence": "eyJfaWQiOiAiNWQ2MGI0YzI0YmE0Zjk1Yjc2NmI2M2RhZGFiNDc0MWIiLCAic2NvcmUiOiAxLjA4MTU2Mzc1Mjg1MjYyMzR9"
+   "sequence": "eyJfaWQiOiAiZGZlMDM3YjU4YWQwNmU5YjVmOTA5NjZhZTRjYjBlZDQiLCAic2NvcmUiOiAxLjE0NDg5Nzc1Mjk4MzQxMDZ9"
   },
   "job_keys": [
    "applicationWindow",
@@ -155,27 +155,22 @@
  },
  "sample_job": {
   "applicationWindow": "{'status': 'accepting'}",
-  "applyUrl": "https://www.comeet.com/jobs/cyera/17.008/sales-engineer---heartland-enterprise/EE.07F",
-  "companyDomain": "cyera.io",
-  "companyLogos": "{'manual': {'height': 160, 'src': 'https://dzh2zima160vx.cloudfront.net/logo/ec6d92aec09bf6716dbbd9d50089a4ec_208_160?Expires=1861920000&Signature=hr9QoUI4iKYF8Hn~HoiixG3elVHvWPoII2QRBQjO8zeSQJpeGQNuP",
-  "companyId": "Cyera",
-  "companySlug": "cyera",
-  "companyName": "Cyera",
-  "companyStaffCount": 1776,
+  "applyUrl": "https://job-boards.greenhouse.io/mercury/jobs/6304825004",
+  "companyDomain": "mercury.com",
+  "companyLogos": "{'manual': {'height': 160, 'src': 'https://dzh2zima160vx.cloudfront.net/logo/f98054b413ecb703192095377d043aea_320_160?Expires=1861920000&Signature=ma3OPcXFl99XqBt5juUNn1IOSW7hoByAEPbz4Wm9ukCILr1auKCAL",
+  "companyId": "Mercury Banking for Startups",
+  "companySlug": "mercury-banking-for-startups",
+  "companyName": "Mercury",
+  "companyStaffCount": 1807,
   "considerHosted": false,
   "departments": [
-   "Sales"
+   "Engineering"
   ],
   "jobTypes": [
    {
-    "id": "sales-engineer",
-    "label": "Sales Engineer",
-    "value": "sales-engineer"
-   },
-   {
-    "id": "solutions-architect",
-    "label": "Solutions Architect",
-    "value": "solutions-architect"
+    "id": "vp-engineering",
+    "label": "VP of Engineering",
+    "value": "vp-engineering"
    }
   ],
   "jobFunctions": [
@@ -186,96 +181,118 @@
    }
   ],
   "locations": [
-   "Heartland (US)"
+   "San Francisco, CA, New York, NY, Portland, OR,",
+   "Remote within Canada",
+   "United States"
   ],
   "normalizedLocations": [
+   {
+    "id": "San Francisco, California",
+    "label": "San Francisco, California",
+    "value": "San Francisco, California"
+   },
+   {
+    "id": "Canada",
+    "label": "Canada",
+    "value": "Canada"
+   },
    {
     "id": "United States",
     "label": "United States",
     "value": "United States"
    }
   ],
-  "salary": "{'period': {'label': 'Year', 'value': 'year'}, 'minValue': 225000, 'maxValue': 275000, 'currency': {'label': 'USD', 'value': 'USD'}, 'isOriginal': True}",
+  "salary": "{'period': {'label': 'Year', 'value': 'year'}, 'minValue': 380000, 'maxValue': 475000, 'currency': {'label': 'USD', 'value': 'USD'}, 'isOriginal': True}",
   "skills": [
    {
-    "id": "resume:Amazon Web Services",
-    "label": "Amazon Web Services",
-    "value": "resume:Amazon Web Services"
+    "id": "resume:Financial Systems",
+    "label": "Financial Systems",
+    "value": "resume:Financial Systems"
    },
    {
-    "id": "resume:Process Improvement",
-    "label": "Process Improvement",
-    "value": "resume:Process Improvement"
+    "id": "resume:Financial technology",
+    "label": "Financial technology",
+    "value": "resume:Financial technology"
    },
    {
-    "id": "resume:Sales Engineering",
-    "label": "Sales Engineering",
-    "value": "resume:Sales Engineering"
-   },
-   {
-    "id": "resume:Network Protocols",
-    "label": "Network Protocols",
-    "value": "resume:Network Protocols"
+    "id": "resume:Compliance",
+    "label": "Compliance",
+    "value": "resume:Compliance"
    },
    {
     "id": "resume:Artificial Intelligence",
     "label": "Artificial Intelligence",
     "value": "resume:Artificial Intelligence"
+   },
+   {
+    "id": "resume:Developer Experience",
+    "label": "Developer Experience",
+    "value": "resume:Developer Experience"
    }
   ],
   "requiredSkills": [
    {
-    "id": "resume:Amazon Web Services",
-    "label": "Amazon Web Services",
-    "value": "resume:Amazon Web Services"
+    "id": "resume:Financial Systems",
+    "label": "Financial Systems",
+    "value": "resume:Financial Systems"
    },
    {
-    "id": "resume:Process Improvement",
-    "label": "Process Improvement",
-    "value": "resume:Process Improvement"
+    "id": "resume:Financial technology",
+    "label": "Financial technology",
+    "value": "resume:Financial technology"
    },
    {
-    "id": "resume:Sales Engineering",
-    "label": "Sales Engineering",
-    "value": "resume:Sales Engineering"
+    "id": "resume:Compliance",
+    "label": "Compliance",
+    "value": "resume:Compliance"
    }
   ],
   "preferredSkills": [
-   {
-    "id": "resume:Network Protocols",
-    "label": "Network Protocols",
-    "value": "resume:Network Protocols"
-   },
    {
     "id": "resume:Artificial Intelligence",
     "label": "Artificial Intelligence",
     "value": "resume:Artificial Intelligence"
    },
    {
-    "id": "resume:Driving Results",
-    "label": "Driving Results",
-    "value": "resume:Driving Results"
-   },
-   {
-    "id": "resume:Privacy",
-    "label": "Privacy",
-    "value": "resume:Privacy"
-   },
-   {
-    "id": "resume:Databases",
-    "label": "Databases",
-    "value": "resume:Databases"
+    "id": "resume:Developer Experience",
+    "label": "Developer Experience",
+    "value": "resume:Developer Experience"
    }
   ],
-  "manager": false,
+  "manager": true,
   "consultant": false,
   "contractor": false,
-  "considerLevels": [],
+  "considerLevels": [
+   [
+    5,
+    6
+   ],
+   [
+    7,
+    8
+   ],
+   [
+    9,
+    10,
+    11,
+    12
+   ]
+  ],
   "regions": [
    {
     "id": "North America",
     "label": "North America",
     "value": "North America"
+   },
+   {
+    "id": "Pacific States",
+    "label": "Pacific States",
+    "value": "Pacific States"
+   },
+   {
+    "id": "West Coast",
+    "label": "West Coast",
+    "value": "West Coast"
    }
   ],
   "stages": [
@@ -293,29 +310,34 @@
   "fundingLV": "{'id': 'Growth', 'label': 'Growth', 'value': 'Growth'}",
   "markets": [
    {
-    "id": "Computer & Network Security",
-    "label": "Computer & Network Security",
-    "value": "Computer & Network Security"
+    "id": "Banking",
+    "label": "Banking",
+    "value": "Banking"
+   },
+   {
+    "id": "Fintech",
+    "label": "FinTech",
+    "value": "Fintech"
    }
   ],
-  "timeStamp": "2026-12-22T14:02:46Z",
-  "title": "Sales Engineer - Heartland (Enterprise)",
-  "url": "https://www.comeet.com/jobs/cyera/17.008/sales-engineer---heartland-enterprise/EE.07F",
-  "jobId": "EE.07F",
-  "remote": false,
+  "timeStamp": "2026-12-22T17:49:01Z",
+  "title": "VP of Engineering - Platform",
+  "url": "https://job-boards.greenhouse.io/mercury/jobs/6304825004",
+  "jobId": "6304825004",
+  "remote": true,
   "hybrid": false,
-  "scores": "{'score': 1001.1915334687704, 'matchScore': 0, 'ageScore': 0.9915334687704476, 'richnessScore': 2}",
+  "scores": "{'score': 1001.1924718952157, 'matchScore': 0, 'ageScore': 0.9924718952156636, 'richnessScore': 2}",
   "atsJobs": [],
   "matchingTalent": "{'count': 0, 'matches': []}",
   "jobSeniorities": [
    {
-    "id": "mid",
-    "label": "Mid",
-    "value": "mid"
+    "id": "vp",
+    "label": "VP/SVP",
+    "value": "vp"
    }
   ],
   "jobSeniorityIds": [
-   "mid"
+   "vp"
   ],
   "isFeatured": false
  },
