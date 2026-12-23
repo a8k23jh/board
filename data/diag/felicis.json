@@ -1,5 +1,348 @@
 {
  "board": "felicis",
- "run": "2026-12-23T17:59:01Z",
- "first_attempt_error": "HTTPSConnectionPool(host='jobs.felicis.com', port=443): Max retries exceeded with url: /jobs (Caused by ProtocolError('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer')))"
+ "run": "2026-12-23T23:17:04Z",
+ "homepage": {
+  "status": 200,
+  "bytes": 25408
+ },
+ "slugs_tried": [
+  "felicis",
+  "felicis-ventures"
+ ],
+ "attempts": [
+  {
+   "endpoint": "https://jobs.felicis.com/api-boards/search-jobs",
+   "slug": "felicis",
+   "csrf_header": null,
+   "status": 412,
+   "body_head": "{\"error\":\"INVALID_CSRF\"}"
+  },
+  {
+   "endpoint": "https://jobs.felicis.com/api-boards/search-jobs",
+   "slug": "felicis-ventures",
+   "csrf_header": null,
+   "status": 412,
+   "body_head": "{\"error\":\"INVALID_CSRF\"}"
+  },
+  {
+   "endpoint": "https://jobs.felicis.com/api-boards/search-jobs",
+   "slug": "felicis",
+   "csrf_header": "x-csrf-token",
+   "status": 200,
+   "body_head": "{\"version\":{\"client\":{\"git\":\"66ccaa83382521d8bd293e56f8416c7f402103d4\",\"date\":\"2026-12-23T20:23:59.203Z\"},\"server\":{\"git\":\"66ccaa83382521d8bd293e56f8416c7f402103d4\",\"date\":\"2026-12-23T20:23:59.203Z\"}}"
+  }
+ ],
+ "cookies": {
+  "session": "eyJmbGFzaC\u2026",
+  "session.sig": "Z4iHPOaTO0\u2026",
+  "AWSALBAPP-0": "AAAAAAAAAA\u2026",
+  "AWSALBAPP-1": "_remove_",
+  "AWSALBAPP-2": "_remove_",
+  "AWSALBAPP-3": "_remove_"
+ },
+ "token_endpoints": [
+  {
+   "path": "/api-boards/csrf",
+   "status": 200,
+   "head": "<!DOCTYPE html>\n<html class=\"no-js\" lang=\"\">\n    <head>\n        <meta charset=\"utf-8\" />\n        <meta http-equiv=\"x-ua-"
+  },
+  {
+   "path": "/api-boards/csrf-token",
+   "status": 200,
+   "head": "<!DOCTYPE html>\n<html class=\"no-js\" lang=\"\">\n    <head>\n        <meta charset=\"utf-8\" />\n        <meta http-equiv=\"x-ua-"
+  },
+  {
+   "path": "/csrf",
+   "status": 200,
+   "head": "<!DOCTYPE html>\n<html class=\"no-js\" lang=\"\">\n    <head>\n        <meta charset=\"utf-8\" />\n        <meta http-equiv=\"x-ua-"
+  }
+ ],
+ "csrf_candidates": [
+  {
+   "src": "html",
+   "len": 36
+  }
+ ],
+ "working": {
+  "endpoint": "https://jobs.felicis.com/api-boards/search-jobs",
+  "slug": "felicis",
+  "csrf_header": [
+   "x-csrf-token"
+  ]
+ },
+ "search_probe": [
+  {
+   "variant": "query.searchQuery+promote",
+   "jobs": 100,
+   "kw_hit_rate": 0.0
+  },
+  {
+   "variant": "query.searchQuery",
+   "jobs": 100,
+   "kw_hit_rate": 0.0
+  },
+  {
+   "variant": "query.search",
+   "jobs": 100,
+   "kw_hit_rate": 0.0
+  },
+  {
+   "variant": "query.text",
+   "jobs": 100,
+   "kw_hit_rate": 0.0
+  },
+  {
+   "variant": "query.q",
+   "jobs": 100,
+   "kw_hit_rate": 0.0
+  },
+  {
+   "variant": "top.searchQuery",
+   "jobs": 100,
+   "kw_hit_rate": 0.0
+  },
+  {
+   "variant": "query.keywords",
+   "jobs": 100,
+   "kw_hit_rate": 0.0
+  }
+ ],
+ "response_shape": {
+  "keys": [
+   "availableFilters",
+   "debug",
+   "errors",
+   "jobs",
+   "meta",
+   "total",
+   "version"
+  ],
+  "meta": {
+   "size": 100,
+   "sequence": "eyJfaWQiOiAiOTVlNGE1MTAyNjEwN2U1ZDVkYTgzOTE4M2IxM2E4N2MiLCAic2NvcmUiOiAxLjAxODQyNzIyOTUwNzcxNjF9"
+  },
+  "job_keys": [
+   "applicationWindow",
+   "applyUrl",
+   "atsJobs",
+   "companyDomain",
+   "companyId",
+   "companyLogos",
+   "companyName",
+   "companySlug",
+   "companyStaffCount",
+   "considerHosted",
+   "considerLevels",
+   "consultant",
+   "contractor",
+   "departments",
+   "fundingLV",
+   "hybrid",
+   "isFeatured",
+   "jobFunctions",
+   "jobId",
+   "jobSeniorities"
+  ],
+  "job_count": 100
+ },
+ "sample_job": {
+  "applicationWindow": "{'status': 'accepting'}",
+  "applyUrl": "https://jobs.ashbyhq.com/notion/c95e9307-edfd-4c4d-8020-1b6eef7c1e26?utm_source=jobs.felicis.com",
+  "companyDomain": "notion.so",
+  "companyLogos": "{'manual': {'height': 160, 'src': 'https://dzh2zima160vx.cloudfront.net/logo/3c3a754e254889fd5ac2d3b2eaa9910c_240_160?Expires=1861920000&Signature=HX24XhVYncMp8~539b52Vqh7QrpOUv753W7UgotvYV4dapvk-thfz",
+  "companyId": "Notion",
+  "companySlug": "notion",
+  "companyName": "Notion",
+  "companyStaffCount": 7145,
+  "considerHosted": false,
+  "departments": [
+   "Revenue Operations & Strategy "
+  ],
+  "jobTypes": [
+   {
+    "id": "engineer",
+    "label": "Engineer",
+    "value": "engineer"
+   },
+   {
+    "id": "gtm",
+    "label": "GTM",
+    "value": "gtm"
+   }
+  ],
+  "jobFunctions": [
+   {
+    "id": "Marketing",
+    "label": "Marketing",
+    "value": "Marketing"
+   },
+   {
+    "id": "Engineering",
+    "label": "Engineering",
+    "value": "Engineering"
+   }
+  ],
+  "locations": [
+   "San Francisco, California, United States"
+  ],
+  "normalizedLocations": [
+   {
+    "id": "San Francisco, California",
+    "label": "San Francisco, California",
+    "value": "San Francisco, California"
+   }
+  ],
+  "salary": "{'period': {'label': 'Year', 'value': 'year'}, 'minValue': 183000, 'maxValue': 225000, 'currency': {'label': 'USD', 'value': 'USD'}, 'isOriginal': True}",
+  "skills": [
+   {
+    "id": "resume:Marketing",
+    "label": "Marketing",
+    "value": "resume:Marketing"
+   },
+   {
+    "id": "resume:Marketing Automation",
+    "label": "Marketing Automation",
+    "value": "resume:Marketing Automation"
+   },
+   {
+    "id": "resume:Marketo",
+    "label": "Marketo",
+    "value": "resume:Marketo"
+   },
+   {
+    "id": "resume:Marketing Strategy",
+    "label": "Marketing Strategy",
+    "value": "resume:Marketing Strategy"
+   },
+   {
+    "id": "resume:Artificial Intelligence",
+    "label": "Artificial Intelligence",
+    "value": "resume:Artificial Intelligence"
+   }
+  ],
+  "requiredSkills": [
+   {
+    "id": "resume:Marketing",
+    "label": "Marketing",
+    "value": "resume:Marketing"
+   },
+   {
+    "id": "resume:Marketing Automation",
+    "label": "Marketing Automation",
+    "value": "resume:Marketing Automation"
+   },
+   {
+    "id": "resume:Marketo",
+    "label": "Marketo",
+    "value": "resume:Marketo"
+   }
+  ],
+  "preferredSkills": [
+   {
+    "id": "resume:Marketing Strategy",
+    "label": "Marketing Strategy",
+    "value": "resume:Marketing Strategy"
+   },
+   {
+    "id": "resume:Artificial Intelligence",
+    "label": "Artificial Intelligence",
+    "value": "resume:Artificial Intelligence"
+   },
+   {
+    "id": "resume:Lead Management",
+    "label": "Lead Management",
+    "value": "resume:Lead Management"
+   },
+   {
+    "id": "resume:Experimentation",
+    "label": "Experimentation",
+    "value": "resume:Experimentation"
+   },
+   {
+    "id": "resume:Lifecycle Marketing",
+    "label": "Lifecycle Marketing",
+    "value": "resume:Lifecycle Marketing"
+   }
+  ],
+  "manager": false,
+  "consultant": false,
+  "contractor": false,
+  "considerLevels": [
+   [
+    1,
+    2
+   ],
+   [
+    3,
+    4
+   ]
+  ],
+  "minYearsExp": 3,
+  "maxYearsExp": 5,
+  "regions": [
+   {
+    "id": "West Coast",
+    "label": "West Coast",
+    "value": "West Coast"
+   },
+   {
+    "id": "North America",
+    "label": "North America",
+    "value": "North America"
+   },
+   {
+    "id": "Pacific States",
+    "label": "Pacific States",
+    "value": "Pacific States"
+   }
+  ],
+  "stages": [
+   {
+    "id": "1000+ employees",
+    "label": "1000+ employees",
+    "value": "1000+ employees"
+   },
+   {
+    "id": "Growth",
+    "label": "Growth",
+    "value": "Growth"
+   }
+  ],
+  "fundingLV": "{'id': 'Growth', 'label': 'Growth', 'value': 'Growth'}",
+  "markets": [
+   {
+    "id": "Consumer",
+    "label": "Consumer",
+    "value": "Consumer"
+   },
+   {
+    "id": "Productivity",
+    "label": "Productivity",
+    "value": "Productivity"
+   }
+  ],
+  "timeStamp": "2026-12-23T00:00:00Z",
+  "title": "GTM Engineer, Marketing Systems",
+  "url": "https://jobs.ashbyhq.com/notion/c95e9307-edfd-4c4d-8020-1b6eef7c1e26",
+  "jobId": "c95e9307-edfd-4c4d-8020-1b6eef7c1e26",
+  "remote": true,
+  "hybrid": false,
+  "scores": "{'score': 1001.1720674787088, 'matchScore': 0, 'ageScore': 0.9720674787087191, 'richnessScore': 2}",
+  "atsJobs": [],
+  "matchingTalent": "{'count': 0, 'matches': []}",
+  "jobSeniorities": [
+   {
+    "id": "mid",
+    "label": "Mid",
+    "value": "mid"
+   }
+  ],
+  "jobSeniorityIds": [
+   "mid"
+  ],
+  "isFeatured": false
+ },
+ "search_mode": {
+  "variant": "cursor:meta.sequence"
+ }
 }

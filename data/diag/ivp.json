@@ -1,6 +1,6 @@
 {
  "board": "ivp",
- "run": "2026-12-23T17:59:01Z",
+ "run": "2026-12-23T23:17:04Z",
  "homepage": {
   "status": 200,
   "bytes": 19672
@@ -21,12 +21,12 @@
    "slug": "ivp",
    "csrf_header": "x-csrf-token",
    "status": 200,
-   "body_head": "{\"version\":{\"client\":{\"git\":\"f4be28ec50231a323fdbb8440011e4d1379f7652\",\"date\":\"2026-12-19T01:23:57.937Z\"},\"server\":{\"git\":\"f4be28ec50231a323fdbb8440011e4d1379f7652\",\"date\":\"2026-12-19T01:23:57.937Z\"}}"
+   "body_head": "{\"version\":{\"client\":{\"git\":\"66ccaa83382521d8bd293e56f8416c7f402103d4\",\"date\":\"2026-12-23T20:23:59.203Z\"},\"server\":{\"git\":\"66ccaa83382521d8bd293e56f8416c7f402103d4\",\"date\":\"2026-12-23T20:23:59.203Z\"}}"
   }
  ],
  "cookies": {
   "session": "eyJmbGFzaC\u2026",
-  "session.sig": "k4Alkw9_GX\u2026",
+  "session.sig": "nFVg4S7eJt\u2026",
   "AWSALBAPP-0": "AAAAAAAAAA\u2026",
   "AWSALBAPP-1": "_remove_",
   "AWSALBAPP-2": "_remove_",
@@ -111,7 +111,7 @@
   ],
   "meta": {
    "size": 100,
-   "sequence": "eyJfaWQiOiAiOWJlYjdhYjE2Nzc5ZmNkYTU0YmUwODEwMjMwNTIwNzgiLCAic2NvcmUiOiAxLjEzMzM0NDE0NjUwMDM4NTd9"
+   "sequence": "eyJfaWQiOiAiMzkxOTk4NWI5ZjdhNDcyYzlmNmVjZDU4YmFlMTgxNDQiLCAic2NvcmUiOiAxLjEyNTQzMTc5NzU3MTM3MzV9"
   },
   "job_keys": [
    "applicationWindow",
@@ -128,36 +128,59 @@
    "consultant",
    "contractor",
    "departments",
-   "fundingLV",
    "hybrid",
    "isFeatured",
    "jobFunctions",
    "jobId",
-   "jobSeniorities"
+   "jobSeniorities",
+   "jobSeniorityIds"
   ],
   "job_count": 100
  },
  "sample_job": {
   "applicationWindow": "{'status': 'accepting'}",
-  "applyUrl": "https://jobs.ashbyhq.com/skydio/6d2d35d4-fa2e-4cb0-a440-6e2fa6c16e84?utm_source=careers.ivp.com",
-  "companyDomain": "skydio.com",
-  "companyLogos": "{'manual': {'height': 160, 'src': 'https://dzh2zima160vx.cloudfront.net/logo/db703954f430cd9b6a3c2b4ee05dc101_234_160?Expires=1861920000&Signature=IsRxV~gJnNMJvv8xQGxrEkeTF85B1fmx-mg4VpamyDPJG-kZNURj~",
-  "companyId": "Skydio",
-  "companySlug": "skydio",
-  "companyName": "Skydio",
-  "companyStaffCount": 1111,
+  "applyUrl": "https://apply.workable.com/j/DDDAD837DA",
+  "companyDomain": "groundtruth.com",
+  "companyLogos": "{'manual': {'height': 160, 'src': 'https://dzh2zima160vx.cloudfront.net/logo/e552b71361872c6a81cb1eb75750c50f_320_160?Expires=1861920000&Signature=loQmhEAG-Du1Q~1aPlZIWvLypDM7VYIS6VUuJev3T309cFWpgHgzI",
+  "companyId": "GroundTruth",
+  "companySlug": "groundtruth",
+  "companyName": "GroundTruth",
+  "companyStaffCount": 376,
   "considerHosted": false,
-  "departments": [
-   "Sales"
-  ],
+  "departments": [],
   "jobTypes": [
    {
-    "id": "enterprise-account-manager",
-    "label": "Enterprise Account Manager",
-    "value": "enterprise-account-manager"
+    "id": "sales-professional",
+    "label": "Sales Professional",
+    "value": "sales-professional"
+   },
+   {
+    "id": "sales",
+    "label": "Sales",
+    "value": "sales"
+   },
+   {
+    "id": "sales-enablement",
+    "label": "Sales Enablement",
+    "value": "sales-enablement"
+   },
+   {
+    "id": "account-executive",
+    "label": "Account Executive",
+    "value": "account-executive"
+   },
+   {
+    "id": "sales-strategy",
+    "label": "Sales Strategy",
+    "value": "sales-strategy"
    }
   ],
   "jobFunctions": [
+   {
+    "id": "Marketing",
+    "label": "Marketing",
+    "value": "Marketing"
+   },
    {
     "id": "Sales",
     "label": "Sales",
@@ -165,85 +188,85 @@
    }
   ],
   "locations": [
-   "San Mateo, California, United States"
+   "Bentonville, Arkansas, United States"
   ],
   "normalizedLocations": [
    {
-    "id": "San Mateo, California",
-    "label": "San Mateo, California",
-    "value": "San Mateo, California"
+    "id": "Bentonville, Arkansas",
+    "label": "Bentonville, Arkansas",
+    "value": "Bentonville, Arkansas"
    }
   ],
-  "salary": "{'period': {'label': 'Year', 'value': 'year'}, 'minValue': 112000, 'maxValue': 155000, 'currency': {'label': 'USD', 'value': 'USD'}, 'isOriginal': True}",
+  "salary": "{'period': {'label': 'Year', 'value': 'year'}, 'minValue': 110000, 'maxValue': 130000, 'currency': {'label': 'USD', 'value': 'USD'}, 'isOriginal': True}",
   "skills": [
    {
-    "id": "resume:Physical Security",
-    "label": "Physical Security",
-    "value": "resume:Physical Security"
+    "id": "resume:Sales Strategy",
+    "label": "Sales Strategy",
+    "value": "resume:Sales Strategy"
    },
    {
-    "id": "resume:DoD",
-    "label": "DoD",
-    "value": "resume:DoD"
+    "id": "resume:Marketing",
+    "label": "Marketing",
+    "value": "resume:Marketing"
    },
    {
-    "id": "resume:Equity",
-    "label": "Equity",
-    "value": "resume:Equity"
+    "id": "resume:Linkedin Sales Navigator",
+    "label": "Linkedin Sales Navigator",
+    "value": "resume:Linkedin Sales Navigator"
    },
    {
-    "id": "resume:Salesforce",
-    "label": "Salesforce",
-    "value": "resume:Salesforce"
+    "id": "resume:Relationship Management",
+    "label": "Relationship Management",
+    "value": "resume:Relationship Management"
    },
    {
-    "id": "resume:Vehicles",
-    "label": "Vehicles",
-    "value": "resume:Vehicles"
+    "id": "resume:Business Intelligence",
+    "label": "Business Intelligence",
+    "value": "resume:Business Intelligence"
    }
   ],
   "requiredSkills": [
    {
-    "id": "resume:Physical Security",
-    "label": "Physical Security",
-    "value": "resume:Physical Security"
+    "id": "resume:Sales Strategy",
+    "label": "Sales Strategy",
+    "value": "resume:Sales Strategy"
    },
    {
-    "id": "resume:DoD",
-    "label": "DoD",
-    "value": "resume:DoD"
+    "id": "resume:Marketing",
+    "label": "Marketing",
+    "value": "resume:Marketing"
    },
    {
-    "id": "resume:Equity",
-    "label": "Equity",
-    "value": "resume:Equity"
+    "id": "resume:Linkedin Sales Navigator",
+    "label": "Linkedin Sales Navigator",
+    "value": "resume:Linkedin Sales Navigator"
    }
   ],
   "preferredSkills": [
    {
-    "id": "resume:Salesforce",
-    "label": "Salesforce",
-    "value": "resume:Salesforce"
+    "id": "resume:Relationship Management",
+    "label": "Relationship Management",
+    "value": "resume:Relationship Management"
    },
    {
-    "id": "resume:Vehicles",
-    "label": "Vehicles",
-    "value": "resume:Vehicles"
+    "id": "resume:Business Intelligence",
+    "label": "Business Intelligence",
+    "value": "resume:Business Intelligence"
    },
    {
-    "id": "resume:SaaS Sales",
-    "label": "SaaS Sales",
-    "value": "resume:SaaS Sales"
+    "id": "resume:Artificial Intelligence",
+    "label": "Artificial Intelligence",
+    "value": "resume:Artificial Intelligence"
    },
    {
-    "id": "resume:State & Local",
-    "label": "State & Local",
-    "value": "resume:State & Local"
+    "id": "resume:Advertising",
+    "label": "Advertising",
+    "value": "resume:Advertising"
    },
    {
-    "id": "resume:Top Secret",
-    "label": "Clearance",
-    "value": "resume:Top Secret"
+    "id": "resume:SDR",
+    "label": "SDR",
+    "value": "resume:SDR"
    }
   ],
   "manager": false,
@@ -251,64 +274,59 @@
   "contractor": false,
   "considerLevels": [
    [
-    3,
-    4
+    1,
+    2
    ],
    [
-    5,
-    6
+    3,
+    4
    ]
   ],
-  "minYearsExp": 5,
+  "minYearsExp": 1,
+  "maxYearsExp": 3,
   "regions": [
    {
-    "id": "West Coast",
-    "label": "West Coast",
-    "value": "West Coast"
+    "id": "Central US",
+    "label": "Central US",
+    "value": "Central US"
    },
    {
     "id": "North America",
     "label": "North America",
     "value": "North America"
-   },
-   {
-    "id": "Pacific States",
-    "label": "Pacific States",
-    "value": "Pacific States"
    }
   ],
   "stages": [
    {
-    "id": "1000+ employees",
-    "label": "1000+ employees",
-    "value": "1000+ employees"
-   },
-   {
-    "id": "Growth",
-    "label": "Growth",
-    "value": "Growth"
+    "id": "100-1000 employees",
+    "label": "100-1000 employees",
+    "value": "100-1000 employees"
    }
   ],
-  "fundingLV": "{'id': 'Growth', 'label': 'Growth', 'value': 'Growth'}",
   "markets": [
    {
-    "id": "AI",
-    "label": "AI",
-    "value": "AI"
+    "id": "Enterprise Software",
+    "label": "Enterprise Software",
+    "value": "Enterprise Software"
    },
    {
-    "id": "Aviation & Aerospace",
-    "label": "Aviation & Aerospace",
-    "value": "Aviation & Aerospace"
+    "id": "Marketing and Advertising",
+    "label": "Marketing and Advertising",
+    "value": "Marketing and Advertising"
+   },
+   {
+    "id": "SaaS",
+    "label": "SaaS",
+    "value": "SaaS"
    }
   ],
   "timeStamp": "2026-12-23T00:00:00Z",
-  "title": "Army Enterprise Account Manager",
-  "url": "https://jobs.ashbyhq.com/skydio/6d2d35d4-fa2e-4cb0-a440-6e2fa6c16e84",
-  "jobId": "6d2d35d4-fa2e-4cb0-a440-6e2fa6c16e84",
+  "title": "Account Executive - Sales & Strategy",
+  "url": "https://apply.workable.com/j/DDDAD837DA",
+  "jobId": "DDDAD837DA",
   "remote": true,
   "hybrid": false,
-  "scores": "{'score': 1001.1796277349846, 'matchScore': 0, 'ageScore': 0.9796277349845679, 'richnessScore': 2}",
+  "scores": "{'score': 1001.1718146810255, 'matchScore': 0, 'ageScore': 0.971814681025463, 'richnessScore': 2}",
   "atsJobs": [],
   "matchingTalent": "{'count': 0, 'matches': []}",
   "jobSeniorities": [

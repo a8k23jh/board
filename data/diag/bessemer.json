@@ -1,6 +1,6 @@
 {
  "board": "bessemer",
- "run": "2026-12-23T17:59:01Z",
+ "run": "2026-12-23T23:17:04Z",
  "homepage": {
   "status": 200,
   "bytes": 21542
@@ -45,12 +45,12 @@
    "slug": "bessemer-ventures",
    "csrf_header": "x-csrf-token",
    "status": 200,
-   "body_head": "{\"version\":{\"client\":{\"git\":\"f4be28ec50231a323fdbb8440011e4d1379f7652\",\"date\":\"2026-12-19T01:23:57.937Z\"},\"server\":{\"git\":\"f4be28ec50231a323fdbb8440011e4d1379f7652\",\"date\":\"2026-12-19T01:23:57.937Z\"}}"
+   "body_head": "{\"version\":{\"client\":{\"git\":\"66ccaa83382521d8bd293e56f8416c7f402103d4\",\"date\":\"2026-12-23T20:23:59.203Z\"},\"server\":{\"git\":\"66ccaa83382521d8bd293e56f8416c7f402103d4\",\"date\":\"2026-12-23T20:23:59.203Z\"}}"
   }
  ],
  "cookies": {
   "session": "eyJmbGFzaC\u2026",
-  "session.sig": "l5auNY8SNQ\u2026",
+  "session.sig": "0WoNSGhjoJ\u2026",
   "AWSALBAPP-0": "AAAAAAAAAA\u2026",
   "AWSALBAPP-1": "_remove_",
   "AWSALBAPP-2": "_remove_",
@@ -135,7 +135,7 @@
   ],
   "meta": {
    "size": 100,
-   "sequence": "eyJfaWQiOiAiZjZmZWUxMTZmZjI2ZTZmZDdkOGNiZTNmN2JiYjE3NmEiLCAic2NvcmUiOiAxLjA3OTkwNTgwMTU1NjcxM30="
+   "sequence": "eyJfaWQiOiAiMGNhYTIwZjhmNGYxMGFmMmFhNDExZDZiOWZlNTUxZmIiLCAic2NvcmUiOiAxLjA5NTk4NDQ0MTI3ODE2MzZ9"
   },
   "job_keys": [
    "applicationWindow",
@@ -163,30 +163,40 @@
  },
  "sample_job": {
   "applicationWindow": "{'status': 'accepting'}",
-  "applyUrl": "https://subtlemedical.com/careers/machine-learning-software-engineer-testtt",
-  "companyDomain": "subtlemedical.com",
-  "companyLogos": "{'manual': {'height': 160, 'src': 'https://dzh2zima160vx.cloudfront.net/logo/ec38665110802a8f31011453cdefac63_320_160?Expires=1861920000&Signature=ptb~1-o-RrjIohjRIYcIQl2MxsAhn7gf3Tk~G6Lh4jCGtE1pTg-zh",
-  "companyId": "Subtle Medical",
-  "companySlug": "subtle-medical",
-  "companyName": "Subtle Medical",
-  "companyStaffCount": 78,
+  "applyUrl": "https://careers.withwaymo.com/jobs?gh_jid=8489731",
+  "companyDomain": "waymo.com",
+  "companyLogos": "{'manual': {'height': 160, 'src': 'https://dzh2zima160vx.cloudfront.net/logo/a04896dd1b05b675a7df4762df4fe370_112_160?Expires=1861920000&Signature=EdNw9DPJCYDLbjxU5eEwWJ1ELHjFa3WTlbbzZOXLlSmfSbgMtG32z",
+  "companyId": "Waymo",
+  "companySlug": "waymo",
+  "companyName": "Waymo",
+  "companyStaffCount": 3661,
   "considerHosted": false,
   "departments": [
-   "Engineering"
+   "CSI (7LV)"
   ],
   "jobTypes": [
    {
-    "id": "software-engineer",
-    "label": "Software Engineer",
-    "value": "software-engineer"
+    "id": "tech-lead",
+    "label": "Tech Lead",
+    "value": "tech-lead"
    },
    {
-    "id": "data-scientist",
-    "label": "Data Scientist",
-    "value": "data-scientist"
+    "id": "engineer",
+    "label": "Engineer",
+    "value": "engineer"
+   },
+   {
+    "id": "driver",
+    "label": "Driver",
+    "value": "driver"
    }
   ],
   "jobFunctions": [
+   {
+    "id": "Other",
+    "label": "Other",
+    "value": "Other"
+   },
    {
     "id": "Engineering",
     "label": "Engineering",
@@ -194,85 +204,85 @@
    }
   ],
   "locations": [
-   "USA"
+   "Mountain View, CA, USA"
   ],
   "normalizedLocations": [
    {
-    "id": "United States",
-    "label": "United States",
-    "value": "United States"
+    "id": "Mountain View, California",
+    "label": "Mountain View, California",
+    "value": "Mountain View, California"
    }
   ],
-  "salary": "{'period': {'label': 'Year', 'value': 'year'}, 'minValue': 130000, 'maxValue': 170000, 'currency': {'label': 'USD', 'value': 'USD'}, 'isOriginal': True}",
+  "salary": "{'period': {'label': 'Year', 'value': 'year'}, 'minValue': 251000, 'maxValue': 310000, 'currency': {'label': 'USD', 'value': 'USD'}, 'isOriginal': True}",
   "skills": [
+   {
+    "id": "resume:Analytics",
+    "label": "Analytics",
+    "value": "resume:Analytics"
+   },
+   {
+    "id": "resume:Statistics",
+    "label": "Statistics",
+    "value": "resume:Statistics"
+   },
+   {
+    "id": "resume:Infrastructure",
+    "label": "Infrastructure",
+    "value": "resume:Infrastructure"
+   },
    {
     "id": "resume:Artificial Intelligence",
     "label": "Artificial Intelligence",
     "value": "resume:Artificial Intelligence"
    },
    {
-    "id": "resume:Networking",
-    "label": "Networking Technologies",
-    "value": "resume:Networking"
-   },
-   {
-    "id": "resume:HIPAA",
-    "label": "HIPAA",
-    "value": "resume:HIPAA"
-   },
-   {
-    "id": "resume:Full Stack Development",
-    "label": "Full Stack Development",
-    "value": "resume:Full Stack Development"
-   },
-   {
-    "id": "resume:SQL",
-    "label": "SQL",
-    "value": "resume:SQL"
+    "id": "resume:Experimentation",
+    "label": "Experimentation",
+    "value": "resume:Experimentation"
    }
   ],
   "requiredSkills": [
    {
+    "id": "resume:Analytics",
+    "label": "Analytics",
+    "value": "resume:Analytics"
+   },
+   {
+    "id": "resume:Statistics",
+    "label": "Statistics",
+    "value": "resume:Statistics"
+   },
+   {
+    "id": "resume:Infrastructure",
+    "label": "Infrastructure",
+    "value": "resume:Infrastructure"
+   }
+  ],
+  "preferredSkills": [
+   {
     "id": "resume:Artificial Intelligence",
     "label": "Artificial Intelligence",
     "value": "resume:Artificial Intelligence"
    },
    {
-    "id": "resume:Networking",
-    "label": "Networking Technologies",
-    "value": "resume:Networking"
+    "id": "resume:Experimentation",
+    "label": "Experimentation",
+    "value": "resume:Experimentation"
    },
    {
-    "id": "resume:HIPAA",
-    "label": "HIPAA",
-    "value": "resume:HIPAA"
-   }
-  ],
-  "preferredSkills": [
-   {
-    "id": "resume:Full Stack Development",
-    "label": "Full Stack Development",
-    "value": "resume:Full Stack Development"
+    "id": "resume:Robotics",
+    "label": "Robotics",
+    "value": "resume:Robotics"
    },
    {
-    "id": "resume:SQL",
-    "label": "SQL",
-    "value": "resume:SQL"
+    "id": "resume:Technical Leadership",
+    "label": "Technical Leadership",
+    "value": "resume:Technical Leadership"
    },
    {
-    "id": "resume:Research",
-    "label": "Research",
-    "value": "resume:Research"
-   },
-   {
-    "id": "resume:Data Management",
-    "label": "Data Engineering",
-    "value": "resume:Data Management"
-   },
-   {
-    "id": "resume:Python",
-    "label": "Python",
-    "value": "resume:Python"
+    "id": "resume:Machine Learning",
+    "label": "Machine Learning",
+    "value": "resume:Machine Learning"
    }
   ],
   "manager": false,
@@ -288,19 +298,28 @@
     6
    ]
   ],
-  "minYearsExp": 5,
   "regions": [
+   {
+    "id": "West Coast",
+    "label": "West Coast",
+    "value": "West Coast"
+   },
    {
     "id": "North America",
     "label": "North America",
     "value": "North America"
+   },
+   {
+    "id": "Pacific States",
+    "label": "Pacific States",
+    "value": "Pacific States"
    }
   ],
   "stages": [
    {
-    "id": "10-100 employees",
-    "label": "10-100 employees",
-    "value": "10-100 employees"
+    "id": "1000+ employees",
+    "label": "1000+ employees",
+    "value": "1000+ employees"
    },
    {
     "id": "Growth",
@@ -311,23 +330,18 @@
   "fundingLV": "{'id': 'Growth', 'label': 'Growth', 'value': 'Growth'}",
   "markets": [
    {
-    "id": "AI",
-    "label": "AI",
-    "value": "AI"
-   },
-   {
-    "id": "Medical Devices",
-    "label": "Medical Devices",
-    "value": "Medical Devices"
+    "id": "Autonomous Vehicles",
+    "label": "Autonomous Vehicles",
+    "value": "Autonomous Vehicles"
    }
   ],
-  "timeStamp": "2026-12-23T00:02:05Z",
-  "title": "Machine Learning Software Engineer Testtt",
-  "url": "https://subtlemedical.com/careers/machine-learning-software-engineer-testtt",
-  "jobId": "machine-learning-software-engineer-testtt",
+  "timeStamp": "2026-12-23T09:51:38Z",
+  "title": "Tech Lead, Waymo Driver Metrics & Query Infrastructure",
+  "url": "https://careers.withwaymo.com/jobs?gh_jid=8489731",
+  "jobId": "8489731",
   "remote": false,
-  "hybrid": false,
-  "scores": "{'score': 1001.1804356829383, 'matchScore': 0, 'ageScore': 0.9804356829382717, 'richnessScore': 2}",
+  "hybrid": true,
+  "scores": "{'score': 1001.185402898093, 'matchScore': 0, 'ageScore': 0.9854028980929784, 'richnessScore': 2}",
   "atsJobs": [],
   "matchingTalent": "{'count': 0, 'matches': []}",
   "jobSeniorities": [
@@ -335,10 +349,16 @@
     "id": "mid",
     "label": "Mid",
     "value": "mid"
+   },
+   {
+    "id": "senior",
+    "label": "Senior",
+    "value": "senior"
    }
   ],
   "jobSeniorityIds": [
-   "mid"
+   "mid",
+   "senior"
   ],
   "isFeatured": false
  },

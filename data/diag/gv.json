@@ -1,6 +1,6 @@
 {
  "board": "gv",
- "run": "2026-12-23T17:59:01Z",
+ "run": "2026-12-23T23:17:04Z",
  "homepage": {
   "status": 200,
   "bytes": 26344
@@ -29,12 +29,12 @@
    "slug": "gv",
    "csrf_header": "x-csrf-token",
    "status": 200,
-   "body_head": "{\"version\":{\"client\":{\"git\":\"f4be28ec50231a323fdbb8440011e4d1379f7652\",\"date\":\"2026-12-19T01:23:57.937Z\"},\"server\":{\"git\":\"f4be28ec50231a323fdbb8440011e4d1379f7652\",\"date\":\"2026-12-19T01:23:57.937Z\"}}"
+   "body_head": "{\"version\":{\"client\":{\"git\":\"66ccaa83382521d8bd293e56f8416c7f402103d4\",\"date\":\"2026-12-23T20:23:59.203Z\"},\"server\":{\"git\":\"66ccaa83382521d8bd293e56f8416c7f402103d4\",\"date\":\"2026-12-23T20:23:59.203Z\"}}"
   }
  ],
  "cookies": {
   "session": "eyJmbGFzaC\u2026",
-  "session.sig": "XVVkgzL7ti\u2026",
+  "session.sig": "YyMeptpmMC\u2026",
   "AWSALBAPP-0": "AAAAAAAAAA\u2026",
   "AWSALBAPP-1": "_remove_",
   "AWSALBAPP-2": "_remove_",
@@ -119,7 +119,7 @@
   ],
   "meta": {
    "size": 100,
-   "sequence": "eyJfaWQiOiAiYmI2ZDYzYzdjNzA2NWFlNmIzNTcyYmI5OTBlMmU2NjEiLCAic2NvcmUiOiAxLjE0MDY0MzAyOTMwMDE1NDR9"
+   "sequence": "eyJfaWQiOiAiYmVhZjY4MTI1NmYzYTgyODI2OGIyMzE0ZjFkMWY4MWYiLCAic2NvcmUiOiAxLjEzNzk0Nzg0MDE4MjQ4NDV9"
   },
   "job_keys": [
    "applicationWindow",
@@ -147,116 +147,136 @@
  },
  "sample_job": {
   "applicationWindow": "{'status': 'accepting'}",
-  "applyUrl": "https://job-boards.greenhouse.io/censys/jobs/8891490002",
-  "companyDomain": "censys.io",
-  "companyLogos": "{'manual': {'height': 160, 'src': 'https://dzh2zima160vx.cloudfront.net/logo/3f50043fa48b00ab67eab68579d7a129_288_160?Expires=1861920000&Signature=KPFgBDzZ6EO2OchXNe~tdfckMMvoKYR8b2Ct0BIMkmFUSntV9XpDr",
-  "companyId": "Censys",
-  "companySlug": "censys",
-  "companyName": "Censys",
-  "companyStaffCount": 158,
+  "applyUrl": "https://careers.withwaymo.com/jobs?gh_jid=8489731",
+  "companyDomain": "waymo.com",
+  "companyLogos": "{'manual': {'height': 160, 'src': 'https://dzh2zima160vx.cloudfront.net/logo/a04896dd1b05b675a7df4762df4fe370_112_160?Expires=1861920000&Signature=EdNw9DPJCYDLbjxU5eEwWJ1ELHjFa3WTlbbzZOXLlSmfSbgMtG32z",
+  "companyId": "Waymo",
+  "companySlug": "waymo",
+  "companyName": "Waymo",
+  "companyStaffCount": 3661,
   "considerHosted": false,
   "departments": [
-   "Research"
+   "CSI (7LV)"
   ],
   "jobTypes": [
    {
-    "id": "security-professional",
-    "label": "Security Professional",
-    "value": "security-professional"
+    "id": "tech-lead",
+    "label": "Tech Lead",
+    "value": "tech-lead"
    },
    {
-    "id": "people-manager",
-    "label": "People Manager",
-    "value": "people-manager"
+    "id": "engineer",
+    "label": "Engineer",
+    "value": "engineer"
+   },
+   {
+    "id": "driver",
+    "label": "Driver",
+    "value": "driver"
    }
   ],
-  "jobFunctions": [],
+  "jobFunctions": [
+   {
+    "id": "Other",
+    "label": "Other",
+    "value": "Other"
+   },
+   {
+    "id": "Engineering",
+    "label": "Engineering",
+    "value": "Engineering"
+   }
+  ],
   "locations": [
-   "Remote (US)"
+   "Mountain View, CA, USA"
   ],
   "normalizedLocations": [
    {
-    "id": "United States",
-    "label": "United States",
-    "value": "United States"
+    "id": "Mountain View, California",
+    "label": "Mountain View, California",
+    "value": "Mountain View, California"
    }
   ],
-  "salary": "{'period': {'label': 'Year', 'value': 'year'}, 'minValue': 225000, 'maxValue': 297000, 'currency': {'label': 'USD', 'value': 'USD'}, 'isOriginal': True}",
+  "salary": "{'period': {'label': 'Year', 'value': 'year'}, 'minValue': 251000, 'maxValue': 310000, 'currency': {'label': 'USD', 'value': 'USD'}, 'isOriginal': True}",
   "skills": [
+   {
+    "id": "resume:Analytics",
+    "label": "Analytics",
+    "value": "resume:Analytics"
+   },
+   {
+    "id": "resume:Statistics",
+    "label": "Statistics",
+    "value": "resume:Statistics"
+   },
+   {
+    "id": "resume:Infrastructure",
+    "label": "Infrastructure",
+    "value": "resume:Infrastructure"
+   },
    {
     "id": "resume:Artificial Intelligence",
     "label": "Artificial Intelligence",
     "value": "resume:Artificial Intelligence"
    },
    {
-    "id": "resume:Research",
-    "label": "Research",
-    "value": "resume:Research"
-   },
-   {
-    "id": "resume:CSA",
-    "label": "CSA",
-    "value": "resume:CSA"
-   },
-   {
-    "id": "resume:Python",
-    "label": "Python",
-    "value": "resume:Python"
-   },
-   {
-    "id": "resume:Voter Targeting",
-    "label": "Voter Targeting/Outreach",
-    "value": "resume:Voter Targeting"
+    "id": "resume:Experimentation",
+    "label": "Experimentation",
+    "value": "resume:Experimentation"
    }
   ],
   "requiredSkills": [
    {
+    "id": "resume:Analytics",
+    "label": "Analytics",
+    "value": "resume:Analytics"
+   },
+   {
+    "id": "resume:Statistics",
+    "label": "Statistics",
+    "value": "resume:Statistics"
+   },
+   {
+    "id": "resume:Infrastructure",
+    "label": "Infrastructure",
+    "value": "resume:Infrastructure"
+   }
+  ],
+  "preferredSkills": [
+   {
     "id": "resume:Artificial Intelligence",
     "label": "Artificial Intelligence",
     "value": "resume:Artificial Intelligence"
    },
    {
-    "id": "resume:Research",
-    "label": "Research",
-    "value": "resume:Research"
+    "id": "resume:Experimentation",
+    "label": "Experimentation",
+    "value": "resume:Experimentation"
    },
    {
-    "id": "resume:CSA",
-    "label": "CSA",
-    "value": "resume:CSA"
+    "id": "resume:Robotics",
+    "label": "Robotics",
+    "value": "resume:Robotics"
+   },
+   {
+    "id": "resume:Technical Leadership",
+    "label": "Technical Leadership",
+    "value": "resume:Technical Leadership"
+   },
+   {
+    "id": "resume:Machine Learning",
+    "label": "Machine Learning",
+    "value": "resume:Machine Learning"
    }
   ],
-  "preferredSkills": [
-   {
-    "id": "resume:Python",
-    "label": "Python",
-    "value": "resume:Python"
-   },
-   {
-    "id": "resume:Voter Targeting",
-    "label": "Voter Targeting/Outreach",
-    "value": "resume:Voter Targeting"
-   },
-   {
-    "id": "resume:Orchestration",
-    "label": "Orchestration",
-    "value": "resume:Orchestration"
-   },
-   {
-    "id": "resume:Network Protocols",
-    "label": "Network Protocols",
-    "value": "resume:Network Protocols"
-   },
-   {
-    "id": "resume:Open Source Software",
-    "label": "Open Source Software",
-    "value": "resume:Open Source Software"
-   }
-  ],
-  "manager": true,
+  "manager": false,
   "consultant": false,
   "contractor": false,
   "considerLevels": [
+   [
+    3,
+    4
+   ],
    [
     5,
     6
@@ -264,16 +284,26 @@
   ],
   "regions": [
    {
+    "id": "West Coast",
+    "label": "West Coast",
+    "value": "West Coast"
+   },
+   {
     "id": "North America",
     "label": "North America",
     "value": "North America"
+   },
+   {
+    "id": "Pacific States",
+    "label": "Pacific States",
+    "value": "Pacific States"
    }
   ],
   "stages": [
    {
-    "id": "100-1000 employees",
-    "label": "100-1000 employees",
-    "value": "100-1000 employees"
+    "id": "1000+ employees",
+    "label": "1000+ employees",
+    "value": "1000+ employees"
    },
    {
     "id": "Growth",
@@ -284,29 +314,35 @@
   "fundingLV": "{'id': 'Growth', 'label': 'Growth', 'value': 'Growth'}",
   "markets": [
    {
-    "id": "Security",
-    "label": "Security",
-    "value": "Security"
+    "id": "Autonomous Vehicles",
+    "label": "Autonomous Vehicles",
+    "value": "Autonomous Vehicles"
    }
   ],
-  "timeStamp": "2026-12-23T01:24:42Z",
-  "title": "Director of Offensive Security",
-  "url": "https://job-boards.greenhouse.io/censys/jobs/8891490002",
-  "jobId": "8891490002",
-  "remote": true,
-  "hybrid": false,
-  "scores": "{'score': 1001.1814697632315, 'matchScore': 0, 'ageScore': 0.9814697632314815, 'richnessScore': 2}",
+  "timeStamp": "2026-12-23T09:51:38Z",
+  "title": "Tech Lead, Waymo Driver Metrics & Query Infrastructure",
+  "url": "https://careers.withwaymo.com/jobs?gh_jid=8489731",
+  "jobId": "8489731",
+  "remote": false,
+  "hybrid": true,
+  "scores": "{'score': 1001.185402898093, 'matchScore': 0, 'ageScore': 0.9854028980929784, 'richnessScore': 2}",
   "atsJobs": [],
   "matchingTalent": "{'count': 0, 'matches': []}",
   "jobSeniorities": [
    {
-    "id": "director",
-    "label": "Director/Senior Director",
-    "value": "director"
+    "id": "mid",
+    "label": "Mid",
+    "value": "mid"
+   },
+   {
+    "id": "senior",
+    "label": "Senior",
+    "value": "senior"
    }
   ],
   "jobSeniorityIds": [
-   "director"
+   "mid",
+   "senior"
   ],
   "isFeatured": false
  },
