@@ -1,6 +1,6 @@
 {
  "board": "gv",
- "run": "2026-12-23T23:17:04Z",
+ "run": "2026-12-24T03:29:55Z",
  "homepage": {
   "status": 200,
   "bytes": 26344
@@ -34,7 +34,7 @@
  ],
  "cookies": {
   "session": "eyJmbGFzaC\u2026",
-  "session.sig": "YyMeptpmMC\u2026",
+  "session.sig": "wG669xnyao\u2026",
   "AWSALBAPP-0": "AAAAAAAAAA\u2026",
   "AWSALBAPP-1": "_remove_",
   "AWSALBAPP-2": "_remove_",
@@ -119,7 +119,7 @@
   ],
   "meta": {
    "size": 100,
-   "sequence": "eyJfaWQiOiAiYmVhZjY4MTI1NmYzYTgyODI2OGIyMzE0ZjFkMWY4MWYiLCAic2NvcmUiOiAxLjEzNzk0Nzg0MDE4MjQ4NDV9"
+   "sequence": "eyJfaWQiOiAiODM5YmU1N2RjYjE0ODY5MjBmMzA3YTIxYmI5NjczOTMiLCAic2NvcmUiOiAxLjE1MTQ5NDA5MDQ1MjU0NjR9"
   },
   "job_keys": [
    "applicationWindow",
@@ -136,51 +136,41 @@
    "consultant",
    "contractor",
    "departments",
-   "fundingLV",
    "hybrid",
    "isFeatured",
    "jobFunctions",
    "jobId",
-   "jobSeniorities"
+   "jobSeniorities",
+   "jobSeniorityIds"
   ],
   "job_count": 100
  },
  "sample_job": {
   "applicationWindow": "{'status': 'accepting'}",
-  "applyUrl": "https://careers.withwaymo.com/jobs?gh_jid=8489731",
-  "companyDomain": "waymo.com",
-  "companyLogos": "{'manual': {'height': 160, 'src': 'https://dzh2zima160vx.cloudfront.net/logo/a04896dd1b05b675a7df4762df4fe370_112_160?Expires=1861920000&Signature=EdNw9DPJCYDLbjxU5eEwWJ1ELHjFa3WTlbbzZOXLlSmfSbgMtG32z",
-  "companyId": "Waymo",
-  "companySlug": "waymo",
-  "companyName": "Waymo",
-  "companyStaffCount": 3661,
+  "applyUrl": "https://jobs.lever.co/aledade/3e39ec09-0e0f-4a77-b2aa-bdb8696b101d?lever-source%5B%5D=jobs.gv.com",
+  "companyDomain": "aledade.com",
+  "companyLogos": "{'manual': {'height': 160, 'src': 'https://dzh2zima160vx.cloudfront.net/logo/bd2138c964bd6433d2b5ea9e1f86b4fe_208_160?Expires=1861920000&Signature=JIApJVTZcWDUh2ZJdjxx7LblqnyA0ExTC7wBbmfP7rRc5pkveyKXy",
+  "companyId": "Aledade",
+  "companySlug": "aledade",
+  "companyName": "Aledade",
+  "companyStaffCount": 1964,
   "considerHosted": false,
   "departments": [
-   "CSI (7LV)"
+   "Technology"
   ],
   "jobTypes": [
    {
-    "id": "tech-lead",
-    "label": "Tech Lead",
-    "value": "tech-lead"
+    "id": "senior-software-engineer",
+    "label": "Senior Software Engineer",
+    "value": "senior-software-engineer"
    },
    {
-    "id": "engineer",
-    "label": "Engineer",
-    "value": "engineer"
-   },
-   {
-    "id": "driver",
-    "label": "Driver",
-    "value": "driver"
+    "id": "backend-engineer",
+    "label": "Backend Engineer",
+    "value": "backend-engineer"
    }
   ],
   "jobFunctions": [
-   {
-    "id": "Other",
-    "label": "Other",
-    "value": "Other"
-   },
    {
     "id": "Engineering",
     "label": "Engineering",
@@ -188,85 +178,80 @@
    }
   ],
   "locations": [
-   "Mountain View, CA, USA"
+   "Remote, United States"
   ],
   "normalizedLocations": [
    {
-    "id": "Mountain View, California",
-    "label": "Mountain View, California",
-    "value": "Mountain View, California"
+    "id": "United States",
+    "label": "United States",
+    "value": "United States"
    }
   ],
-  "salary": "{'period': {'label': 'Year', 'value': 'year'}, 'minValue': 251000, 'maxValue': 310000, 'currency': {'label': 'USD', 'value': 'USD'}, 'isOriginal': True}",
+  "salary": "{'period': {'label': 'Year', 'value': 'year'}, 'minValue': 153000, 'maxValue': 207000, 'currency': {'label': 'USD', 'value': 'USD'}, 'isOriginal': True}",
   "skills": [
    {
-    "id": "resume:Analytics",
-    "label": "Analytics",
-    "value": "resume:Analytics"
+    "id": "resume:ETL",
+    "label": "ETL",
+    "value": "resume:ETL"
    },
    {
-    "id": "resume:Statistics",
-    "label": "Statistics",
-    "value": "resume:Statistics"
+    "id": "resume:Full Stack Development",
+    "label": "Full Stack Development",
+    "value": "resume:Full Stack Development"
    },
    {
-    "id": "resume:Infrastructure",
-    "label": "Infrastructure",
-    "value": "resume:Infrastructure"
+    "id": "resume:Databases",
+    "label": "Databases",
+    "value": "resume:Databases"
    },
    {
-    "id": "resume:Artificial Intelligence",
-    "label": "Artificial Intelligence",
-    "value": "resume:Artificial Intelligence"
+    "id": "resume:Data Storage",
+    "label": "Data Storage",
+    "value": "resume:Data Storage"
    },
    {
-    "id": "resume:Experimentation",
-    "label": "Experimentation",
-    "value": "resume:Experimentation"
+    "id": "resume:Web Applications",
+    "label": "Web Applications",
+    "value": "resume:Web Applications"
    }
   ],
   "requiredSkills": [
    {
-    "id": "resume:Analytics",
-    "label": "Analytics",
-    "value": "resume:Analytics"
+    "id": "resume:ETL",
+    "label": "ETL",
+    "value": "resume:ETL"
    },
    {
-    "id": "resume:Statistics",
-    "label": "Statistics",
-    "value": "resume:Statistics"
+    "id": "resume:Full Stack Development",
+    "label": "Full Stack Development",
+    "value": "resume:Full Stack Development"
    },
    {
-    "id": "resume:Infrastructure",
-    "label": "Infrastructure",
-    "value": "resume:Infrastructure"
+    "id": "resume:Databases",
+    "label": "Databases",
+    "value": "resume:Databases"
    }
   ],
   "preferredSkills": [
    {
-    "id": "resume:Artificial Intelligence",
-    "label": "Artificial Intelligence",
-    "value": "resume:Artificial Intelligence"
+    "id": "resume:Data Storage",
+    "label": "Data Storage",
+    "value": "resume:Data Storage"
    },
    {
-    "id": "resume:Experimentation",
-    "label": "Experimentation",
-    "value": "resume:Experimentation"
+    "id": "resume:Web Applications",
+    "label": "Web Applications",
+    "value": "resume:Web Applications"
    },
    {
-    "id": "resume:Robotics",
-    "label": "Robotics",
-    "value": "resume:Robotics"
+    "id": "resume:SQL",
+    "label": "SQL",
+    "value": "resume:SQL"
    },
    {
-    "id": "resume:Technical Leadership",
-    "label": "Technical Leadership",
-    "value": "resume:Technical Leadership"
-   },
-   {
-    "id": "resume:Machine Learning",
-    "label": "Machine Learning",
-    "value": "resume:Machine Learning"
+    "id": "resume:Data Management",
+    "label": "Data Engineering",
+    "value": "resume:Data Management"
    }
   ],
   "manager": false,
@@ -282,21 +267,12 @@
     6
    ]
   ],
+  "minYearsExp": 6,
   "regions": [
-   {
-    "id": "West Coast",
-    "label": "West Coast",
-    "value": "West Coast"
-   },
    {
     "id": "North America",
     "label": "North America",
     "value": "North America"
-   },
-   {
-    "id": "Pacific States",
-    "label": "Pacific States",
-    "value": "Pacific States"
    }
   ],
   "stages": [
@@ -304,36 +280,25 @@
     "id": "1000+ employees",
     "label": "1000+ employees",
     "value": "1000+ employees"
-   },
-   {
-    "id": "Growth",
-    "label": "Growth",
-    "value": "Growth"
    }
   ],
-  "fundingLV": "{'id': 'Growth', 'label': 'Growth', 'value': 'Growth'}",
   "markets": [
    {
-    "id": "Autonomous Vehicles",
-    "label": "Autonomous Vehicles",
-    "value": "Autonomous Vehicles"
+    "id": "Hospital & Health Care",
+    "label": "Hospital & Health Care",
+    "value": "Hospital & Health Care"
    }
   ],
-  "timeStamp": "2026-12-23T09:51:38Z",
-  "title": "Tech Lead, Waymo Driver Metrics & Query Infrastructure",
-  "url": "https://careers.withwaymo.com/jobs?gh_jid=8489731",
-  "jobId": "8489731",
-  "remote": false,
-  "hybrid": true,
-  "scores": "{'score': 1001.185402898093, 'matchScore': 0, 'ageScore': 0.9854028980929784, 'richnessScore': 2}",
+  "timeStamp": "2026-12-23T21:22:37Z",
+  "title": "Senior Software Engineer II- Backend/Data",
+  "url": "https://jobs.lever.co/aledade/3e39ec09-0e0f-4a77-b2aa-bdb8696b101d",
+  "jobId": "3e39ec09-0e0f-4a77-b2aa-bdb8696b101d",
+  "remote": true,
+  "hybrid": false,
+  "scores": "{'score': 1001.1976159961373, 'matchScore': 0, 'ageScore': 0.9976159961373456, 'richnessScore': 2}",
   "atsJobs": [],
   "matchingTalent": "{'count': 0, 'matches': []}",
   "jobSeniorities": [
-   {
-    "id": "mid",
-    "label": "Mid",
-    "value": "mid"
-   },
    {
     "id": "senior",
     "label": "Senior",
@@ -341,7 +306,6 @@
    }
   ],
   "jobSeniorityIds": [
-   "mid",
    "senior"
   ],
   "isFeatured": false
