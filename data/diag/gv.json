@@ -1,6 +1,6 @@
 {
  "board": "gv",
- "run": "2026-12-24T11:44:16Z",
+ "run": "2026-12-24T18:59:10Z",
  "homepage": {
   "status": 200,
   "bytes": 26344
@@ -34,7 +34,7 @@
  ],
  "cookies": {
   "session": "eyJmbGFzaC\u2026",
-  "session.sig": "qWjr0LkVJy\u2026",
+  "session.sig": "fafoYiXl4f\u2026",
   "AWSALBAPP-0": "AAAAAAAAAA\u2026",
   "AWSALBAPP-1": "_remove_",
   "AWSALBAPP-2": "_remove_",
@@ -119,7 +119,7 @@
   ],
   "meta": {
    "size": 100,
-   "sequence": "eyJfaWQiOiAiYmViYjJmMTdjY2VhOGM3ZWMyYzNiNGU3YjFlNzE1ODEiLCAic2NvcmUiOiAxLjE1NTI0NDkzMzgyNjAwMzF9"
+   "sequence": "eyJfaWQiOiAiYzJjNDA2OTVhMDVmZGQxY2ZjNDM2YWM1ZmY1Y2Y3OGIiLCAic2NvcmUiOiAxLjE0MzkxMDgzNjQxMjgwODZ9"
   },
   "job_keys": [
    "applicationWindow",
@@ -136,31 +136,53 @@
    "consultant",
    "contractor",
    "departments",
-   "fundingLV",
    "hybrid",
    "isFeatured",
    "jobFunctions",
    "jobId",
-   "jobSeniorities"
+   "jobSeniorities",
+   "jobSeniorityIds"
   ],
   "job_count": 100
  },
  "sample_job": {
   "applicationWindow": "{'status': 'accepting'}",
-  "applyUrl": "https://endurosat.applytojob.com/apply/o893LrUz3p/Project-Field-Engineer",
-  "companyDomain": "endurosat.com",
-  "companyLogos": "{'manual': {'height': 160, 'src': 'https://dzh2zima160vx.cloudfront.net/logo/703339a3900d2c400143a11ad07eb499_320_160?Expires=1861920000&Signature=s-~cKWS~cruZb~G6UN7mksW65ufGJydoXqkKPTHkDX9I4v~4ZepvG",
-  "companyId": "EnduroSat",
-  "companySlug": "endurosat",
-  "companyName": "EnduroSat",
-  "companyStaffCount": 272,
+  "applyUrl": "https://jobs.lever.co/aledade/4faf1610-970d-4576-b5bf-986b61bc910b?lever-source%5B%5D=jobs.gv.com",
+  "companyDomain": "aledade.com",
+  "companyLogos": "{'manual': {'height': 160, 'src': 'https://dzh2zima160vx.cloudfront.net/logo/bd2138c964bd6433d2b5ea9e1f86b4fe_208_160?Expires=1861920000&Signature=JIApJVTZcWDUh2ZJdjxx7LblqnyA0ExTC7wBbmfP7rRc5pkveyKXy",
+  "companyId": "Aledade",
+  "companySlug": "aledade",
+  "companyName": "Aledade",
+  "companyStaffCount": 1964,
   "considerHosted": false,
-  "departments": [],
+  "departments": [
+   "Growth"
+  ],
   "jobTypes": [
    {
-    "id": "engineer",
-    "label": "Engineer",
-    "value": "engineer"
+    "id": "sales-professional",
+    "label": "Sales Professional",
+    "value": "sales-professional"
+   },
+   {
+    "id": "sales-all",
+    "label": "Sales",
+    "value": "sales-all"
+   },
+   {
+    "id": "lead",
+    "label": "Lead",
+    "value": "lead"
+   },
+   {
+    "id": "network-engineer",
+    "label": "Network Engineer",
+    "value": "network-engineer"
+   },
+   {
+    "id": "sales",
+    "label": "Sales",
+    "value": "sales"
    }
   ],
   "jobFunctions": [
@@ -168,83 +190,93 @@
     "id": "Engineering",
     "label": "Engineering",
     "value": "Engineering"
+   },
+   {
+    "id": "Sales",
+    "label": "Sales",
+    "value": "Sales"
    }
   ],
   "locations": [
-   "Los Angeles, CA, United States"
+   "Auburn, AL"
   ],
   "normalizedLocations": [
    {
-    "id": "United States",
-    "label": "United States",
-    "value": "United States"
+    "id": "Auburn, Alabama",
+    "label": "Auburn, Alabama",
+    "value": "Auburn, Alabama"
    }
   ],
-  "salary": "{'period': {'label': 'Year', 'value': 'year'}, 'minValue': 135000, 'maxValue': 170000, 'currency': {'label': 'USD', 'value': 'USD'}, 'isOriginal': True}",
+  "salary": "{'period': {'label': 'Year', 'value': 'year'}, 'minValue': 135000, 'maxValue': 175000, 'currency': {'label': 'USD', 'value': 'USD'}, 'isOriginal': True}",
   "skills": [
    {
-    "id": "resume:HVAC",
-    "label": "HVAC",
-    "value": "resume:HVAC"
+    "id": "resume:Learning Management Systems",
+    "label": "Learning Management Systems",
+    "value": "resume:Learning Management Systems"
    },
    {
-    "id": "resume:AutoCAD",
-    "label": "AutoCAD",
-    "value": "resume:AutoCAD"
+    "id": "resume:Field Work",
+    "label": "Field Work",
+    "value": "resume:Field Work"
    },
    {
-    "id": "resume:Bluebeam",
-    "label": "Bluebeam",
-    "value": "resume:Bluebeam"
+    "id": "resume:DocuSign",
+    "label": "DocuSign",
+    "value": "resume:DocuSign"
    },
    {
-    "id": "resume:Contractors",
-    "label": "Contractors",
-    "value": "resume:Contractors"
+    "id": "resume:Salesforce",
+    "label": "Salesforce",
+    "value": "resume:Salesforce"
    },
    {
-    "id": "resume:Maintenance",
-    "label": "Maintenance",
-    "value": "resume:Maintenance"
+    "id": "resume:Primary Care",
+    "label": "Primary Care",
+    "value": "resume:Primary Care"
    }
   ],
   "requiredSkills": [
    {
-    "id": "resume:HVAC",
-    "label": "HVAC",
-    "value": "resume:HVAC"
+    "id": "resume:Learning Management Systems",
+    "label": "Learning Management Systems",
+    "value": "resume:Learning Management Systems"
    },
    {
-    "id": "resume:AutoCAD",
-    "label": "AutoCAD",
-    "value": "resume:AutoCAD"
+    "id": "resume:Field Work",
+    "label": "Field Work",
+    "value": "resume:Field Work"
    },
    {
-    "id": "resume:Bluebeam",
-    "label": "Bluebeam",
-    "value": "resume:Bluebeam"
+    "id": "resume:DocuSign",
+    "label": "DocuSign",
+    "value": "resume:DocuSign"
    }
   ],
   "preferredSkills": [
    {
-    "id": "resume:Contractors",
-    "label": "Contractors",
-    "value": "resume:Contractors"
+    "id": "resume:Salesforce",
+    "label": "Salesforce",
+    "value": "resume:Salesforce"
    },
    {
-    "id": "resume:Maintenance",
-    "label": "Maintenance",
-    "value": "resume:Maintenance"
+    "id": "resume:Primary Care",
+    "label": "Primary Care",
+    "value": "resume:Primary Care"
    },
    {
-    "id": "resume:Commissioning",
-    "label": "Commissioning",
-    "value": "resume:Commissioning"
+    "id": "resume:Sales Enablement",
+    "label": "Sales Enablement",
+    "value": "resume:Sales Enablement"
    },
    {
-    "id": "resume:Aerospace",
-    "label": "Aerospace",
-    "value": "resume:Aerospace"
+    "id": "resume:Outreach.io",
+    "label": "Outreach.io",
+    "value": "resume:Outreach.io"
+   },
+   {
+    "id": "resume:Service",
+    "label": "Service",
+    "value": "resume:Service"
    }
   ],
   "manager": false,
@@ -252,43 +284,53 @@
   "contractor": false,
   "considerLevels": [
    [
-    1,
-    2
+    5,
+    6
    ],
    [
-    3,
-    4
+    7,
+    8
    ]
   ],
-  "minYearsExp": 3,
+  "minYearsExp": 8,
   "regions": [
+   {
+    "id": "Deep South",
+    "label": "Deep South",
+    "value": "Deep South"
+   },
    {
     "id": "North America",
     "label": "North America",
     "value": "North America"
+   },
+   {
+    "id": "Central US",
+    "label": "Central US",
+    "value": "Central US"
    }
   ],
   "stages": [
    {
-    "id": "100-1000 employees",
-    "label": "100-1000 employees",
-    "value": "100-1000 employees"
-   },
-   {
-    "id": "Series A",
-    "label": "Series A",
-    "value": "Series A"
+    "id": "1000+ employees",
+    "label": "1000+ employees",
+    "value": "1000+ employees"
    }
   ],
-  "fundingLV": "{'id': 'Series A', 'label': 'Series A', 'value': 'Series A'}",
-  "markets": [],
-  "timeStamp": "2026-12-23T23:59:44Z",
-  "title": "Project Field Engineer",
-  "url": "https://endurosat.applytojob.com/apply/o893LrUz3p/Project-Field-Engineer",
-  "jobId": "job_20261223205904_86YY6DN4KX7BR9B5",
+  "markets": [
+   {
+    "id": "Hospital & Health Care",
+    "label": "Hospital & Health Care",
+    "value": "Hospital & Health Care"
+   }
+  ],
+  "timeStamp": "2026-12-24T06:19:44Z",
+  "title": "Network Development Sales Lead",
+  "url": "https://jobs.lever.co/aledade/4faf1610-970d-4576-b5bf-986b61bc910b",
+  "jobId": "4faf1610-970d-4576-b5bf-986b61bc910b",
   "remote": false,
   "hybrid": false,
-  "scores": "{'score': 1001.1885368153804, 'matchScore': 0, 'ageScore': 0.9885368153804013, 'richnessScore': 2}",
+  "scores": "{'score': 1001.184999862238, 'matchScore': 0, 'ageScore': 0.9849998622380401, 'richnessScore': 2}",
   "atsJobs": [],
   "matchingTalent": "{'count': 0, 'matches': []}",
   "jobSeniorities": [
@@ -296,10 +338,16 @@
     "id": "mid",
     "label": "Mid",
     "value": "mid"
+   },
+   {
+    "id": "senior",
+    "label": "Senior",
+    "value": "senior"
    }
   ],
   "jobSeniorityIds": [
-   "mid"
+   "mid",
+   "senior"
   ],
   "isFeatured": false
  },
