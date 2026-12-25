@@ -1,6 +1,6 @@
 {
  "board": "bessemer",
- "run": "2026-12-25T14:55:34Z",
+ "run": "2026-12-25T20:41:35Z",
  "homepage": {
   "status": 200,
   "bytes": 21542
@@ -50,7 +50,7 @@
  ],
  "cookies": {
   "session": "eyJmbGFzaC\u2026",
-  "session.sig": "xfVbhrki-v\u2026",
+  "session.sig": "sbdaFCZYhi\u2026",
   "AWSALBAPP-0": "AAAAAAAAAA\u2026",
   "AWSALBAPP-1": "_remove_",
   "AWSALBAPP-2": "_remove_",
@@ -135,7 +135,7 @@
   ],
   "meta": {
    "size": 100,
-   "sequence": "eyJfaWQiOiAiZmFjODdjYzgxMTg3MDk1MmI3ZDFiNWQ3NjI0YzYyMWEiLCAic2NvcmUiOiAxLjA3NTkxMTk1OTc4NzQyM30="
+   "sequence": "eyJfaWQiOiAiZmVhMzkyMGNlYTM0NmQwY2YyNWU1YjMwOTJmY2NiODQiLCAic2NvcmUiOiAxLjA2NzQxNjUyOTQzMDE2OTh9"
   },
   "job_keys": [
    "applicationWindow",
@@ -176,11 +176,6 @@
   ],
   "jobTypes": [
    {
-    "id": "sales",
-    "label": "Sales",
-    "value": "sales"
-   },
-   {
     "id": "account-executive",
     "label": "Account Executive",
     "value": "account-executive"
@@ -189,6 +184,11 @@
     "id": "sales-professional",
     "label": "Sales Professional",
     "value": "sales-professional"
+   },
+   {
+    "id": "sales",
+    "label": "Sales",
+    "value": "sales"
    }
   ],
   "jobFunctions": [
@@ -211,33 +211,60 @@
   "salary": "{'period': {'label': 'Year', 'value': 'year'}, 'minValue': 150000, 'maxValue': 170000, 'currency': {'label': 'USD', 'value': 'USD'}, 'isOriginal': True}",
   "skills": [
    {
-    "id": "resume:Finance",
-    "label": "Finance",
-    "value": "resume:Finance"
+    "id": "resume:Higher Education",
+    "label": "Higher Education",
+    "value": "resume:Higher Education"
    },
    {
-    "id": "resume:Interviews",
-    "label": "Interviews",
-    "value": "resume:Interviews"
+    "id": "resume:Hospitality",
+    "label": "Hospitality",
+    "value": "resume:Hospitality"
    },
    {
-    "id": "resume:Channel Partners",
-    "label": "Channel Partnership",
-    "value": "resume:Channel Partners"
+    "id": "resume:Voter Targeting",
+    "label": "Voter Targeting/Outreach",
+    "value": "resume:Voter Targeting"
    },
    {
-    "id": "resume:Equity",
-    "label": "Equity",
-    "value": "resume:Equity"
+    "id": "resume:Customer Satisfaction",
+    "label": "Customer Satisfaction",
+    "value": "resume:Customer Satisfaction"
    },
    {
-    "id": "resume:Commission Plans",
-    "label": "Commission Plans",
-    "value": "resume:Commission Plans"
+    "id": "resume:B2B",
+    "label": "B2B",
+    "value": "resume:B2B"
    }
   ],
   "requiredSkills": [
    {
+    "id": "resume:Higher Education",
+    "label": "Higher Education",
+    "value": "resume:Higher Education"
+   },
+   {
+    "id": "resume:Hospitality",
+    "label": "Hospitality",
+    "value": "resume:Hospitality"
+   },
+   {
+    "id": "resume:Voter Targeting",
+    "label": "Voter Targeting/Outreach",
+    "value": "resume:Voter Targeting"
+   }
+  ],
+  "preferredSkills": [
+   {
+    "id": "resume:Customer Satisfaction",
+    "label": "Customer Satisfaction",
+    "value": "resume:Customer Satisfaction"
+   },
+   {
+    "id": "resume:B2B",
+    "label": "B2B",
+    "value": "resume:B2B"
+   },
+   {
     "id": "resume:Finance",
     "label": "Finance",
     "value": "resume:Finance"
@@ -248,36 +275,9 @@
     "value": "resume:Interviews"
    },
    {
-    "id": "resume:Channel Partners",
-    "label": "Channel Partnership",
-    "value": "resume:Channel Partners"
-   }
-  ],
-  "preferredSkills": [
-   {
-    "id": "resume:Equity",
-    "label": "Equity",
-    "value": "resume:Equity"
-   },
-   {
-    "id": "resume:Commission Plans",
-    "label": "Commission Plans",
-    "value": "resume:Commission Plans"
-   },
-   {
-    "id": "resume:Marketing",
-    "label": "Marketing",
-    "value": "resume:Marketing"
-   },
-   {
-    "id": "resume:Artificial Intelligence",
-    "label": "Artificial Intelligence",
-    "value": "resume:Artificial Intelligence"
-   },
-   {
-    "id": "resume:Internet of Things",
-    "label": "Internet of Things",
-    "value": "resume:Internet of Things"
+    "id": "resume:AES",
+    "label": "AES",
+    "value": "resume:AES"
    }
   ],
   "manager": false,
@@ -297,14 +297,14 @@
   "maxYearsExp": 7,
   "regions": [
    {
-    "id": "West Coast",
-    "label": "West Coast",
-    "value": "West Coast"
-   },
-   {
     "id": "North America",
     "label": "North America",
     "value": "North America"
+   },
+   {
+    "id": "West Coast",
+    "label": "West Coast",
+    "value": "West Coast"
    },
    {
     "id": "Pacific States",
@@ -338,7 +338,7 @@
   "jobId": "4568519009",
   "remote": true,
   "hybrid": false,
-  "scores": "{'score': 1001.1639613755806, 'matchScore': 0, 'ageScore': 0.9639613755806327, 'richnessScore': 2}",
+  "scores": "{'score': 1001.1557866802516, 'matchScore': 0, 'ageScore': 0.9557866802515432, 'richnessScore': 2}",
   "atsJobs": [],
   "matchingTalent": "{'count': 0, 'matches': []}",
   "jobSeniorities": [
