@@ -1,6 +1,6 @@
 {
  "board": "scalevp",
- "run": "2026-12-25T06:32:13Z",
+ "run": "2026-12-25T14:55:34Z",
  "attempts": [
   {
    "url": "https://jobs.scalevp.com/jobs?q=chief+of+staff",
@@ -17,13 +17,19 @@
   {
    "url": "https://jobs.scalevp.com/jobs?q=business+operations&page=2",
    "status": 200,
-   "bytes": 148526,
-   "jobs_parsed": 0
+   "bytes": 375811,
+   "jobs_parsed": 20
   },
   {
    "url": "https://jobs.scalevp.com/jobs?q=strategy",
    "status": 200,
-   "bytes": 148493,
+   "bytes": 369584,
+   "jobs_parsed": 20
+  },
+  {
+   "url": "https://jobs.scalevp.com/jobs?q=strategy&page=2",
+   "status": 200,
+   "bytes": 148504,
    "jobs_parsed": 0
   },
   {
@@ -82,7 +88,7 @@
   }
  ],
  "parse_health": {
-  "jobs": 68,
-  "without_location": 18
+  "jobs": 80,
+  "without_location": 20
  }
 }

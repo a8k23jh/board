@@ -1,6 +1,6 @@
 {
  "board": "sequoia",
- "run": "2026-12-25T06:32:13Z",
+ "run": "2026-12-25T14:55:34Z",
  "homepage": {
   "status": 200,
   "bytes": 20389
@@ -42,7 +42,7 @@
  ],
  "cookies": {
   "session": "eyJmbGFzaC\u2026",
-  "session.sig": "nh1huUKXWy\u2026",
+  "session.sig": "zIdjGk-HpX\u2026",
   "AWSALBAPP-0": "AAAAAAAAAA\u2026",
   "AWSALBAPP-1": "_remove_",
   "AWSALBAPP-2": "_remove_",
@@ -127,7 +127,7 @@
   ],
   "meta": {
    "size": 100,
-   "sequence": "eyJfaWQiOiAiOTQwNDllZWRmOGNiZjdiMTE4ZDcxZTI0Njk5ZDY5OGYiLCAic2NvcmUiOiAxLjEyOTYxNzU1MDExNjEyNjV9"
+   "sequence": "eyJfaWQiOiAiNjY3YTU1YTQ2MDg5N2JkNmMxMTc0YzQ1M2MzZWRkMzQiLCAic2NvcmUiOiAxLjExMjk2NzY5NTg0NDUyMTZ9"
   },
   "job_keys": [
    "applicationWindow",
@@ -144,198 +144,176 @@
    "consultant",
    "contractor",
    "departments",
-   "fundingLV",
    "hybrid",
    "isFeatured",
    "jobFunctions",
    "jobId",
-   "jobSeniorities"
+   "jobSeniorities",
+   "jobSeniorityIds"
   ],
   "job_count": 100
  },
  "sample_job": {
   "applicationWindow": "{'status': 'accepting'}",
-  "applyUrl": "https://boards.greenhouse.io/glossier/jobs/8512972?gh_jid=8512972",
-  "companyDomain": "glossier.com",
-  "companyLogos": "{'manual': {'height': 160, 'src': 'https://dzh2zima160vx.cloudfront.net/logo/1c681e6aa36b0b50d9e227ed7c58dee6_188_160?Expires=1861920000&Signature=PlPjqcyW3Rd2ThT2x~QGvPZiAQVOp7SJha4RB9ZW26upLVFjhoM9l",
-  "companyId": "Glossier",
-  "companySlug": "glossier",
-  "companyName": "Glossier",
-  "companyStaffCount": 475,
+  "applyUrl": "https://boards.greenhouse.io/spacex/jobs/8999756002?gh_jid=8999756002",
+  "companyDomain": "spacex.com",
+  "companyLogos": "{'manual': {'height': 160, 'src': 'https://dzh2zima160vx.cloudfront.net/logo/b3aad953d6aaada16b586ff8e99b987d_320_160?Expires=1861920000&Signature=VRvzgB7jl5XxHd9Li-cdFdqfcH696dj7SGmGCFY8-htTfhXQey-Jp",
+  "companyId": "SpaceX",
+  "companySlug": "spacex",
+  "companyName": "SpaceX",
+  "companyStaffCount": 20713,
   "considerHosted": false,
   "departments": [
-   "Contractors"
+   "Silicon Engineering"
   ],
   "jobTypes": [
    {
-    "id": "qa-technician",
-    "label": "QA Technician",
-    "value": "qa-technician"
-   },
-   {
-    "id": "freelance",
-    "label": "Contractor",
-    "value": "freelance"
+    "id": "engineer",
+    "label": "Engineer",
+    "value": "engineer"
    }
   ],
   "jobFunctions": [
    {
-    "id": "Technician",
-    "label": "Technician",
-    "value": "Technician"
+    "id": "Engineering",
+    "label": "Engineering",
+    "value": "Engineering"
    }
   ],
   "locations": [
-   "New York, NY"
+   "Palo Alto, CA"
   ],
   "normalizedLocations": [
    {
-    "id": "New York",
-    "label": "New York",
-    "value": "New York"
+    "id": "Palo Alto, California",
+    "label": "Palo Alto, California",
+    "value": "Palo Alto, California"
    }
   ],
-  "salary": "{'period': {'label': 'Hour', 'value': 'hour'}, 'minValue': 50, 'maxValue': 50, 'currency': {'label': 'USD', 'value': 'USD'}, 'isOriginal': True}",
+  "salary": "{'period': {'label': 'Year', 'value': 'year'}, 'minValue': 270000, 'maxValue': 355000, 'currency': {'label': 'USD', 'value': 'USD'}, 'isOriginal': True}",
   "skills": [
    {
-    "id": "resume:Spreadsheets",
-    "label": "Spreadsheets",
-    "value": "resume:Spreadsheets"
+    "id": "resume:Verilog",
+    "label": "Verilog",
+    "value": "resume:Verilog"
    },
    {
-    "id": "resume:Quality Control",
-    "label": "Quality Control",
-    "value": "resume:Quality Control"
+    "id": "resume:SystemVerilog",
+    "label": "SystemVerilog",
+    "value": "resume:SystemVerilog"
    },
    {
-    "id": "resume:Chemistry",
-    "label": "Chemistry",
-    "value": "resume:Chemistry"
+    "id": "resume:DRC",
+    "label": "DRC",
+    "value": "resume:DRC"
    },
    {
-    "id": "resume:Packaging",
-    "label": "Packaging",
-    "value": "resume:Packaging"
+    "id": "resume:Formal Verification",
+    "label": "Formal Verification",
+    "value": "resume:Formal Verification"
    },
    {
-    "id": "resume:OTC",
-    "label": "OTC",
-    "value": "resume:OTC"
+    "id": "resume:DFT",
+    "label": "DFT",
+    "value": "resume:DFT"
    }
   ],
   "requiredSkills": [
    {
-    "id": "resume:Spreadsheets",
-    "label": "Spreadsheets",
-    "value": "resume:Spreadsheets"
+    "id": "resume:Verilog",
+    "label": "Verilog",
+    "value": "resume:Verilog"
    },
    {
-    "id": "resume:Quality Control",
-    "label": "Quality Control",
-    "value": "resume:Quality Control"
+    "id": "resume:SystemVerilog",
+    "label": "SystemVerilog",
+    "value": "resume:SystemVerilog"
    },
    {
-    "id": "resume:Chemistry",
-    "label": "Chemistry",
-    "value": "resume:Chemistry"
+    "id": "resume:DRC",
+    "label": "DRC",
+    "value": "resume:DRC"
    }
   ],
   "preferredSkills": [
    {
-    "id": "resume:Packaging",
-    "label": "Packaging",
-    "value": "resume:Packaging"
+    "id": "resume:Formal Verification",
+    "label": "Formal Verification",
+    "value": "resume:Formal Verification"
    },
    {
-    "id": "resume:OTC",
-    "label": "OTC",
-    "value": "resume:OTC"
+    "id": "resume:DFT",
+    "label": "DFT",
+    "value": "resume:DFT"
    },
    {
-    "id": "resume:Organization Skills",
-    "label": "Organization Skills",
-    "value": "resume:Organization Skills"
+    "id": "resume:Register Transfer Level",
+    "label": "Register Transfer Level",
+    "value": "resume:Register Transfer Level"
    },
    {
-    "id": "resume:Document Management",
-    "label": "Document Management",
-    "value": "resume:Document Management"
-   },
-   {
-    "id": "resume:Quality Assurance",
-    "label": "Quality Assurance",
-    "value": "resume:Quality Assurance"
+    "id": "resume:Low Power",
+    "label": "Low Power",
+    "value": "resume:Low Power"
    }
   ],
   "manager": false,
   "consultant": false,
-  "contractor": true,
+  "contractor": false,
   "considerLevels": [
    [
-    1,
-    2
+    5,
+    6
    ],
    [
-    3,
-    4
+    7,
+    8
    ]
   ],
-  "minYearsExp": 2,
-  "maxYearsExp": 4,
+  "minYearsExp": 10,
   "regions": [
+   {
+    "id": "West Coast",
+    "label": "West Coast",
+    "value": "West Coast"
+   },
    {
     "id": "North America",
     "label": "North America",
     "value": "North America"
    },
    {
-    "id": "Mid Atlantic",
-    "label": "Mid Atlantic",
-    "value": "Mid Atlantic"
-   },
-   {
-    "id": "East Coast",
-    "label": "East Coast",
-    "value": "East Coast"
-   },
-   {
-    "id": "Northeast",
-    "label": "Northeast",
-    "value": "Northeast"
+    "id": "Pacific States",
+    "label": "Pacific States",
+    "value": "Pacific States"
    }
   ],
   "stages": [
    {
-    "id": "100-1000 employees",
-    "label": "100-1000 employees",
-    "value": "100-1000 employees"
-   },
-   {
-    "id": "Growth",
-    "label": "Growth",
-    "value": "Growth"
+    "id": "1000+ employees",
+    "label": "1000+ employees",
+    "value": "1000+ employees"
    }
   ],
-  "fundingLV": "{'id': 'Growth', 'label': 'Growth', 'value': 'Growth'}",
   "markets": [
    {
-    "id": "Apparel & Fashion",
-    "label": "Apparel & Fashion",
-    "value": "Apparel & Fashion"
+    "id": "Aviation & Aerospace",
+    "label": "Aviation & Aerospace",
+    "value": "Aviation & Aerospace"
    },
    {
-    "id": "Cosmetics",
-    "label": "Cosmetics",
-    "value": "Cosmetics"
+    "id": "Transportation",
+    "label": "Transportation",
+    "value": "Transportation"
    }
   ],
-  "timeStamp": "2026-12-24T14:18:20Z",
-  "title": "Quality Technician (Contract)",
-  "url": "https://boards.greenhouse.io/glossier/jobs/8512972?gh_jid=8512972",
-  "jobId": "8512972",
+  "timeStamp": "2026-12-24T19:44:04Z",
+  "title": "Principal DFT Engineer (Silicon Engineering)",
+  "url": "https://boards.greenhouse.io/spacex/jobs/8999756002?gh_jid=8999756002",
+  "jobId": "8999756002",
   "remote": false,
   "hybrid": false,
-  "scores": "{'score': 1001.1878122023256, 'matchScore': 0, 'ageScore': 0.9878122023256173, 'richnessScore': 2}",
+  "scores": "{'score': 1001.177902814745, 'matchScore': 0, 'ageScore': 0.9779028147449845, 'richnessScore': 2}",
   "atsJobs": [],
   "matchingTalent": "{'count': 0, 'matches': []}",
   "jobSeniorities": [
@@ -343,10 +321,16 @@
     "id": "mid",
     "label": "Mid",
     "value": "mid"
+   },
+   {
+    "id": "senior",
+    "label": "Senior",
+    "value": "senior"
    }
   ],
   "jobSeniorityIds": [
-   "mid"
+   "mid",
+   "senior"
   ],
   "isFeatured": false
  },
