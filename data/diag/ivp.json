@@ -1,7 +1,6 @@
 {
  "board": "ivp",
- "run": "2026-12-24T23:37:15Z",
- "first_attempt_error": "HTTPSConnectionPool(host='careers.ivp.com', port=443): Max retries exceeded with url: /jobs (Caused by ProtocolError('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer')))",
+ "run": "2026-12-25T06:32:13Z",
  "homepage": {
   "status": 200,
   "bytes": 19672
@@ -27,7 +26,7 @@
  ],
  "cookies": {
   "session": "eyJmbGFzaC\u2026",
-  "session.sig": "vFcHUOe_HG\u2026",
+  "session.sig": "1eJ4DZiVJm\u2026",
   "AWSALBAPP-0": "AAAAAAAAAA\u2026",
   "AWSALBAPP-1": "_remove_",
   "AWSALBAPP-2": "_remove_",
@@ -112,7 +111,7 @@
   ],
   "meta": {
    "size": 100,
-   "sequence": "eyJfaWQiOiAiZjBjM2I1MGM4MzBlODkxNzdkYjE1MTYyODMyODA0M2IiLCAic2NvcmUiOiAxLjA5NzkyMTU0MjgzMTQwNDJ9"
+   "sequence": "eyJfaWQiOiAiYzc5MGUzODk1ZmY2NmQ2MWQ3MjRjYTZhZDI5MmI4OTciLCAic2NvcmUiOiAxLjA5MjE5MTc5NTc1ODEwMTh9"
   },
   "job_keys": [
    "applicationWindow",
@@ -140,7 +139,7 @@
  },
  "sample_job": {
   "applicationWindow": "{'status': 'accepting'}",
-  "applyUrl": "https://jobs.lever.co/aledade/7d249fd9-5237-473e-ad44-e7b0dca49361?lever-source%5B%5D=careers.ivp.com",
+  "applyUrl": "https://jobs.lever.co/aledade/e26492c8-4c76-4be7-9345-767955c78ad4?lever-source%5B%5D=careers.ivp.com",
   "companyDomain": "aledade.com",
   "companyLogos": "{'manual': {'height': 160, 'src': 'https://dzh2zima160vx.cloudfront.net/logo/bd2138c964bd6433d2b5ea9e1f86b4fe_208_160?Expires=1861920000&Signature=JIApJVTZcWDUh2ZJdjxx7LblqnyA0ExTC7wBbmfP7rRc5pkveyKXy",
   "companyId": "Aledade",
@@ -149,117 +148,97 @@
   "companyStaffCount": 1964,
   "considerHosted": false,
   "departments": [
-   "Growth"
+   "Product"
   ],
   "jobTypes": [
    {
-    "id": "sales-all",
-    "label": "Sales",
-    "value": "sales-all"
+    "id": "technical-product-manager",
+    "label": "Technical Product Manager",
+    "value": "technical-product-manager"
    },
    {
-    "id": "sales",
-    "label": "Sales",
-    "value": "sales"
-   },
-   {
-    "id": "sales-professional",
-    "label": "Sales Professional",
-    "value": "sales-professional"
-   },
-   {
-    "id": "lead",
-    "label": "Lead",
-    "value": "lead"
-   },
-   {
-    "id": "network-engineer",
-    "label": "Network Engineer",
-    "value": "network-engineer"
+    "id": "principal",
+    "label": "Principal",
+    "value": "principal"
    }
   ],
   "jobFunctions": [
    {
-    "id": "Engineering",
-    "label": "Engineering",
-    "value": "Engineering"
-   },
-   {
-    "id": "Sales",
-    "label": "Sales",
-    "value": "Sales"
+    "id": "Product Management",
+    "label": "Product Management",
+    "value": "Product Management"
    }
   ],
   "locations": [
-   "Indianapolis, IN"
+   "Remote, United States"
   ],
   "normalizedLocations": [
    {
-    "id": "Indianapolis, Indiana",
-    "label": "Indianapolis, Indiana",
-    "value": "Indianapolis, Indiana"
+    "id": "United States",
+    "label": "United States",
+    "value": "United States"
    }
   ],
-  "salary": "{'period': {'label': 'Year', 'value': 'year'}, 'minValue': 135000, 'maxValue': 175000, 'currency': {'label': 'USD', 'value': 'USD'}, 'isOriginal': True}",
+  "salary": "{'period': {'label': 'Year', 'value': 'year'}, 'minValue': 195000, 'maxValue': 240000, 'currency': {'label': 'USD', 'value': 'USD'}, 'isOriginal': True}",
   "skills": [
    {
-    "id": "resume:Service",
-    "label": "Service",
-    "value": "resume:Service"
+    "id": "resume:Artificial Intelligence",
+    "label": "Artificial Intelligence",
+    "value": "resume:Artificial Intelligence"
    },
    {
-    "id": "resume:DocuSign",
-    "label": "DocuSign",
-    "value": "resume:DocuSign"
+    "id": "resume:SaaS",
+    "label": "Software as a Service",
+    "value": "resume:SaaS"
    },
    {
-    "id": "resume:Sales Enablement",
-    "label": "Sales Enablement",
-    "value": "resume:Sales Enablement"
+    "id": "resume:HL7",
+    "label": "HL7",
+    "value": "resume:HL7"
    },
    {
-    "id": "resume:Outreach.io",
-    "label": "Outreach.io",
-    "value": "resume:Outreach.io"
+    "id": "resume:Actionable Insights",
+    "label": "Actionable Insights",
+    "value": "resume:Actionable Insights"
    },
    {
-    "id": "resume:Salesforce",
-    "label": "Salesforce",
-    "value": "resume:Salesforce"
+    "id": "resume:Data Driven",
+    "label": "Data Driven",
+    "value": "resume:Data Driven"
    }
   ],
   "requiredSkills": [
    {
-    "id": "resume:Service",
-    "label": "Service",
-    "value": "resume:Service"
+    "id": "resume:Artificial Intelligence",
+    "label": "Artificial Intelligence",
+    "value": "resume:Artificial Intelligence"
    },
    {
-    "id": "resume:DocuSign",
-    "label": "DocuSign",
-    "value": "resume:DocuSign"
+    "id": "resume:SaaS",
+    "label": "Software as a Service",
+    "value": "resume:SaaS"
    },
    {
-    "id": "resume:Sales Enablement",
-    "label": "Sales Enablement",
-    "value": "resume:Sales Enablement"
+    "id": "resume:HL7",
+    "label": "HL7",
+    "value": "resume:HL7"
    }
   ],
   "preferredSkills": [
    {
-    "id": "resume:Outreach.io",
-    "label": "Outreach.io",
-    "value": "resume:Outreach.io"
+    "id": "resume:Actionable Insights",
+    "label": "Actionable Insights",
+    "value": "resume:Actionable Insights"
    },
    {
-    "id": "resume:Salesforce",
-    "label": "Salesforce",
-    "value": "resume:Salesforce"
+    "id": "resume:Data Driven",
+    "label": "Data Driven",
+    "value": "resume:Data Driven"
    },
    {
-    "id": "resume:Primary Care",
-    "label": "Primary Care",
-    "value": "resume:Primary Care"
+    "id": "resume:Medicare",
+    "label": "Medicare",
+    "value": "resume:Medicare"
    },
    {
     "id": "resume:Public Health",
@@ -267,9 +246,9 @@
     "value": "resume:Public Health"
    },
    {
-    "id": "resume:Field Work",
-    "label": "Field Work",
-    "value": "resume:Field Work"
+    "id": "resume:EHR",
+    "label": "EHR",
+    "value": "resume:EHR"
    }
   ],
   "manager": false,
@@ -285,27 +264,12 @@
     8
    ]
   ],
-  "minYearsExp": 8,
+  "minYearsExp": 10,
   "regions": [
    {
     "id": "North America",
     "label": "North America",
     "value": "North America"
-   },
-   {
-    "id": "Central US",
-    "label": "Central US",
-    "value": "Central US"
-   },
-   {
-    "id": "Rust Belt",
-    "label": "Great Lakes Region",
-    "value": "Rust Belt"
-   },
-   {
-    "id": "Midwest",
-    "label": "Midwest",
-    "value": "Midwest"
    }
   ],
   "stages": [
@@ -322,35 +286,34 @@
     "value": "Hospital & Health Care"
    }
   ],
-  "timeStamp": "2026-12-24T06:18:36Z",
-  "title": "Network Development Sales Lead",
-  "url": "https://jobs.lever.co/aledade/7d249fd9-5237-473e-ad44-e7b0dca49361",
-  "jobId": "7d249fd9-5237-473e-ad44-e7b0dca49361",
-  "remote": false,
+  "timeStamp": "2026-12-24T21:19:23Z",
+  "title": "Principal Technical Product Manager, Clinical Decision Support",
+  "url": "https://jobs.lever.co/aledade/e26492c8-4c76-4be7-9345-767955c78ad4",
+  "jobId": "e26492c8-4c76-4be7-9345-767955c78ad4",
+  "remote": true,
   "hybrid": false,
-  "scores": "{'score': 1001.1807581625297, 'matchScore': 0, 'ageScore': 0.9807581625297068, 'richnessScore': 2}",
+  "scores": "{'score': 1001.1890932733885, 'matchScore': 0, 'ageScore': 0.9890932733885031, 'richnessScore': 2}",
   "atsJobs": [],
   "matchingTalent": "{'count': 0, 'matches': []}",
   "jobSeniorities": [
    {
-    "id": "mid",
-    "label": "Mid",
-    "value": "mid"
-   },
-   {
     "id": "senior",
     "label": "Senior",
     "value": "senior"
+   },
+   {
+    "id": "mid",
+    "label": "Mid",
+    "value": "mid"
    }
   ],
   "jobSeniorityIds": [
-   "mid",
-   "senior"
+   "senior",
+   "mid"
   ],
   "isFeatured": false
  },
  "search_mode": {
   "variant": "cursor:meta.sequence"
- },
- "succeeded_on_retry": true
+ }
 }
