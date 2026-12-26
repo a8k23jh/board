@@ -1,6 +1,6 @@
 {
  "board": "firstround",
- "run": "2026-12-26T08:49:13Z",
+ "run": "2026-12-26T15:46:17Z",
  "homepage": {
   "status": 200,
   "bytes": 17419
@@ -42,7 +42,7 @@
  ],
  "cookies": {
   "session": "eyJmbGFzaC\u2026",
-  "session.sig": "ktj8LtrQYN\u2026",
+  "session.sig": "NrdT5tY_de\u2026",
   "AWSALBAPP-0": "AAAAAAAAAA\u2026",
   "AWSALBAPP-1": "_remove_",
   "AWSALBAPP-2": "_remove_",
@@ -127,7 +127,7 @@
   ],
   "meta": {
    "size": 100,
-   "sequence": "eyJfaWQiOiAiOTVkZjEwYmE1MGZmMmRkMjAzMDc1Nzc1ZTFlYjcyNTkiLCAic2NvcmUiOiAwLjkyNTM0NTU0MDgyMjE0NDl9"
+   "sequence": "eyJfaWQiOiAiYjRmMDg5ODIzZmRkYWRiMDdmMmZhNWJhOGNiODA0MjgiLCAic2NvcmUiOiAwLjkxMzE3ODczNTk3Njg1MTh9"
   },
   "job_keys": [
    "applicationWindow",
@@ -187,14 +187,9 @@
   "salary": "{'period': {'label': 'Year', 'value': 'year'}, 'minValue': 160000, 'maxValue': 200000, 'currency': {'label': 'USD', 'value': 'USD'}, 'isOriginal': True}",
   "skills": [
    {
-    "id": "resume:Aerospace",
-    "label": "Aerospace",
-    "value": "resume:Aerospace"
-   },
-   {
-    "id": "resume:Processes Development",
-    "label": "Processes Development",
-    "value": "resume:Processes Development"
+    "id": "resume:Product Design",
+    "label": "Product Design",
+    "value": "resume:Product Design"
    },
    {
     "id": "resume:GD&T",
@@ -202,53 +197,58 @@
     "value": "resume:GD&T"
    },
    {
-    "id": "resume:Manufacturing Engineering",
-    "label": "Manufacturing Engineering",
-    "value": "resume:Manufacturing Engineering"
-   },
-   {
     "id": "resume:RF",
     "label": "RF",
     "value": "resume:RF"
+   },
+   {
+    "id": "resume:Processes Development",
+    "label": "Processes Development",
+    "value": "resume:Processes Development"
+   },
+   {
+    "id": "resume:Manufacturing Engineering",
+    "label": "Manufacturing Engineering",
+    "value": "resume:Manufacturing Engineering"
    }
   ],
   "requiredSkills": [
    {
-    "id": "resume:Aerospace",
-    "label": "Aerospace",
-    "value": "resume:Aerospace"
+    "id": "resume:Product Design",
+    "label": "Product Design",
+    "value": "resume:Product Design"
    },
+   {
+    "id": "resume:GD&T",
+    "label": "GD&T",
+    "value": "resume:GD&T"
+   },
+   {
+    "id": "resume:RF",
+    "label": "RF",
+    "value": "resume:RF"
+   }
+  ],
+  "preferredSkills": [
    {
     "id": "resume:Processes Development",
     "label": "Processes Development",
     "value": "resume:Processes Development"
    },
    {
-    "id": "resume:GD&T",
-    "label": "GD&T",
-    "value": "resume:GD&T"
-   }
-  ],
-  "preferredSkills": [
-   {
     "id": "resume:Manufacturing Engineering",
     "label": "Manufacturing Engineering",
     "value": "resume:Manufacturing Engineering"
    },
    {
-    "id": "resume:RF",
-    "label": "RF",
-    "value": "resume:RF"
+    "id": "resume:Aerospace",
+    "label": "Aerospace",
+    "value": "resume:Aerospace"
    },
    {
     "id": "resume:Electromechanics",
     "label": "Electromechanics",
     "value": "resume:Electromechanics"
-   },
-   {
-    "id": "resume:Product Design",
-    "label": "Product Design",
-    "value": "resume:Product Design"
    }
   ],
   "manager": false,
@@ -267,9 +267,9 @@
   "minYearsExp": 6,
   "regions": [
    {
-    "id": "West Coast",
-    "label": "West Coast",
-    "value": "West Coast"
+    "id": "Pacific States",
+    "label": "Pacific States",
+    "value": "Pacific States"
    },
    {
     "id": "North America",
@@ -277,9 +277,9 @@
     "value": "North America"
    },
    {
-    "id": "Pacific States",
-    "label": "Pacific States",
-    "value": "Pacific States"
+    "id": "West Coast",
+    "label": "West Coast",
+    "value": "West Coast"
    }
   ],
   "stages": [
@@ -313,24 +313,24 @@
   "jobId": "5520185008",
   "remote": false,
   "hybrid": false,
-  "scores": "{'score': 1001.1518785992291, 'matchScore': 0, 'ageScore': 0.9518785992291666, 'richnessScore': 2}",
+  "scores": "{'score': 1001.1386474962098, 'matchScore': 0, 'ageScore': 0.9386474962098765, 'richnessScore': 2}",
   "atsJobs": [],
   "matchingTalent": "{'count': 0, 'matches': []}",
   "jobSeniorities": [
    {
-    "id": "mid",
-    "label": "Mid",
-    "value": "mid"
-   },
-   {
     "id": "senior",
     "label": "Senior",
     "value": "senior"
+   },
+   {
+    "id": "mid",
+    "label": "Mid",
+    "value": "mid"
    }
   ],
   "jobSeniorityIds": [
-   "mid",
-   "senior"
+   "senior",
+   "mid"
   ],
   "isFeatured": false
  },

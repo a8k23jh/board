@@ -1,6 +1,6 @@
 {
  "board": "khosla",
- "run": "2026-12-26T08:49:13Z",
+ "run": "2026-12-26T15:46:17Z",
  "attempts": [
   {
    "url": "https://jobs.khoslaventures.com/jobs?q=chief+of+staff",
@@ -11,14 +11,8 @@
   {
    "url": "https://jobs.khoslaventures.com/jobs?q=business+operations",
    "status": 200,
-   "bytes": 318721,
-   "jobs_parsed": 20
-  },
-  {
-   "url": "https://jobs.khoslaventures.com/jobs?q=business+operations&page=2",
-   "status": 200,
-   "bytes": 318732,
-   "jobs_parsed": 20
+   "bytes": 119084,
+   "jobs_parsed": 0
   },
   {
    "url": "https://jobs.khoslaventures.com/jobs?q=strategy",
@@ -47,7 +41,13 @@
   {
    "url": "https://jobs.khoslaventures.com/jobs?q=founder",
    "status": 200,
-   "bytes": 119060,
+   "bytes": 287959,
+   "jobs_parsed": 20
+  },
+  {
+   "url": "https://jobs.khoslaventures.com/jobs?q=founder&page=2",
+   "status": 200,
+   "bytes": 119071,
    "jobs_parsed": 0
   },
   {
@@ -100,7 +100,7 @@
   }
  ],
  "parse_health": {
-  "jobs": 137,
-  "without_location": 25
+  "jobs": 140,
+  "without_location": 20
  }
 }

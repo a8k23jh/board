@@ -1,6 +1,6 @@
 {
  "board": "menlo",
- "run": "2026-12-26T08:49:13Z",
+ "run": "2026-12-26T15:46:17Z",
  "attempts": [
   {
    "url": "https://jobs.menlovc.com/jobs?q=chief+of+staff",
@@ -35,8 +35,14 @@
   {
    "url": "https://jobs.menlovc.com/jobs?q=operations",
    "status": 200,
-   "bytes": 108635,
-   "jobs_parsed": 0
+   "bytes": 327178,
+   "jobs_parsed": 20
+  },
+  {
+   "url": "https://jobs.menlovc.com/jobs?q=operations&page=2",
+   "status": 200,
+   "bytes": 327189,
+   "jobs_parsed": 20
   },
   {
    "url": "https://jobs.menlovc.com/jobs?q=founder",
@@ -77,13 +83,13 @@
   {
    "url": "https://jobs.menlovc.com/jobs?q=revenue+operations",
    "status": 200,
-   "bytes": 324747,
+   "bytes": 319913,
    "jobs_parsed": 20
   },
   {
    "url": "https://jobs.menlovc.com/jobs?q=revenue+operations&page=2",
    "status": 200,
-   "bytes": 324758,
+   "bytes": 319924,
    "jobs_parsed": 20
   },
   {
@@ -100,7 +106,7 @@
   }
  ],
  "parse_health": {
-  "jobs": 134,
-  "without_location": 29
+  "jobs": 144,
+  "without_location": 32
  }
 }
