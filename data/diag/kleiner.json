@@ -1,6 +1,6 @@
 {
  "board": "kleiner",
- "run": "2026-12-26T01:23:43Z",
+ "run": "2026-12-26T08:49:13Z",
  "homepage": {
   "status": 200,
   "bytes": 19532
@@ -42,7 +42,7 @@
  ],
  "cookies": {
   "session": "eyJmbGFzaC\u2026",
-  "session.sig": "XLJL-ND6dY\u2026",
+  "session.sig": "VTMZI7MIeL\u2026",
   "AWSALBAPP-0": "AAAAAAAAAA\u2026",
   "AWSALBAPP-1": "_remove_",
   "AWSALBAPP-2": "_remove_",
@@ -127,7 +127,7 @@
   ],
   "meta": {
    "size": 100,
-   "sequence": "eyJfaWQiOiAiZDM1MjMwODZkOTM2MTNiNjgzMTk4ZjI4ZmM2MmMyMDMiLCAic2NvcmUiOiAxLjAwMDMxMzIzMTIzMjYzODh9"
+   "sequence": "eyJfaWQiOiAiZDM1MjMwODZkOTM2MTNiNjgzMTk4ZjI4ZmM2MmMyMDMiLCAic2NvcmUiOiAwLjk5MTkzNzk2NzA5NDUyMTV9"
   },
   "job_keys": [
    "applicationWindow",
@@ -155,7 +155,7 @@
  },
  "sample_job": {
   "applicationWindow": "{'status': 'accepting'}",
-  "applyUrl": "https://job-boards.greenhouse.io/browserbaseinc/jobs/4568712009",
+  "applyUrl": "https://job-boards.greenhouse.io/browserbaseinc/jobs/4568722009",
   "companyDomain": "browserbase.com",
   "companyLogos": "{'manual': {'height': 160, 'src': 'https://dzh2zima160vx.cloudfront.net/logo/cc7c65f6af0f7e472d54a78175c0455a_320_160?Expires=1861920000&Signature=T7KHp5v-K6vPMbeHVAHL88aoxv0edRiT5KPEfA5iGbCcKSbPROAkF",
   "companyId": "Browserbase",
@@ -164,20 +164,25 @@
   "companyStaffCount": 83,
   "considerHosted": false,
   "departments": [
-   "Design"
+   "Engineering"
   ],
   "jobTypes": [
    {
-    "id": "brand-design",
-    "label": "Brand Designer",
-    "value": "brand-design"
+    "id": "product-support-engineer",
+    "label": "Product Support Engineer",
+    "value": "product-support-engineer"
+   },
+   {
+    "id": "support-engineer",
+    "label": "Support Engineer",
+    "value": "support-engineer"
    }
   ],
   "jobFunctions": [
    {
-    "id": "Design",
-    "label": "Design",
-    "value": "Design"
+    "id": "Engineering",
+    "label": "Engineering",
+    "value": "Engineering"
    }
   ],
   "locations": [
@@ -190,82 +195,92 @@
     "value": "San Francisco, California"
    }
   ],
-  "salary": "{'period': {'label': 'Year', 'value': 'year'}, 'minValue': 120000, 'maxValue': 170000, 'currency': {'label': 'USD', 'value': 'USD'}, 'isOriginal': True}",
+  "salary": "{'period': {'label': 'Year', 'value': 'year'}, 'minValue': 120000, 'maxValue': 150000, 'currency': {'label': 'USD', 'value': 'USD'}, 'isOriginal': True}",
   "skills": [
    {
-    "id": "resume:Illustration",
-    "label": "Illustration",
-    "value": "resume:Illustration"
+    "id": "resume:Application Architecture",
+    "label": "Application Architecture",
+    "value": "resume:Application Architecture"
    },
    {
-    "id": "resume:CSS",
-    "label": "CSS",
-    "value": "resume:CSS"
+    "id": "resume:SaaS",
+    "label": "Software as a Service",
+    "value": "resume:SaaS"
    },
    {
-    "id": "resume:Brand Identity",
-    "label": "Brand Identity",
-    "value": "resume:Brand Identity"
+    "id": "resume:Puppeteer",
+    "label": "Puppeteer",
+    "value": "resume:Puppeteer"
    },
    {
-    "id": "resume:Developer Tools",
-    "label": "Developer Tools",
-    "value": "resume:Developer Tools"
+    "id": "resume:Technical Support",
+    "label": "Technical Support",
+    "value": "resume:Technical Support"
    },
    {
-    "id": "resume:3D",
-    "label": "3D",
-    "value": "resume:3D"
+    "id": "resume:Prioritization Skills",
+    "label": "Prioritization Skills",
+    "value": "resume:Prioritization Skills"
    }
   ],
   "requiredSkills": [
    {
-    "id": "resume:Illustration",
-    "label": "Illustration",
-    "value": "resume:Illustration"
+    "id": "resume:Application Architecture",
+    "label": "Application Architecture",
+    "value": "resume:Application Architecture"
    },
    {
-    "id": "resume:CSS",
-    "label": "CSS",
-    "value": "resume:CSS"
+    "id": "resume:SaaS",
+    "label": "Software as a Service",
+    "value": "resume:SaaS"
    },
    {
-    "id": "resume:Brand Identity",
-    "label": "Brand Identity",
-    "value": "resume:Brand Identity"
+    "id": "resume:Puppeteer",
+    "label": "Puppeteer",
+    "value": "resume:Puppeteer"
    }
   ],
   "preferredSkills": [
    {
-    "id": "resume:Developer Tools",
-    "label": "Developer Tools",
-    "value": "resume:Developer Tools"
+    "id": "resume:Technical Support",
+    "label": "Technical Support",
+    "value": "resume:Technical Support"
    },
    {
-    "id": "resume:3D",
-    "label": "3D",
-    "value": "resume:3D"
+    "id": "resume:Prioritization Skills",
+    "label": "Prioritization Skills",
+    "value": "resume:Prioritization Skills"
    },
    {
-    "id": "resume:Infrastructure",
-    "label": "Infrastructure",
-    "value": "resume:Infrastructure"
+    "id": "resume:Web Technologies",
+    "label": "Web Technologies",
+    "value": "resume:Web Technologies"
    },
    {
-    "id": "resume:Open Source Software",
-    "label": "Open Source Software",
-    "value": "resume:Open Source Software"
+    "id": "resume:Selenium",
+    "label": "Selenium",
+    "value": "resume:Selenium"
    },
    {
-    "id": "resume:After Effects",
-    "label": "After Effects",
-    "value": "resume:After Effects"
+    "id": "resume:Automation",
+    "label": "Automation",
+    "value": "resume:Automation"
    }
   ],
   "manager": false,
   "consultant": false,
   "contractor": false,
-  "considerLevels": [],
+  "considerLevels": [
+   [
+    1,
+    2
+   ],
+   [
+    3,
+    4
+   ]
+  ],
+  "minYearsExp": 3,
   "regions": [
    {
     "id": "West Coast",
@@ -273,14 +288,14 @@
     "value": "West Coast"
    },
    {
-    "id": "Pacific States",
-    "label": "Pacific States",
-    "value": "Pacific States"
-   },
-   {
     "id": "North America",
     "label": "North America",
     "value": "North America"
+   },
+   {
+    "id": "Pacific States",
+    "label": "Pacific States",
+    "value": "Pacific States"
    }
   ],
   "stages": [
@@ -318,13 +333,13 @@
     "value": "SaaS"
    }
   ],
-  "timeStamp": "2026-12-24T13:55:24Z",
-  "title": "Brand Designer",
-  "url": "https://job-boards.greenhouse.io/browserbaseinc/jobs/4568712009",
-  "jobId": "4568712009",
+  "timeStamp": "2026-12-24T13:54:06Z",
+  "title": "Customer Engineer",
+  "url": "https://job-boards.greenhouse.io/browserbaseinc/jobs/4568722009",
+  "jobId": "4568722009",
   "remote": false,
   "hybrid": false,
-  "scores": "{'score': 1001.1537154193179, 'matchScore': 0, 'ageScore': 0.9537154193179013, 'richnessScore': 2}",
+  "scores": "{'score': 1001.145558743392, 'matchScore': 0, 'ageScore': 0.9455587433919753, 'richnessScore': 2}",
   "atsJobs": [],
   "matchingTalent": "{'count': 0, 'matches': []}",
   "jobSeniorities": [

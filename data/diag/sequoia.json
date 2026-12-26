@@ -1,6 +1,6 @@
 {
  "board": "sequoia",
- "run": "2026-12-26T01:23:43Z",
+ "run": "2026-12-26T08:49:13Z",
  "homepage": {
   "status": 200,
   "bytes": 20389
@@ -42,7 +42,7 @@
  ],
  "cookies": {
   "session": "eyJmbGFzaC\u2026",
-  "session.sig": "90ztL7QA1Z\u2026",
+  "session.sig": "TE6rZbtnGz\u2026",
   "AWSALBAPP-0": "AAAAAAAAAA\u2026",
   "AWSALBAPP-1": "_remove_",
   "AWSALBAPP-2": "_remove_",
@@ -127,7 +127,7 @@
   ],
   "meta": {
    "size": 100,
-   "sequence": "eyJfaWQiOiAiMTIzOGJlMDY5ZDJmY2Y3NmFkYTRkZmRiZmYwZDYyODIiLCAic2NvcmUiOiAxLjA5NjM2Mjg1Mzc0NDk4NDV9"
+   "sequence": "eyJfaWQiOiAiMDM2MzJiNjEzNDk2OTg1MWI1NDgxNTg1MmE5ZjQ1YmEiLCAic2NvcmUiOiAxLjA4NzkzMjExNjg4Njk1OTh9"
   },
   "job_keys": [
    "applicationWindow",
@@ -193,11 +193,6 @@
   "salary": "{'period': {'label': 'Year', 'value': 'year'}, 'minValue': 270000, 'maxValue': 355000, 'currency': {'label': 'USD', 'value': 'USD'}, 'isOriginal': True}",
   "skills": [
    {
-    "id": "resume:Verilog",
-    "label": "Verilog",
-    "value": "resume:Verilog"
-   },
-   {
     "id": "resume:DFT",
     "label": "DFT",
     "value": "resume:DFT"
@@ -206,6 +201,11 @@
     "id": "resume:DRC",
     "label": "DRC",
     "value": "resume:DRC"
+   },
+   {
+    "id": "resume:Low Power",
+    "label": "Low Power",
+    "value": "resume:Low Power"
    },
    {
     "id": "resume:SystemVerilog",
@@ -213,17 +213,12 @@
     "value": "resume:SystemVerilog"
    },
    {
-    "id": "resume:Register Transfer Level",
-    "label": "Register Transfer Level",
-    "value": "resume:Register Transfer Level"
-   }
-  ],
-  "requiredSkills": [
-   {
     "id": "resume:Verilog",
     "label": "Verilog",
     "value": "resume:Verilog"
-   },
+   }
+  ],
+  "requiredSkills": [
    {
     "id": "resume:DFT",
     "label": "DFT",
@@ -233,6 +228,11 @@
     "id": "resume:DRC",
     "label": "DRC",
     "value": "resume:DRC"
+   },
+   {
+    "id": "resume:Low Power",
+    "label": "Low Power",
+    "value": "resume:Low Power"
    }
   ],
   "preferredSkills": [
@@ -242,14 +242,14 @@
     "value": "resume:SystemVerilog"
    },
    {
+    "id": "resume:Verilog",
+    "label": "Verilog",
+    "value": "resume:Verilog"
+   },
+   {
     "id": "resume:Register Transfer Level",
     "label": "Register Transfer Level",
     "value": "resume:Register Transfer Level"
-   },
-   {
-    "id": "resume:Low Power",
-    "label": "Low Power",
-    "value": "resume:Low Power"
    },
    {
     "id": "resume:Formal Verification",
@@ -278,14 +278,14 @@
     "value": "West Coast"
    },
    {
-    "id": "Pacific States",
-    "label": "Pacific States",
-    "value": "Pacific States"
-   },
-   {
     "id": "North America",
     "label": "North America",
     "value": "North America"
+   },
+   {
+    "id": "Pacific States",
+    "label": "Pacific States",
+    "value": "Pacific States"
    }
   ],
   "stages": [
@@ -313,24 +313,24 @@
   "jobId": "8999756002",
   "remote": false,
   "hybrid": false,
-  "scores": "{'score': 1001.1615031329078, 'matchScore': 0, 'ageScore': 0.9615031329077932, 'richnessScore': 2}",
+  "scores": "{'score': 1001.1533260431493, 'matchScore': 0, 'ageScore': 0.9533260431493056, 'richnessScore': 2}",
   "atsJobs": [],
   "matchingTalent": "{'count': 0, 'matches': []}",
   "jobSeniorities": [
    {
-    "id": "senior",
-    "label": "Senior",
-    "value": "senior"
-   },
-   {
     "id": "mid",
     "label": "Mid",
     "value": "mid"
+   },
+   {
+    "id": "senior",
+    "label": "Senior",
+    "value": "senior"
    }
   ],
   "jobSeniorityIds": [
-   "senior",
-   "mid"
+   "mid",
+   "senior"
   ],
   "isFeatured": false
  },
