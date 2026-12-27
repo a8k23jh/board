@@ -1,6 +1,7 @@
 {
  "board": "felicis",
- "run": "2026-12-26T23:47:48Z",
+ "run": "2026-12-27T06:04:26Z",
+ "first_attempt_error": "HTTPSConnectionPool(host='jobs.felicis.com', port=443): Max retries exceeded with url: /jobs (Caused by ProtocolError('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer')))",
  "homepage": {
   "status": 200,
   "bytes": 25408
@@ -34,7 +35,7 @@
  ],
  "cookies": {
   "session": "eyJmbGFzaC\u2026",
-  "session.sig": "73ELmOLgSV\u2026",
+  "session.sig": "oEPWSKi81V\u2026",
   "AWSALBAPP-0": "AAAAAAAAAA\u2026",
   "AWSALBAPP-1": "_remove_",
   "AWSALBAPP-2": "_remove_",
@@ -119,7 +120,7 @@
   ],
   "meta": {
    "size": 100,
-   "sequence": "eyJfaWQiOiAiYjRjMDM0OTBlOTE1MmFkY2ZiNWEyNzQwNGM0MmZhZGYiLCAic2NvcmUiOiAxLjAwNDMxNjIyODMyNzkzMn0="
+   "sequence": "eyJfaWQiOiAiMTkxODM4OTJkNDM2ZTk3ZThmMzIwM2QwZmUwM2ViNTUiLCAic2NvcmUiOiAxLjAwMDE5OTczNDc5Mzk4MTV9"
   },
   "job_keys": [
    "applicationWindow",
@@ -147,7 +148,7 @@
  },
  "sample_job": {
   "applicationWindow": "{'status': 'accepting'}",
-  "applyUrl": "https://job-boards.greenhouse.io/cultureamp/jobs/8512908",
+  "applyUrl": "https://job-boards.greenhouse.io/cultureamp/jobs/8512408",
   "companyDomain": "cultureamp.com",
   "companyLogos": "{'manual': {'height': 160, 'src': 'https://dzh2zima160vx.cloudfront.net/logo/327bc3784e87456009ec852f749418b1_320_160?Expires=1861920000&Signature=sWrhzz0ezbGbjk3But6I18ml7DSgpYNE7E9eKMwEVo-Csss6vVt8a",
   "companyId": "Culture Amp",
@@ -156,92 +157,48 @@
   "companyStaffCount": 894,
   "considerHosted": false,
   "departments": [
-   "Marketing"
+   "Sales"
   ],
   "jobTypes": [
    {
-    "id": "marketing-manager",
-    "label": "Marketing Manager",
-    "value": "marketing-manager"
+    "id": "account-manager",
+    "label": "Account Manager",
+    "value": "account-manager"
    }
   ],
   "jobFunctions": [
    {
-    "id": "Marketing",
-    "label": "Marketing",
-    "value": "Marketing"
+    "id": "Sales",
+    "label": "Sales",
+    "value": "Sales"
    }
   ],
   "locations": [
-   "San Francisco"
+   "New York City"
   ],
   "normalizedLocations": [
    {
-    "id": "San Francisco, California",
-    "label": "San Francisco, California",
-    "value": "San Francisco, California"
+    "id": "New York, New York",
+    "label": "New York, New York",
+    "value": "New York, New York"
    }
   ],
-  "salary": "{'period': {'label': 'Year', 'value': 'year'}, 'minValue': 122000, 'maxValue': 137000, 'currency': {'label': 'USD', 'value': 'USD'}, 'isOriginal': True}",
+  "salary": "{'period': {'label': 'Year', 'value': 'year'}, 'minValue': 140000, 'maxValue': 175000, 'currency': {'label': 'USD', 'value': 'USD'}, 'isOriginal': True}",
   "skills": [
    {
-    "id": "resume:Legal Writing",
-    "label": "Legal Writing",
-    "value": "resume:Legal Writing"
-   },
-   {
-    "id": "resume:Human Capital Management",
-    "label": "Human Capital Management",
-    "value": "resume:Human Capital Management"
-   },
-   {
     "id": "resume:Artificial Intelligence",
     "label": "Artificial Intelligence",
     "value": "resume:Artificial Intelligence"
    },
    {
-    "id": "resume:Salesforce",
-    "label": "Salesforce",
-    "value": "resume:Salesforce"
+    "id": "resume:Account Planning",
+    "label": "Account Planning",
+    "value": "resume:Account Planning"
    },
    {
-    "id": "resume:Budgeting",
-    "label": "Budgeting",
-    "value": "resume:Budgeting"
-   }
-  ],
-  "requiredSkills": [
-   {
-    "id": "resume:Legal Writing",
-    "label": "Legal Writing",
-    "value": "resume:Legal Writing"
-   },
-   {
-    "id": "resume:Human Capital Management",
-    "label": "Human Capital Management",
-    "value": "resume:Human Capital Management"
-   },
-   {
-    "id": "resume:Artificial Intelligence",
-    "label": "Artificial Intelligence",
-    "value": "resume:Artificial Intelligence"
-   }
-  ],
-  "preferredSkills": [
-   {
-    "id": "resume:Salesforce",
-    "label": "Salesforce",
-    "value": "resume:Salesforce"
-   },
-   {
-    "id": "resume:Budgeting",
-    "label": "Budgeting",
-    "value": "resume:Budgeting"
-   },
-   {
-    "id": "resume:Interviewing",
-    "label": "Interviewing",
-    "value": "resume:Interviewing"
+    "id": "resume:Multithreading",
+    "label": "Multithreading",
+    "value": "resume:Multithreading"
    },
    {
     "id": "resume:ROI",
@@ -249,9 +206,53 @@
     "value": "resume:ROI"
    },
    {
-    "id": "resume:Sales Commission",
-    "label": "Sales Commission",
-    "value": "resume:Sales Commission"
+    "id": "resume:Finance",
+    "label": "Finance",
+    "value": "resume:Finance"
+   }
+  ],
+  "requiredSkills": [
+   {
+    "id": "resume:Artificial Intelligence",
+    "label": "Artificial Intelligence",
+    "value": "resume:Artificial Intelligence"
+   },
+   {
+    "id": "resume:Account Planning",
+    "label": "Account Planning",
+    "value": "resume:Account Planning"
+   },
+   {
+    "id": "resume:Multithreading",
+    "label": "Multithreading",
+    "value": "resume:Multithreading"
+   }
+  ],
+  "preferredSkills": [
+   {
+    "id": "resume:ROI",
+    "label": "ROI",
+    "value": "resume:ROI"
+   },
+   {
+    "id": "resume:Finance",
+    "label": "Finance",
+    "value": "resume:Finance"
+   },
+   {
+    "id": "resume:New Business",
+    "label": "New Business",
+    "value": "resume:New Business"
+   },
+   {
+    "id": "resume:Salesforce",
+    "label": "Salesforce",
+    "value": "resume:Salesforce"
+   },
+   {
+    "id": "resume:Linkedin Sales Navigator",
+    "label": "Linkedin Sales Navigator",
+    "value": "resume:Linkedin Sales Navigator"
    }
   ],
   "manager": false,
@@ -259,26 +260,35 @@
   "contractor": false,
   "considerLevels": [
    [
+    3,
+    4
+   ],
+   [
     5,
     6
    ]
   ],
-  "minYearsExp": 7,
+  "minYearsExp": 5,
   "regions": [
+   {
+    "id": "Mid Atlantic",
+    "label": "Mid Atlantic",
+    "value": "Mid Atlantic"
+   },
+   {
+    "id": "Northeast",
+    "label": "Northeast",
+    "value": "Northeast"
+   },
    {
     "id": "North America",
     "label": "North America",
     "value": "North America"
    },
    {
-    "id": "Pacific States",
-    "label": "Pacific States",
-    "value": "Pacific States"
-   },
-   {
-    "id": "West Coast",
-    "label": "West Coast",
-    "value": "West Coast"
+    "id": "East Coast",
+    "label": "East Coast",
+    "value": "East Coast"
    }
   ],
   "stages": [
@@ -301,13 +311,13 @@
     "value": "HR and Recruiting"
    }
   ],
-  "timeStamp": "2026-12-24T10:47:39Z",
-  "title": "Senior Events Marketing Manager, North America",
-  "url": "https://job-boards.greenhouse.io/cultureamp/jobs/8512908",
-  "jobId": "8512908",
+  "timeStamp": "2026-12-24T10:54:11Z",
+  "title": "Senior Account Manager",
+  "url": "https://job-boards.greenhouse.io/cultureamp/jobs/8512408",
+  "jobId": "8512408",
   "remote": false,
   "hybrid": false,
-  "scores": "{'score': 1001.1204184559514, 'matchScore': 0, 'ageScore': 0.9204184559513888, 'richnessScore': 2}",
+  "scores": "{'score': 1001.1157682295752, 'matchScore': 0, 'ageScore': 0.9157682295752315, 'richnessScore': 2}",
   "atsJobs": [],
   "matchingTalent": "{'count': 0, 'matches': []}",
   "jobSeniorities": [
@@ -324,5 +334,6 @@
  },
  "search_mode": {
   "variant": "cursor:meta.sequence"
- }
+ },
+ "succeeded_on_retry": true
 }
