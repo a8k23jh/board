@@ -1,6 +1,6 @@
 {
  "board": "getrocommunity",
- "run": "2026-12-26T20:12:55Z",
+ "run": "2026-12-26T23:47:48Z",
  "attempts": [
   {
    "url": "https://community.getro.com/jobs?q=chief+of+staff",
@@ -65,8 +65,14 @@
   {
    "url": "https://community.getro.com/jobs?q=corporate+development",
    "status": 200,
-   "bytes": 66555,
-   "jobs_parsed": 0
+   "bytes": 242220,
+   "jobs_parsed": 20
+  },
+  {
+   "url": "https://community.getro.com/jobs?q=corporate+development&page=2",
+   "status": 200,
+   "bytes": 242231,
+   "jobs_parsed": 20
   },
   {
    "url": "https://community.getro.com/jobs?q=general+manager",
@@ -101,12 +107,12 @@
   {
    "url": "https://community.getro.com/jobs?q=special+projects&page=2",
    "status": 200,
-   "bytes": 250064,
-   "jobs_parsed": 20
+   "bytes": 66556,
+   "jobs_parsed": 0
   }
  ],
  "parse_health": {
-  "jobs": 153,
-  "without_location": 31
+  "jobs": 172,
+  "without_location": 33
  }
 }
