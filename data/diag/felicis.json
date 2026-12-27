@@ -1,7 +1,6 @@
 {
  "board": "felicis",
- "run": "2026-12-27T06:04:26Z",
- "first_attempt_error": "HTTPSConnectionPool(host='jobs.felicis.com', port=443): Max retries exceeded with url: /jobs (Caused by ProtocolError('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer')))",
+ "run": "2026-12-27T13:41:00Z",
  "homepage": {
   "status": 200,
   "bytes": 25408
@@ -35,7 +34,7 @@
  ],
  "cookies": {
   "session": "eyJmbGFzaC\u2026",
-  "session.sig": "oEPWSKi81V\u2026",
+  "session.sig": "WyR12GnPdv\u2026",
   "AWSALBAPP-0": "AAAAAAAAAA\u2026",
   "AWSALBAPP-1": "_remove_",
   "AWSALBAPP-2": "_remove_",
@@ -120,7 +119,7 @@
   ],
   "meta": {
    "size": 100,
-   "sequence": "eyJfaWQiOiAiMTkxODM4OTJkNDM2ZTk3ZThmMzIwM2QwZmUwM2ViNTUiLCAic2NvcmUiOiAxLjAwMDE5OTczNDc5Mzk4MTV9"
+   "sequence": "eyJfaWQiOiAiYjRjMDM0OTBlOTE1MmFkY2ZiNWEyNzQwNGM0MmZhZGYiLCAic2NvcmUiOiAwLjk4MzQ5Nzk4MjcwMTM4OX0="
   },
   "job_keys": [
    "applicationWindow",
@@ -148,7 +147,7 @@
  },
  "sample_job": {
   "applicationWindow": "{'status': 'accepting'}",
-  "applyUrl": "https://job-boards.greenhouse.io/cultureamp/jobs/8512408",
+  "applyUrl": "https://job-boards.greenhouse.io/cultureamp/jobs/8512918",
   "companyDomain": "cultureamp.com",
   "companyLogos": "{'manual': {'height': 160, 'src': 'https://dzh2zima160vx.cloudfront.net/logo/327bc3784e87456009ec852f749418b1_320_160?Expires=1861920000&Signature=sWrhzz0ezbGbjk3But6I18ml7DSgpYNE7E9eKMwEVo-Csss6vVt8a",
   "companyId": "Culture Amp",
@@ -174,70 +173,31 @@
    }
   ],
   "locations": [
-   "New York City"
+   "Austin, TX"
   ],
   "normalizedLocations": [
    {
-    "id": "New York, New York",
-    "label": "New York, New York",
-    "value": "New York, New York"
+    "id": "Austin, Texas",
+    "label": "Austin, Texas",
+    "value": "Austin, Texas"
    }
   ],
   "salary": "{'period': {'label': 'Year', 'value': 'year'}, 'minValue': 140000, 'maxValue': 175000, 'currency': {'label': 'USD', 'value': 'USD'}, 'isOriginal': True}",
   "skills": [
    {
-    "id": "resume:Artificial Intelligence",
-    "label": "Artificial Intelligence",
-    "value": "resume:Artificial Intelligence"
+    "id": "resume:Human Capital Management",
+    "label": "Human Capital Management",
+    "value": "resume:Human Capital Management"
    },
    {
-    "id": "resume:Account Planning",
-    "label": "Account Planning",
-    "value": "resume:Account Planning"
+    "id": "resume:Marketing Strategy",
+    "label": "Marketing Strategy",
+    "value": "resume:Marketing Strategy"
    },
    {
-    "id": "resume:Multithreading",
-    "label": "Multithreading",
-    "value": "resume:Multithreading"
-   },
-   {
-    "id": "resume:ROI",
-    "label": "ROI",
-    "value": "resume:ROI"
-   },
-   {
-    "id": "resume:Finance",
-    "label": "Finance",
-    "value": "resume:Finance"
-   }
-  ],
-  "requiredSkills": [
-   {
-    "id": "resume:Artificial Intelligence",
-    "label": "Artificial Intelligence",
-    "value": "resume:Artificial Intelligence"
-   },
-   {
-    "id": "resume:Account Planning",
-    "label": "Account Planning",
-    "value": "resume:Account Planning"
-   },
-   {
-    "id": "resume:Multithreading",
-    "label": "Multithreading",
-    "value": "resume:Multithreading"
-   }
-  ],
-  "preferredSkills": [
-   {
-    "id": "resume:ROI",
-    "label": "ROI",
-    "value": "resume:ROI"
-   },
-   {
-    "id": "resume:Finance",
-    "label": "Finance",
-    "value": "resume:Finance"
+    "id": "resume:Marketing",
+    "label": "Marketing",
+    "value": "resume:Marketing"
    },
    {
     "id": "resume:New Business",
@@ -245,14 +205,53 @@
     "value": "resume:New Business"
    },
    {
+    "id": "resume:Account Management",
+    "label": "Account Management",
+    "value": "resume:Account Management"
+   }
+  ],
+  "requiredSkills": [
+   {
+    "id": "resume:Human Capital Management",
+    "label": "Human Capital Management",
+    "value": "resume:Human Capital Management"
+   },
+   {
+    "id": "resume:Marketing Strategy",
+    "label": "Marketing Strategy",
+    "value": "resume:Marketing Strategy"
+   },
+   {
+    "id": "resume:Marketing",
+    "label": "Marketing",
+    "value": "resume:Marketing"
+   }
+  ],
+  "preferredSkills": [
+   {
+    "id": "resume:New Business",
+    "label": "New Business",
+    "value": "resume:New Business"
+   },
+   {
+    "id": "resume:Account Management",
+    "label": "Account Management",
+    "value": "resume:Account Management"
+   },
+   {
+    "id": "resume:Human Resources",
+    "label": "Human Resources",
+    "value": "resume:Human Resources"
+   },
+   {
     "id": "resume:Salesforce",
     "label": "Salesforce",
     "value": "resume:Salesforce"
    },
    {
-    "id": "resume:Linkedin Sales Navigator",
-    "label": "Linkedin Sales Navigator",
-    "value": "resume:Linkedin Sales Navigator"
+    "id": "resume:ROI",
+    "label": "ROI",
+    "value": "resume:ROI"
    }
   ],
   "manager": false,
@@ -271,24 +270,19 @@
   "minYearsExp": 5,
   "regions": [
    {
-    "id": "Mid Atlantic",
-    "label": "Mid Atlantic",
-    "value": "Mid Atlantic"
-   },
-   {
-    "id": "Northeast",
-    "label": "Northeast",
-    "value": "Northeast"
-   },
-   {
     "id": "North America",
     "label": "North America",
     "value": "North America"
    },
    {
-    "id": "East Coast",
-    "label": "East Coast",
-    "value": "East Coast"
+    "id": "Central US",
+    "label": "Central US",
+    "value": "Central US"
+   },
+   {
+    "id": "West South",
+    "label": "Southwestern US",
+    "value": "West South"
    }
   ],
   "stages": [
@@ -311,13 +305,13 @@
     "value": "HR and Recruiting"
    }
   ],
-  "timeStamp": "2026-12-24T10:54:11Z",
+  "timeStamp": "2026-12-24T10:56:24Z",
   "title": "Senior Account Manager",
-  "url": "https://job-boards.greenhouse.io/cultureamp/jobs/8512408",
-  "jobId": "8512408",
+  "url": "https://job-boards.greenhouse.io/cultureamp/jobs/8512918",
+  "jobId": "8512918",
   "remote": false,
   "hybrid": false,
-  "scores": "{'score': 1001.1157682295752, 'matchScore': 0, 'ageScore': 0.9157682295752315, 'richnessScore': 2}",
+  "scores": "{'score': 1001.099522104907, 'matchScore': 0, 'ageScore': 0.8995221049070217, 'richnessScore': 2}",
   "atsJobs": [],
   "matchingTalent": "{'count': 0, 'matches': []}",
   "jobSeniorities": [
@@ -334,6 +328,5 @@
  },
  "search_mode": {
   "variant": "cursor:meta.sequence"
- },
- "succeeded_on_retry": true
+ }
 }

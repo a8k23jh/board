@@ -1,12 +1,12 @@
 {
  "board": "craft",
- "run": "2026-12-27T06:04:26Z",
+ "run": "2026-12-27T13:41:00Z",
  "attempts": [
   {
    "url": "https://jobs.craftventures.com/jobs?q=chief+of+staff",
    "status": 200,
-   "bytes": 98056,
-   "jobs_parsed": 1
+   "bytes": 81021,
+   "jobs_parsed": 0
   },
   {
    "url": "https://jobs.craftventures.com/jobs?q=business+operations",
@@ -59,8 +59,14 @@
   {
    "url": "https://jobs.craftventures.com/jobs?q=corporate+development",
    "status": 200,
-   "bytes": 81035,
-   "jobs_parsed": 0
+   "bytes": 239530,
+   "jobs_parsed": 12
+  },
+  {
+   "url": "https://jobs.craftventures.com/jobs?q=corporate+development&page=2",
+   "status": 200,
+   "bytes": 239541,
+   "jobs_parsed": 12
   },
   {
    "url": "https://jobs.craftventures.com/jobs?q=general+manager",
@@ -89,18 +95,12 @@
   {
    "url": "https://jobs.craftventures.com/jobs?q=special+projects",
    "status": 200,
-   "bytes": 271373,
-   "jobs_parsed": 20
-  },
-  {
-   "url": "https://jobs.craftventures.com/jobs?q=special+projects&page=2",
-   "status": 200,
-   "bytes": 271384,
-   "jobs_parsed": 20
+   "bytes": 81025,
+   "jobs_parsed": 0
   }
  ],
  "parse_health": {
   "jobs": 105,
-  "without_location": 14
+  "without_location": 13
  }
 }
