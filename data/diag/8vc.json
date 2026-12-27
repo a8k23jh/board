@@ -1,12 +1,18 @@
 {
  "board": "8vc",
- "run": "2026-12-27T13:41:00Z",
+ "run": "2026-12-27T18:58:19Z",
  "attempts": [
   {
    "url": "https://jobs.8vc.com/jobs?q=chief+of+staff",
    "status": 200,
-   "bytes": 168406,
-   "jobs_parsed": 0
+   "bytes": 267889,
+   "jobs_parsed": 10
+  },
+  {
+   "url": "https://jobs.8vc.com/jobs?q=chief+of+staff&page=2",
+   "status": 200,
+   "bytes": 267900,
+   "jobs_parsed": 10
   },
   {
    "url": "https://jobs.8vc.com/jobs?q=business+operations",
@@ -106,7 +112,7 @@
   }
  ],
  "parse_health": {
-  "jobs": 148,
-  "without_location": 18
+  "jobs": 157,
+  "without_location": 19
  }
 }
