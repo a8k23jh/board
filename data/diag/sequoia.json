@@ -1,6 +1,6 @@
 {
  "board": "sequoia",
- "run": "2026-12-27T18:58:19Z",
+ "run": "2026-12-27T22:59:29Z",
  "homepage": {
   "status": 200,
   "bytes": 20389
@@ -42,7 +42,7 @@
  ],
  "cookies": {
   "session": "eyJmbGFzaC\u2026",
-  "session.sig": "kdGfM8ODl_\u2026",
+  "session.sig": "JqgxQo1idB\u2026",
   "AWSALBAPP-0": "AAAAAAAAAA\u2026",
   "AWSALBAPP-1": "_remove_",
   "AWSALBAPP-2": "_remove_",
@@ -127,7 +127,7 @@
   ],
   "meta": {
    "size": 100,
-   "sequence": "eyJfaWQiOiAiMzg1MWU4ZTZmZDE4YTZlMDY2MzQ5MjI2YmZiMmI0ODkiLCAic2NvcmUiOiAxLjAzODI4MTc4NzgxMzY1NzR9"
+   "sequence": "eyJfaWQiOiAiMTIzOGJlMDY5ZDJmY2Y3NmFkYTRkZmRiZmYwZDYyODIiLCAic2NvcmUiOiAxLjAzNDE5MTI1MDM4MTU1ODd9"
   },
   "job_keys": [
    "applicationWindow",
@@ -193,16 +193,6 @@
   "salary": "{'period': {'label': 'Year', 'value': 'year'}, 'minValue': 270000, 'maxValue': 355000, 'currency': {'label': 'USD', 'value': 'USD'}, 'isOriginal': True}",
   "skills": [
    {
-    "id": "resume:Verilog",
-    "label": "Verilog",
-    "value": "resume:Verilog"
-   },
-   {
-    "id": "resume:DRC",
-    "label": "DRC",
-    "value": "resume:DRC"
-   },
-   {
     "id": "resume:DFT",
     "label": "DFT",
     "value": "resume:DFT"
@@ -213,38 +203,9 @@
     "value": "resume:Register Transfer Level"
    },
    {
-    "id": "resume:SystemVerilog",
-    "label": "SystemVerilog",
-    "value": "resume:SystemVerilog"
-   }
-  ],
-  "requiredSkills": [
-   {
-    "id": "resume:Verilog",
-    "label": "Verilog",
-    "value": "resume:Verilog"
-   },
-   {
-    "id": "resume:DRC",
-    "label": "DRC",
-    "value": "resume:DRC"
-   },
-   {
-    "id": "resume:DFT",
-    "label": "DFT",
-    "value": "resume:DFT"
-   }
-  ],
-  "preferredSkills": [
-   {
-    "id": "resume:Register Transfer Level",
-    "label": "Register Transfer Level",
-    "value": "resume:Register Transfer Level"
-   },
-   {
-    "id": "resume:SystemVerilog",
-    "label": "SystemVerilog",
-    "value": "resume:SystemVerilog"
+    "id": "resume:Formal Verification",
+    "label": "Formal Verification",
+    "value": "resume:Formal Verification"
    },
    {
     "id": "resume:Low Power",
@@ -252,9 +213,48 @@
     "value": "resume:Low Power"
    },
    {
+    "id": "resume:DRC",
+    "label": "DRC",
+    "value": "resume:DRC"
+   }
+  ],
+  "requiredSkills": [
+   {
+    "id": "resume:DFT",
+    "label": "DFT",
+    "value": "resume:DFT"
+   },
+   {
+    "id": "resume:Register Transfer Level",
+    "label": "Register Transfer Level",
+    "value": "resume:Register Transfer Level"
+   },
+   {
     "id": "resume:Formal Verification",
     "label": "Formal Verification",
     "value": "resume:Formal Verification"
+   }
+  ],
+  "preferredSkills": [
+   {
+    "id": "resume:Low Power",
+    "label": "Low Power",
+    "value": "resume:Low Power"
+   },
+   {
+    "id": "resume:DRC",
+    "label": "DRC",
+    "value": "resume:DRC"
+   },
+   {
+    "id": "resume:SystemVerilog",
+    "label": "SystemVerilog",
+    "value": "resume:SystemVerilog"
+   },
+   {
+    "id": "resume:Verilog",
+    "label": "Verilog",
+    "value": "resume:Verilog"
    }
   ],
   "manager": false,
@@ -273,11 +273,6 @@
   "minYearsExp": 10,
   "regions": [
    {
-    "id": "North America",
-    "label": "North America",
-    "value": "North America"
-   },
-   {
     "id": "Pacific States",
     "label": "Pacific States",
     "value": "Pacific States"
@@ -286,6 +281,11 @@
     "id": "West Coast",
     "label": "West Coast",
     "value": "West Coast"
+   },
+   {
+    "id": "North America",
+    "label": "North America",
+    "value": "North America"
    }
   ],
   "stages": [
@@ -313,24 +313,24 @@
   "jobId": "8999756002",
   "remote": false,
   "hybrid": false,
-  "scores": "{'score': 1001.1028854691273, 'matchScore': 0, 'ageScore': 0.9028854691273148, 'richnessScore': 2}",
+  "scores": "{'score': 1001.0983508254969, 'matchScore': 0, 'ageScore': 0.8983508254969136, 'richnessScore': 2}",
   "atsJobs": [],
   "matchingTalent": "{'count': 0, 'matches': []}",
   "jobSeniorities": [
    {
-    "id": "mid",
-    "label": "Mid",
-    "value": "mid"
-   },
-   {
     "id": "senior",
     "label": "Senior",
     "value": "senior"
+   },
+   {
+    "id": "mid",
+    "label": "Mid",
+    "value": "mid"
    }
   ],
   "jobSeniorityIds": [
-   "mid",
-   "senior"
+   "senior",
+   "mid"
   ],
   "isFeatured": false
  },

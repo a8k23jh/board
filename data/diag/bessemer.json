@@ -1,6 +1,6 @@
 {
  "board": "bessemer",
- "run": "2026-12-27T18:58:19Z",
+ "run": "2026-12-27T22:59:29Z",
  "homepage": {
   "status": 200,
   "bytes": 21542
@@ -50,7 +50,7 @@
  ],
  "cookies": {
   "session": "eyJmbGFzaC\u2026",
-  "session.sig": "cyNWMThB4N\u2026",
+  "session.sig": "jzRtSUqz-n\u2026",
   "AWSALBAPP-0": "AAAAAAAAAA\u2026",
   "AWSALBAPP-1": "_remove_",
   "AWSALBAPP-2": "_remove_",
@@ -135,7 +135,7 @@
   ],
   "meta": {
    "size": 100,
-   "sequence": "eyJfaWQiOiAiZWNmZTEzYjQxNTJhOGI3NTg1NjEwOTBjNjRiNDM0MTIiLCAic2NvcmUiOiAxLjAwODU3NjQyNTczODgxMTd9"
+   "sequence": "eyJfaWQiOiAiN2UwOWQ1NDRmNzllMGQ4NzgwNDQyMTc5YTdjNmNmZDIiLCAic2NvcmUiOiAxLjAwNDQzMDc0MTIyNTMwODZ9"
   },
   "job_keys": [
    "applicationWindow",
@@ -176,26 +176,26 @@
   ],
   "jobTypes": [
    {
-    "id": "legal-counsel",
-    "label": "Legal Counsel",
-    "value": "legal-counsel"
-   },
-   {
     "id": "hardware-engineer",
     "label": "Hardware Engineer",
     "value": "hardware-engineer"
+   },
+   {
+    "id": "legal-counsel",
+    "label": "Legal Counsel",
+    "value": "legal-counsel"
    }
   ],
   "jobFunctions": [
    {
-    "id": "Engineering",
-    "label": "Engineering",
-    "value": "Engineering"
-   },
-   {
     "id": "Legal",
     "label": "Legal",
     "value": "Legal"
+   },
+   {
+    "id": "Engineering",
+    "label": "Engineering",
+    "value": "Engineering"
    }
   ],
   "locations": [
@@ -205,6 +205,11 @@
   ],
   "normalizedLocations": [
    {
+    "id": "San Francisco, California",
+    "label": "San Francisco, California",
+    "value": "San Francisco, California"
+   },
+   {
     "id": "Seattle, Washington",
     "label": "Seattle, Washington",
     "value": "Seattle, Washington"
@@ -213,29 +218,19 @@
     "id": "New York, New York",
     "label": "New York, New York",
     "value": "New York, New York"
-   },
-   {
-    "id": "San Francisco, California",
-    "label": "San Francisco, California",
-    "value": "San Francisco, California"
    }
   ],
   "salary": "{'period': {'label': 'Year', 'value': 'year'}, 'minValue': 265000, 'maxValue': 335000, 'currency': {'label': 'USD', 'value': 'USD'}, 'isOriginal': True}",
   "skills": [
    {
-    "id": "resume:Logistics",
-    "label": "Logistics",
-    "value": "resume:Logistics"
+    "id": "resume:Biology",
+    "label": "Biology",
+    "value": "resume:Biology"
    },
    {
-    "id": "resume:Sales Commission",
-    "label": "Sales Commission",
-    "value": "resume:Sales Commission"
-   },
-   {
-    "id": "resume:Export Controls",
-    "label": "Export Controls",
-    "value": "resume:Export Controls"
+    "id": "resume:Physics",
+    "label": "Physics",
+    "value": "resume:Physics"
    },
    {
     "id": "resume:State & Local",
@@ -243,43 +238,48 @@
     "value": "resume:State & Local"
    },
    {
-    "id": "resume:Artificial Intelligence",
-    "label": "Artificial Intelligence",
-    "value": "resume:Artificial Intelligence"
+    "id": "resume:Infrastructure",
+    "label": "Infrastructure",
+    "value": "resume:Infrastructure"
+   },
+   {
+    "id": "resume:Procurement",
+    "label": "Procurement",
+    "value": "resume:Procurement"
    }
   ],
   "requiredSkills": [
    {
-    "id": "resume:Logistics",
-    "label": "Logistics",
-    "value": "resume:Logistics"
+    "id": "resume:Biology",
+    "label": "Biology",
+    "value": "resume:Biology"
    },
    {
-    "id": "resume:Sales Commission",
-    "label": "Sales Commission",
-    "value": "resume:Sales Commission"
+    "id": "resume:Physics",
+    "label": "Physics",
+    "value": "resume:Physics"
    },
-   {
-    "id": "resume:Export Controls",
-    "label": "Export Controls",
-    "value": "resume:Export Controls"
-   }
-  ],
-  "preferredSkills": [
    {
     "id": "resume:State & Local",
     "label": "State & Local",
     "value": "resume:State & Local"
+   }
+  ],
+  "preferredSkills": [
+   {
+    "id": "resume:Infrastructure",
+    "label": "Infrastructure",
+    "value": "resume:Infrastructure"
    },
    {
-    "id": "resume:Artificial Intelligence",
-    "label": "Artificial Intelligence",
-    "value": "resume:Artificial Intelligence"
+    "id": "resume:Procurement",
+    "label": "Procurement",
+    "value": "resume:Procurement"
    },
    {
-    "id": "resume:Equity",
-    "label": "Equity",
-    "value": "resume:Equity"
+    "id": "resume:Logistics",
+    "label": "Logistics",
+    "value": "resume:Logistics"
    },
    {
     "id": "resume:Supply Chain Management",
@@ -287,9 +287,9 @@
     "value": "resume:Supply Chain Management"
    },
    {
-    "id": "resume:Research",
-    "label": "Research",
-    "value": "resume:Research"
+    "id": "resume:Sales Commission",
+    "label": "Sales Commission",
+    "value": "resume:Sales Commission"
    }
   ],
   "manager": false,
@@ -308,21 +308,6 @@
   "minYearsExp": 5,
   "regions": [
    {
-    "id": "Mid Atlantic",
-    "label": "Mid Atlantic",
-    "value": "Mid Atlantic"
-   },
-   {
-    "id": "Pacific States",
-    "label": "Pacific States",
-    "value": "Pacific States"
-   },
-   {
-    "id": "Northwest",
-    "label": "Northwest",
-    "value": "Northwest"
-   },
-   {
     "id": "Northeast",
     "label": "Northeast",
     "value": "Northeast"
@@ -331,6 +316,21 @@
     "id": "East Coast",
     "label": "East Coast",
     "value": "East Coast"
+   },
+   {
+    "id": "Pacific States",
+    "label": "Pacific States",
+    "value": "Pacific States"
+   },
+   {
+    "id": "North America",
+    "label": "North America",
+    "value": "North America"
+   },
+   {
+    "id": "Mid Atlantic",
+    "label": "Mid Atlantic",
+    "value": "Mid Atlantic"
    }
   ],
   "stages": [
@@ -364,7 +364,7 @@
   "jobId": "5519901008",
   "remote": false,
   "hybrid": false,
-  "scores": "{'score': 1001.1649726175506, 'matchScore': 0, 'ageScore': 0.9649726175505401, 'richnessScore': 2}",
+  "scores": "{'score': 1001.160333257196, 'matchScore': 0, 'ageScore': 0.9603332571959876, 'richnessScore': 2}",
   "atsJobs": [],
   "matchingTalent": "{'count': 0, 'matches': []}",
   "jobSeniorities": [

@@ -1,6 +1,6 @@
 {
  "board": "craft",
- "run": "2026-12-27T18:58:19Z",
+ "run": "2026-12-27T22:59:29Z",
  "attempts": [
   {
    "url": "https://jobs.craftventures.com/jobs?q=chief+of+staff",
@@ -23,8 +23,14 @@
   {
    "url": "https://jobs.craftventures.com/jobs?q=strategy",
    "status": 200,
-   "bytes": 81009,
-   "jobs_parsed": 0
+   "bytes": 274024,
+   "jobs_parsed": 20
+  },
+  {
+   "url": "https://jobs.craftventures.com/jobs?q=strategy&page=2",
+   "status": 200,
+   "bytes": 274035,
+   "jobs_parsed": 20
   },
   {
    "url": "https://jobs.craftventures.com/jobs?q=operations",
@@ -35,8 +41,8 @@
   {
    "url": "https://jobs.craftventures.com/jobs?q=operations&page=2",
    "status": 200,
-   "bytes": 81024,
-   "jobs_parsed": 0
+   "bytes": 273460,
+   "jobs_parsed": 20
   },
   {
    "url": "https://jobs.craftventures.com/jobs?q=founder",
@@ -100,7 +106,7 @@
   }
  ],
  "parse_health": {
-  "jobs": 104,
-  "without_location": 10
+  "jobs": 117,
+  "without_location": 14
  }
 }

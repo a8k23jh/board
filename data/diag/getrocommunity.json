@@ -1,12 +1,18 @@
 {
  "board": "getrocommunity",
- "run": "2026-12-27T18:58:19Z",
+ "run": "2026-12-27T22:59:29Z",
  "attempts": [
   {
    "url": "https://community.getro.com/jobs?q=chief+of+staff",
    "status": 200,
-   "bytes": 66541,
-   "jobs_parsed": 0
+   "bytes": 218802,
+   "jobs_parsed": 19
+  },
+  {
+   "url": "https://community.getro.com/jobs?q=chief+of+staff&page=2",
+   "status": 200,
+   "bytes": 218813,
+   "jobs_parsed": 19
   },
   {
    "url": "https://community.getro.com/jobs?q=business+operations",
@@ -23,14 +29,8 @@
   {
    "url": "https://community.getro.com/jobs?q=strategy",
    "status": 200,
-   "bytes": 231751,
-   "jobs_parsed": 20
-  },
-  {
-   "url": "https://community.getro.com/jobs?q=strategy&page=2",
-   "status": 200,
-   "bytes": 231762,
-   "jobs_parsed": 20
+   "bytes": 66529,
+   "jobs_parsed": 0
   },
   {
    "url": "https://community.getro.com/jobs?q=operations",
@@ -41,8 +41,8 @@
   {
    "url": "https://community.getro.com/jobs?q=operations&page=2",
    "status": 200,
-   "bytes": 240536,
-   "jobs_parsed": 20
+   "bytes": 66544,
+   "jobs_parsed": 0
   },
   {
    "url": "https://community.getro.com/jobs?q=founder",
@@ -106,7 +106,7 @@
   }
  ],
  "parse_health": {
-  "jobs": 153,
-  "without_location": 26
+  "jobs": 156,
+  "without_location": 31
  }
 }
