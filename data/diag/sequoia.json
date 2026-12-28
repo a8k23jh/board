@@ -1,6 +1,6 @@
 {
  "board": "sequoia",
- "run": "2026-12-28T02:58:09Z",
+ "run": "2026-12-28T11:56:20Z",
  "homepage": {
   "status": 200,
   "bytes": 20389
@@ -42,7 +42,7 @@
  ],
  "cookies": {
   "session": "eyJmbGFzaC\u2026",
-  "session.sig": "84cUnB0RA4\u2026",
+  "session.sig": "uJ4yE8LRoZ\u2026",
   "AWSALBAPP-0": "AAAAAAAAAA\u2026",
   "AWSALBAPP-1": "_remove_",
   "AWSALBAPP-2": "_remove_",
@@ -127,7 +127,7 @@
   ],
   "meta": {
    "size": 100,
-   "sequence": "eyJfaWQiOiAiYWVhNWY5YTE5ZTc5ZDJhYjUzNDI2MDViMGIxNzY4ZTAiLCAic2NvcmUiOiAxLjAyOTk3OTY4MzI4NTQ5Mzd9"
+   "sequence": "eyJfaWQiOiAiMDQ5NWVlZGExM2U2OTg5YTA2Y2JkZDgwMTNjNjA4NDgiLCAic2NvcmUiOiAxLjAxNzc3MzE3Njg0NjA2NDd9"
   },
   "job_keys": [
    "applicationWindow",
@@ -144,184 +144,186 @@
    "consultant",
    "contractor",
    "departments",
+   "fundingLV",
    "hybrid",
    "isFeatured",
    "jobFunctions",
    "jobId",
-   "jobSeniorities",
-   "jobSeniorityIds"
+   "jobSeniorities"
   ],
   "job_count": 100
  },
  "sample_job": {
   "applicationWindow": "{'status': 'accepting'}",
-  "applyUrl": "https://boards.greenhouse.io/spacex/jobs/8999756002?gh_jid=8999756002",
-  "companyDomain": "spacex.com",
-  "companyLogos": "{'manual': {'height': 160, 'src': 'https://dzh2zima160vx.cloudfront.net/logo/b3aad953d6aaada16b586ff8e99b987d_320_160?Expires=1861920000&Signature=VRvzgB7jl5XxHd9Li-cdFdqfcH696dj7SGmGCFY8-htTfhXQey-Jp",
-  "companyId": "SpaceX",
-  "companySlug": "spacex",
-  "companyName": "SpaceX",
-  "companyStaffCount": 20713,
+  "applyUrl": "https://job-boards.greenhouse.io/safebreach/jobs/4559234009",
+  "companyDomain": "safebreach.com",
+  "companyLogos": "{'manual': {'height': 160, 'src': 'https://dzh2zima160vx.cloudfront.net/logo/56f7b56e4d408c1102c1ad54254851a6_320_160?Expires=1861920000&Signature=lVNkhTEN-Oqdj6vNgd6AsmKZUTxwGJJIZ4Zj5UzFCF0UAgThedhMa",
+  "companyId": "SafeBreach",
+  "companySlug": "safebreach",
+  "companyName": "SafeBreach",
+  "companyStaffCount": 140,
   "considerHosted": false,
   "departments": [
-   "Silicon Engineering"
+   "Marketing"
   ],
   "jobTypes": [
    {
-    "id": "engineer",
-    "label": "Engineer",
-    "value": "engineer"
+    "id": "freelance",
+    "label": "Contractor",
+    "value": "freelance"
+   },
+   {
+    "id": "marketing-communications",
+    "label": "Marketing Communications",
+    "value": "marketing-communications"
+   },
+   {
+    "id": "public-relations",
+    "label": "Public Relations",
+    "value": "public-relations"
    }
   ],
   "jobFunctions": [
    {
-    "id": "Engineering",
-    "label": "Engineering",
-    "value": "Engineering"
+    "id": "Public Relations",
+    "label": "Public Relations",
+    "value": "Public Relations"
+   },
+   {
+    "id": "Marketing",
+    "label": "Marketing",
+    "value": "Marketing"
    }
   ],
   "locations": [
-   "Palo Alto, CA"
+   "United States"
   ],
   "normalizedLocations": [
    {
-    "id": "Palo Alto, California",
-    "label": "Palo Alto, California",
-    "value": "Palo Alto, California"
+    "id": "United States",
+    "label": "United States",
+    "value": "United States"
    }
   ],
-  "salary": "{'period': {'label': 'Year', 'value': 'year'}, 'minValue': 270000, 'maxValue': 355000, 'currency': {'label': 'USD', 'value': 'USD'}, 'isOriginal': True}",
+  "salary": "{'period': {'label': 'Month', 'value': 'month'}, 'minValue': 10500, 'maxValue': 12500, 'currency': {'label': 'USD', 'value': 'USD'}, 'isOriginal': True}",
   "skills": [
    {
-    "id": "resume:DRC",
-    "label": "DRC",
-    "value": "resume:DRC"
+    "id": "resume:Newsletters",
+    "label": "Newsletters",
+    "value": "resume:Newsletters"
    },
    {
-    "id": "resume:Formal Verification",
-    "label": "Formal Verification",
-    "value": "resume:Formal Verification"
+    "id": "resume:Artificial Intelligence",
+    "label": "Artificial Intelligence",
+    "value": "resume:Artificial Intelligence"
    },
    {
-    "id": "resume:DFT",
-    "label": "DFT",
-    "value": "resume:DFT"
+    "id": "resume:B2B",
+    "label": "B2B",
+    "value": "resume:B2B"
    },
    {
-    "id": "resume:SystemVerilog",
-    "label": "SystemVerilog",
-    "value": "resume:SystemVerilog"
+    "id": "resume:Marketing Communications",
+    "label": "Marketing Communications",
+    "value": "resume:Marketing Communications"
    },
    {
-    "id": "resume:Verilog",
-    "label": "Verilog",
-    "value": "resume:Verilog"
+    "id": "resume:Constructive Feedback",
+    "label": "Constructive Feedback",
+    "value": "resume:Constructive Feedback"
    }
   ],
   "requiredSkills": [
    {
-    "id": "resume:DRC",
-    "label": "DRC",
-    "value": "resume:DRC"
+    "id": "resume:Newsletters",
+    "label": "Newsletters",
+    "value": "resume:Newsletters"
    },
    {
-    "id": "resume:Formal Verification",
-    "label": "Formal Verification",
-    "value": "resume:Formal Verification"
+    "id": "resume:Artificial Intelligence",
+    "label": "Artificial Intelligence",
+    "value": "resume:Artificial Intelligence"
    },
    {
-    "id": "resume:DFT",
-    "label": "DFT",
-    "value": "resume:DFT"
+    "id": "resume:B2B",
+    "label": "B2B",
+    "value": "resume:B2B"
    }
   ],
   "preferredSkills": [
    {
-    "id": "resume:SystemVerilog",
-    "label": "SystemVerilog",
-    "value": "resume:SystemVerilog"
+    "id": "resume:Marketing Communications",
+    "label": "Marketing Communications",
+    "value": "resume:Marketing Communications"
    },
    {
-    "id": "resume:Verilog",
-    "label": "Verilog",
-    "value": "resume:Verilog"
+    "id": "resume:Constructive Feedback",
+    "label": "Constructive Feedback",
+    "value": "resume:Constructive Feedback"
    },
    {
-    "id": "resume:Low Power",
-    "label": "Low Power",
-    "value": "resume:Low Power"
+    "id": "resume:Content Marketing",
+    "label": "Content Marketing",
+    "value": "resume:Content Marketing"
    },
    {
-    "id": "resume:Register Transfer Level",
-    "label": "Register Transfer Level",
-    "value": "resume:Register Transfer Level"
+    "id": "resume:Computer Security",
+    "label": "Computer Security",
+    "value": "resume:Computer Security"
+   },
+   {
+    "id": "resume:Maintenance",
+    "label": "Maintenance",
+    "value": "resume:Maintenance"
    }
   ],
   "manager": false,
   "consultant": false,
-  "contractor": false,
+  "contractor": true,
   "considerLevels": [
    [
-    5,
-    6
-   ],
-   [
-    7,
-    8
+    3,
+    4
    ]
   ],
-  "minYearsExp": 10,
+  "minYearsExp": 4,
   "regions": [
-   {
-    "id": "Pacific States",
-    "label": "Pacific States",
-    "value": "Pacific States"
-   },
    {
     "id": "North America",
     "label": "North America",
     "value": "North America"
-   },
-   {
-    "id": "West Coast",
-    "label": "West Coast",
-    "value": "West Coast"
    }
   ],
   "stages": [
    {
-    "id": "1000+ employees",
-    "label": "1000+ employees",
-    "value": "1000+ employees"
-   }
-  ],
-  "markets": [
-   {
-    "id": "Aviation & Aerospace",
-    "label": "Aviation & Aerospace",
-    "value": "Aviation & Aerospace"
+    "id": "100-1000 employees",
+    "label": "100-1000 employees",
+    "value": "100-1000 employees"
    },
    {
-    "id": "Transportation",
-    "label": "Transportation",
-    "value": "Transportation"
+    "id": "Growth",
+    "label": "Growth",
+    "value": "Growth"
    }
   ],
-  "timeStamp": "2026-12-24T19:44:04Z",
-  "title": "Principal DFT Engineer (Silicon Engineering)",
-  "url": "https://boards.greenhouse.io/spacex/jobs/8999756002?gh_jid=8999756002",
-  "jobId": "8999756002",
-  "remote": false,
+  "fundingLV": "{'id': 'Growth', 'label': 'Growth', 'value': 'Growth'}",
+  "markets": [
+   {
+    "id": "Computer & Network Security",
+    "label": "Computer & Network Security",
+    "value": "Computer & Network Security"
+   }
+  ],
+  "timeStamp": "2026-12-27T18:34:48Z",
+  "title": "Content & Communications Manager (Contract)",
+  "url": "https://job-boards.greenhouse.io/safebreach/jobs/4559234009",
+  "jobId": "4559234009",
+  "remote": true,
   "hybrid": false,
-  "scores": "{'score': 1001.0941980595085, 'matchScore': 0, 'ageScore': 0.8941980595084876, 'richnessScore': 2}",
+  "scores": "{'score': 1001.1800822235474, 'matchScore': 0, 'ageScore': 0.9800822235474537, 'richnessScore': 2}",
   "atsJobs": [],
   "matchingTalent": "{'count': 0, 'matches': []}",
   "jobSeniorities": [
-   {
-    "id": "senior",
-    "label": "Senior",
-    "value": "senior"
-   },
    {
     "id": "mid",
     "label": "Mid",
@@ -329,7 +331,6 @@
    }
   ],
   "jobSeniorityIds": [
-   "senior",
    "mid"
   ],
   "isFeatured": false

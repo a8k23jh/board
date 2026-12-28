@@ -1,6 +1,6 @@
 {
  "board": "ivp",
- "run": "2026-12-28T02:58:09Z",
+ "run": "2026-12-28T11:56:20Z",
  "homepage": {
   "status": 200,
   "bytes": 19672
@@ -26,7 +26,7 @@
  ],
  "cookies": {
   "session": "eyJmbGFzaC\u2026",
-  "session.sig": "H8PWAVdTqk\u2026",
+  "session.sig": "HUUUGXnEhY\u2026",
   "AWSALBAPP-0": "AAAAAAAAAA\u2026",
   "AWSALBAPP-1": "_remove_",
   "AWSALBAPP-2": "_remove_",
@@ -111,7 +111,7 @@
   ],
   "meta": {
    "size": 100,
-   "sequence": "eyJfaWQiOiAiNzc3Nzc1MjljMmMwYjk5NWM3YzM2YzRmNTA0OGIyY2IiLCAic2NvcmUiOiAwLjk5NDU1Njk5Mzg1MTA4MDN9"
+   "sequence": "eyJfaWQiOiAiZWFiYTAwMTc2YzEzMDQ2N2JjYjNiMjJkZGY4ZWY0ZTciLCAic2NvcmUiOiAwLjk4MjEwMDAzODk2MTgwNTZ9"
   },
   "job_keys": [
    "applicationWindow",
@@ -177,63 +177,9 @@
   "salary": "{'period': {'label': 'Year', 'value': 'year'}, 'minValue': 150000, 'maxValue': 240000, 'currency': {'label': 'USD', 'value': 'USD'}, 'isOriginal': True}",
   "skills": [
    {
-    "id": "resume:Continuous Delivery",
-    "label": "Continuous Delivery",
-    "value": "resume:Continuous Delivery"
-   },
-   {
-    "id": "resume:Infrastructure",
-    "label": "Infrastructure",
-    "value": "resume:Infrastructure"
-   },
-   {
-    "id": "resume:Networking",
-    "label": "Networking Technologies",
-    "value": "resume:Networking"
-   },
-   {
-    "id": "resume:Orchestration",
-    "label": "Orchestration",
-    "value": "resume:Orchestration"
-   },
-   {
-    "id": "resume:Cloud Architecture",
-    "label": "Cloud Architecture",
-    "value": "resume:Cloud Architecture"
-   }
-  ],
-  "requiredSkills": [
-   {
-    "id": "resume:Continuous Delivery",
-    "label": "Continuous Delivery",
-    "value": "resume:Continuous Delivery"
-   },
-   {
-    "id": "resume:Infrastructure",
-    "label": "Infrastructure",
-    "value": "resume:Infrastructure"
-   },
-   {
-    "id": "resume:Networking",
-    "label": "Networking Technologies",
-    "value": "resume:Networking"
-   }
-  ],
-  "preferredSkills": [
-   {
-    "id": "resume:Orchestration",
-    "label": "Orchestration",
-    "value": "resume:Orchestration"
-   },
-   {
-    "id": "resume:Cloud Architecture",
-    "label": "Cloud Architecture",
-    "value": "resume:Cloud Architecture"
-   },
-   {
-    "id": "resume:Observability",
-    "label": "Observability",
-    "value": "resume:Observability"
+    "id": "resume:Control Plane",
+    "label": "Control Plane",
+    "value": "resume:Control Plane"
    },
    {
     "id": "resume:Continuous Integration",
@@ -241,9 +187,63 @@
     "value": "resume:Continuous Integration"
    },
    {
+    "id": "resume:Virtualization",
+    "label": "Virtualization",
+    "value": "resume:Virtualization"
+   },
+   {
+    "id": "resume:Developer Experience",
+    "label": "Developer Experience",
+    "value": "resume:Developer Experience"
+   },
+   {
+    "id": "resume:Infrastructure",
+    "label": "Infrastructure",
+    "value": "resume:Infrastructure"
+   }
+  ],
+  "requiredSkills": [
+   {
+    "id": "resume:Control Plane",
+    "label": "Control Plane",
+    "value": "resume:Control Plane"
+   },
+   {
+    "id": "resume:Continuous Integration",
+    "label": "Continuous Integration",
+    "value": "resume:Continuous Integration"
+   },
+   {
+    "id": "resume:Virtualization",
+    "label": "Virtualization",
+    "value": "resume:Virtualization"
+   }
+  ],
+  "preferredSkills": [
+   {
+    "id": "resume:Developer Experience",
+    "label": "Developer Experience",
+    "value": "resume:Developer Experience"
+   },
+   {
+    "id": "resume:Infrastructure",
+    "label": "Infrastructure",
+    "value": "resume:Infrastructure"
+   },
+   {
+    "id": "resume:Cloud Architecture",
+    "label": "Cloud Architecture",
+    "value": "resume:Cloud Architecture"
+   },
+   {
     "id": "resume:Cloud Services",
     "label": "Cloud Services",
     "value": "resume:Cloud Services"
+   },
+   {
+    "id": "resume:DBMS",
+    "label": "DBMS",
+    "value": "resume:DBMS"
    }
   ],
   "manager": false,
@@ -262,11 +262,6 @@
   "minYearsExp": 6,
   "regions": [
    {
-    "id": "Pacific States",
-    "label": "Pacific States",
-    "value": "Pacific States"
-   },
-   {
     "id": "North America",
     "label": "North America",
     "value": "North America"
@@ -275,6 +270,11 @@
     "id": "West Coast",
     "label": "West Coast",
     "value": "West Coast"
+   },
+   {
+    "id": "Pacific States",
+    "label": "Pacific States",
+    "value": "Pacific States"
    }
   ],
   "stages": [
@@ -308,7 +308,7 @@
   "jobId": "bce68475-1f05-4e12-93b9-913bc16fc74d",
   "remote": true,
   "hybrid": false,
-  "scores": "{'score': 1001.1670123919822, 'matchScore': 0, 'ageScore': 0.9670123919822531, 'richnessScore': 2}",
+  "scores": "{'score': 1001.155118897044, 'matchScore': 0, 'ageScore': 0.9551188970439815, 'richnessScore': 2}",
   "atsJobs": [],
   "matchingTalent": "{'count': 0, 'matches': []}",
   "jobSeniorities": [
