@@ -1,6 +1,6 @@
 {
  "board": "felicis",
- "run": "2026-12-27T22:59:29Z",
+ "run": "2026-12-28T02:58:09Z",
  "homepage": {
   "status": 200,
   "bytes": 25408
@@ -34,7 +34,7 @@
  ],
  "cookies": {
   "session": "eyJmbGFzaC\u2026",
-  "session.sig": "HkGQLKp3j9\u2026",
+  "session.sig": "_0yuY8xpBr\u2026",
   "AWSALBAPP-0": "AAAAAAAAAA\u2026",
   "AWSALBAPP-1": "_remove_",
   "AWSALBAPP-2": "_remove_",
@@ -119,7 +119,7 @@
   ],
   "meta": {
    "size": 100,
-   "sequence": "eyJfaWQiOiAiYjRjMDM0OTBlOTE1MmFkY2ZiNWEyNzQwNGM0MmZhZGYiLCAic2NvcmUiOiAwLjk3MTA5NDIyOTg3MTkxMzZ9"
+   "sequence": "eyJfaWQiOiAiOTQzOTlmYzQyNGYxNDA4ZTk4OTU4MGZhMDI1MTM0NTIiLCAic2NvcmUiOiAwLjk2NzA1ODI3NzkyOTc4NH0="
   },
   "job_keys": [
    "applicationWindow",
@@ -147,7 +147,7 @@
  },
  "sample_job": {
   "applicationWindow": "{'status': 'accepting'}",
-  "applyUrl": "https://job-boards.greenhouse.io/cultureamp/jobs/8512917",
+  "applyUrl": "https://job-boards.greenhouse.io/cultureamp/jobs/8512918",
   "companyDomain": "cultureamp.com",
   "companyLogos": "{'manual': {'height': 160, 'src': 'https://dzh2zima160vx.cloudfront.net/logo/327bc3784e87456009ec852f749418b1_320_160?Expires=1861920000&Signature=sWrhzz0ezbGbjk3But6I18ml7DSgpYNE7E9eKMwEVo-Csss6vVt8a",
   "companyId": "Culture Amp",
@@ -173,26 +173,31 @@
    }
   ],
   "locations": [
-   "Chicago, IL"
+   "Austin, TX"
   ],
   "normalizedLocations": [
    {
-    "id": "Chicago, Illinois",
-    "label": "Chicago, Illinois",
-    "value": "Chicago, Illinois"
+    "id": "Austin, Texas",
+    "label": "Austin, Texas",
+    "value": "Austin, Texas"
    }
   ],
   "salary": "{'period': {'label': 'Year', 'value': 'year'}, 'minValue': 140000, 'maxValue': 175000, 'currency': {'label': 'USD', 'value': 'USD'}, 'isOriginal': True}",
   "skills": [
    {
-    "id": "resume:Voter Targeting",
-    "label": "Voter Targeting/Outreach",
-    "value": "resume:Voter Targeting"
-   },
-   {
     "id": "resume:Pipeline Generation",
     "label": "Pipeline Generation",
     "value": "resume:Pipeline Generation"
+   },
+   {
+    "id": "resume:Artificial Intelligence",
+    "label": "Artificial Intelligence",
+    "value": "resume:Artificial Intelligence"
+   },
+   {
+    "id": "resume:ROI",
+    "label": "ROI",
+    "value": "resume:ROI"
    },
    {
     "id": "resume:New Business",
@@ -203,55 +208,50 @@
     "id": "resume:Stakeholder Engagement",
     "label": "Stakeholder Engagement",
     "value": "resume:Stakeholder Engagement"
-   },
-   {
-    "id": "resume:Human Resources",
-    "label": "Human Resources",
-    "value": "resume:Human Resources"
    }
   ],
   "requiredSkills": [
    {
-    "id": "resume:Voter Targeting",
-    "label": "Voter Targeting/Outreach",
-    "value": "resume:Voter Targeting"
-   },
-   {
     "id": "resume:Pipeline Generation",
     "label": "Pipeline Generation",
     "value": "resume:Pipeline Generation"
    },
    {
-    "id": "resume:New Business",
-    "label": "New Business",
-    "value": "resume:New Business"
+    "id": "resume:Artificial Intelligence",
+    "label": "Artificial Intelligence",
+    "value": "resume:Artificial Intelligence"
+   },
+   {
+    "id": "resume:ROI",
+    "label": "ROI",
+    "value": "resume:ROI"
    }
   ],
   "preferredSkills": [
+   {
+    "id": "resume:New Business",
+    "label": "New Business",
+    "value": "resume:New Business"
+   },
    {
     "id": "resume:Stakeholder Engagement",
     "label": "Stakeholder Engagement",
     "value": "resume:Stakeholder Engagement"
    },
    {
-    "id": "resume:Human Resources",
-    "label": "Human Resources",
-    "value": "resume:Human Resources"
+    "id": "resume:Exceeding Quotas",
+    "label": "Exceeding Quotas",
+    "value": "resume:Exceeding Quotas"
    },
    {
-    "id": "resume:Marketing",
-    "label": "Marketing",
-    "value": "resume:Marketing"
+    "id": "resume:Account Management",
+    "label": "Account Management",
+    "value": "resume:Account Management"
    },
    {
-    "id": "resume:Marketing Strategy",
-    "label": "Marketing Strategy",
-    "value": "resume:Marketing Strategy"
-   },
-   {
-    "id": "resume:Salesforce",
-    "label": "Salesforce",
-    "value": "resume:Salesforce"
+    "id": "resume:SaaS",
+    "label": "Software as a Service",
+    "value": "resume:SaaS"
    }
   ],
   "manager": false,
@@ -270,24 +270,19 @@
   "minYearsExp": 5,
   "regions": [
    {
-    "id": "Rust Belt",
-    "label": "Great Lakes Region",
-    "value": "Rust Belt"
-   },
-   {
-    "id": "Central US",
-    "label": "Central US",
-    "value": "Central US"
-   },
-   {
     "id": "North America",
     "label": "North America",
     "value": "North America"
    },
    {
-    "id": "Midwest",
-    "label": "Midwest",
-    "value": "Midwest"
+    "id": "West South",
+    "label": "Southwestern US",
+    "value": "West South"
+   },
+   {
+    "id": "Central US",
+    "label": "Central US",
+    "value": "Central US"
    }
   ],
   "stages": [
@@ -310,13 +305,13 @@
     "value": "HR and Recruiting"
    }
   ],
-  "timeStamp": "2026-12-24T10:56:22Z",
+  "timeStamp": "2026-12-24T10:56:24Z",
   "title": "Senior Account Manager",
-  "url": "https://job-boards.greenhouse.io/cultureamp/jobs/8512917",
-  "jobId": "8512917",
+  "url": "https://job-boards.greenhouse.io/cultureamp/jobs/8512918",
+  "jobId": "8512918",
   "remote": false,
   "hybrid": false,
-  "scores": "{'score': 1001.087169141598, 'matchScore': 0, 'ageScore': 0.8871691415979939, 'richnessScore': 2}",
+  "scores": "{'score': 1001.0830424376917, 'matchScore': 0, 'ageScore': 0.8830424376917438, 'richnessScore': 2}",
   "atsJobs": [],
   "matchingTalent": "{'count': 0, 'matches': []}",
   "jobSeniorities": [
