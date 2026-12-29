@@ -1,6 +1,6 @@
 {
  "board": "bessemer",
- "run": "2026-12-29T13:44:43Z",
+ "run": "2026-12-29T21:22:47Z",
  "homepage": {
   "status": 200,
   "bytes": 21542
@@ -50,7 +50,7 @@
  ],
  "cookies": {
   "session": "eyJmbGFzaC\u2026",
-  "session.sig": "jFzHR9zaFc\u2026",
+  "session.sig": "XeQ0FZZZts\u2026",
   "AWSALBAPP-0": "AAAAAAAAAA\u2026",
   "AWSALBAPP-1": "_remove_",
   "AWSALBAPP-2": "_remove_",
@@ -135,7 +135,7 @@
   ],
   "meta": {
    "size": 100,
-   "sequence": "eyJfaWQiOiAiYmNjMGYyNDA5MDU3MTJkMjIyN2ZjYjAxOTU3OGU5YTIiLCAic2NvcmUiOiAwLjk3Njk4NjI5ODA0MDEyMzR9"
+   "sequence": "eyJfaWQiOiAiODMwYTUwYTkwMGNhNTAxN2RkNTZiMzE1MTI5ZWVhY2MiLCAic2NvcmUiOiAwLjk3NTMxNzI3NDcyMTA2NDh9"
   },
   "job_keys": [
    "applicationWindow",
@@ -152,38 +152,33 @@
    "consultant",
    "contractor",
    "departments",
-   "fundingLV",
    "hybrid",
    "isFeatured",
    "jobFunctions",
    "jobId",
-   "jobSeniorities"
+   "jobSeniorities",
+   "jobSeniorityIds"
   ],
   "job_count": 100
  },
  "sample_job": {
   "applicationWindow": "{'status': 'accepting'}",
-  "applyUrl": "https://www.alloy.com/about/jobs/detail?gh_jid=9001221002&gh_jid=9001221002",
-  "companyDomain": "alloy.com",
-  "companyLogos": "{'manual': {'height': 160, 'src': 'https://dzh2zima160vx.cloudfront.net/logo/a89ec683cc1c4dacb91d6f8767a67cf8_240_160?Expires=1861920000&Signature=eT-zJzMcWmCAf-PURgX47uJES1UdLm7utEDNah9qj6lBYtP0~paSi",
-  "companyId": "Alloy",
-  "companySlug": "alloy",
-  "companyName": "Alloy",
-  "companyStaffCount": 425,
+  "applyUrl": "https://jobs.ashbyhq.com/Perplexity/941866a9-b1aa-4b2d-ba21-91b8e07c68d4?utm_source=jobs.bvp.com",
+  "companyDomain": "perplexity.ai",
+  "companyLogos": "{'manual': {'height': 160, 'src': 'https://dzh2zima160vx.cloudfront.net/logo/7cd4feed5ff0c83be5f3b0af36ea5d6f_320_160?Expires=1861920000&Signature=OuLnXxGzN~EhgOnhIgQpK1POW8qE1L0Q89kbA~OADjv1hts-FQwsa",
+  "companyId": "Perplexity AI",
+  "companySlug": "perplexity-ai",
+  "companyName": "Perplexity AI",
+  "companyStaffCount": 1453,
   "considerHosted": false,
   "departments": [
-   "Technical Solutions"
+   "AI Research & Systems"
   ],
   "jobTypes": [
    {
-    "id": "solutions-architect",
-    "label": "Solutions Architect",
-    "value": "solutions-architect"
-   },
-   {
-    "id": "sales-engineer",
-    "label": "Sales Engineer",
-    "value": "sales-engineer"
+    "id": "software-engineer",
+    "label": "Software Engineer",
+    "value": "software-engineer"
    }
   ],
   "jobFunctions": [
@@ -194,85 +189,70 @@
    }
   ],
   "locations": [
-   "Remote, United States"
+   "San Francisco, California, United States"
   ],
   "normalizedLocations": [
    {
-    "id": "United States",
-    "label": "United States",
-    "value": "United States"
+    "id": "San Francisco, California",
+    "label": "San Francisco, California",
+    "value": "San Francisco, California"
    }
   ],
-  "salary": "{'period': {'label': 'Year', 'value': 'year'}, 'minValue': 170000, 'maxValue': 185000, 'currency': {'label': 'USD', 'value': 'USD'}, 'isOriginal': True}",
+  "salary": "{'period': {'label': 'Year', 'value': 'year'}, 'minValue': 250000, 'maxValue': 405000, 'currency': {'label': 'USD', 'value': 'USD'}, 'isOriginal': True}",
   "skills": [
    {
-    "id": "resume:Scripting",
-    "label": "Scripting",
-    "value": "resume:Scripting"
+    "id": "resume:Python",
+    "label": "Python",
+    "value": "resume:Python"
    },
    {
-    "id": "resume:Pre-sales",
-    "label": "Pre-sales",
-    "value": "resume:Pre-sales"
+    "id": "resume:Rust",
+    "label": "Rust",
+    "value": "resume:Rust"
    },
    {
-    "id": "resume:Financial technology",
-    "label": "Financial technology",
-    "value": "resume:Financial technology"
+    "id": "resume:TypeScript",
+    "label": "TypeScript",
+    "value": "resume:TypeScript"
    },
    {
-    "id": "resume:POC",
-    "label": "POC",
-    "value": "resume:POC"
+    "id": "resume:Artificial Intelligence",
+    "label": "Artificial Intelligence",
+    "value": "resume:Artificial Intelligence"
    },
    {
-    "id": "resume:OOP",
-    "label": "OOP",
-    "value": "resume:OOP"
+    "id": "resume:User Experience",
+    "label": "User Experience",
+    "value": "resume:User Experience"
    }
   ],
   "requiredSkills": [
    {
-    "id": "resume:Scripting",
-    "label": "Scripting",
-    "value": "resume:Scripting"
+    "id": "resume:Python",
+    "label": "Python",
+    "value": "resume:Python"
    },
    {
-    "id": "resume:Pre-sales",
-    "label": "Pre-sales",
-    "value": "resume:Pre-sales"
+    "id": "resume:Rust",
+    "label": "Rust",
+    "value": "resume:Rust"
    },
    {
-    "id": "resume:Financial technology",
-    "label": "Financial technology",
-    "value": "resume:Financial technology"
+    "id": "resume:TypeScript",
+    "label": "TypeScript",
+    "value": "resume:TypeScript"
    }
   ],
   "preferredSkills": [
    {
-    "id": "resume:POC",
-    "label": "POC",
-    "value": "resume:POC"
+    "id": "resume:Artificial Intelligence",
+    "label": "Artificial Intelligence",
+    "value": "resume:Artificial Intelligence"
    },
    {
-    "id": "resume:OOP",
-    "label": "OOP",
-    "value": "resume:OOP"
-   },
-   {
-    "id": "resume:Technical Presales",
-    "label": "Technical Presales",
-    "value": "resume:Technical Presales"
-   },
-   {
-    "id": "resume:Compliance",
-    "label": "Compliance",
-    "value": "resume:Compliance"
-   },
-   {
-    "id": "resume:Sales Engineering",
-    "label": "Sales Engineering",
-    "value": "resume:Sales Engineering"
+    "id": "resume:User Experience",
+    "label": "User Experience",
+    "value": "resume:User Experience"
    }
   ],
   "manager": false,
@@ -280,50 +260,56 @@
   "contractor": false,
   "considerLevels": [
    [
+    1,
+    2
+   ],
+   [
     3,
     4
+   ],
+   [
+    5,
+    6
    ]
   ],
-  "minYearsExp": 4,
   "regions": [
    {
     "id": "North America",
     "label": "North America",
     "value": "North America"
+   },
+   {
+    "id": "Pacific States",
+    "label": "Pacific States",
+    "value": "Pacific States"
+   },
+   {
+    "id": "West Coast",
+    "label": "West Coast",
+    "value": "West Coast"
    }
   ],
   "stages": [
    {
-    "id": "100-1000 employees",
-    "label": "100-1000 employees",
-    "value": "100-1000 employees"
-   },
-   {
-    "id": "Growth",
-    "label": "Growth",
-    "value": "Growth"
+    "id": "1000+ employees",
+    "label": "1000+ employees",
+    "value": "1000+ employees"
    }
   ],
-  "fundingLV": "{'id': 'Growth', 'label': 'Growth', 'value': 'Growth'}",
   "markets": [
    {
-    "id": "Financial Services",
-    "label": "Financial Services",
-    "value": "Financial Services"
-   },
-   {
-    "id": "Fintech",
-    "label": "FinTech",
-    "value": "Fintech"
+    "id": "AI",
+    "label": "AI",
+    "value": "AI"
    }
   ],
-  "timeStamp": "2026-12-28T18:54:11Z",
-  "title": "Senior Solutions Engineer, Strategic Accounts",
-  "url": "https://www.alloy.com/about/jobs/detail?gh_jid=9001221002&gh_jid=9001221002",
-  "jobId": "9001221002",
-  "remote": true,
+  "timeStamp": "2026-12-29T00:00:00Z",
+  "title": "Member of Technical Staff (AI Software Engineer, Agent Engine)",
+  "url": "https://jobs.ashbyhq.com/Perplexity/941866a9-b1aa-4b2d-ba21-91b8e07c68d4",
+  "jobId": "941866a9-b1aa-4b2d-ba21-91b8e07c68d4",
+  "remote": false,
   "hybrid": false,
-  "scores": "{'score': 1001.1764725569896, 'matchScore': 0, 'ageScore': 0.9764725569895834, 'richnessScore': 2}",
+  "scores": "{'score': 1001.1759462775088, 'matchScore': 0, 'ageScore': 0.9759462775088734, 'richnessScore': 2}",
   "atsJobs": [],
   "matchingTalent": "{'count': 0, 'matches': []}",
   "jobSeniorities": [
@@ -331,10 +317,16 @@
     "id": "senior",
     "label": "Senior",
     "value": "senior"
+   },
+   {
+    "id": "mid",
+    "label": "Mid",
+    "value": "mid"
    }
   ],
   "jobSeniorityIds": [
-   "senior"
+   "senior",
+   "mid"
   ],
   "isFeatured": false
  },
