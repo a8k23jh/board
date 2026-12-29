@@ -1,6 +1,6 @@
 {
  "board": "firstround",
- "run": "2026-12-28T22:45:40Z",
+ "run": "2026-12-29T04:43:49Z",
  "homepage": {
   "status": 200,
   "bytes": 17419
@@ -42,7 +42,7 @@
  ],
  "cookies": {
   "session": "eyJmbGFzaC\u2026",
-  "session.sig": "qFTAToI4PW\u2026",
+  "session.sig": "X9H8t5gClO\u2026",
   "AWSALBAPP-0": "AAAAAAAAAA\u2026",
   "AWSALBAPP-1": "_remove_",
   "AWSALBAPP-2": "_remove_",
@@ -127,7 +127,7 @@
   ],
   "meta": {
    "size": 100,
-   "sequence": "eyJfaWQiOiAiYWZhMDMyOGExNTJmNGJiZjAzYjcwODlhMGRlNWIxMGIiLCAic2NvcmUiOiAwLjg0MzExMjI2MzUwODEwMTl9"
+   "sequence": "eyJfaWQiOiAiNzA5MzYzZmNiNDhlMGMzMGZlMGZmZWU4NWY2ZDllNWYiLCAic2NvcmUiOiAwLjg0NTk2NzEyNzA0NTUyNDd9"
   },
   "job_keys": [
    "applicationWindow",
@@ -155,121 +155,137 @@
  },
  "sample_job": {
   "applicationWindow": "{'status': 'accepting'}",
-  "applyUrl": "https://job-boards.greenhouse.io/studsinc/jobs/6306834004",
-  "companyDomain": "studs.com",
-  "companyLogos": "{'manual': {'height': 160, 'src': 'https://dzh2zima160vx.cloudfront.net/logo/928cc14370271b5bf1ed1e2cd0f89b69_192_160?Expires=1861920000&Signature=aUPXDUpPVxKoYqNFh7KhHxjFQHByuvTL2tiKY7~kxJ-4SGSbLu7S-",
-  "companyId": "Studs",
-  "companySlug": "studs",
-  "companyName": "Studs",
-  "companyStaffCount": 205,
+  "applyUrl": "https://job-boards.greenhouse.io/togetherai/jobs/5335449007",
+  "companyDomain": "together.ai",
+  "companyLogos": "{'manual': {'height': 160, 'src': 'https://dzh2zima160vx.cloudfront.net/logo/ab310562763eeec1a870bd57b0a9704b_256_160?Expires=1861920000&Signature=DqaWvH3vUeF1a7rLhZrorwzEHn6S-ol3vJVqmfO9AkN~8UuCFWnkz",
+  "companyId": "Together AI",
+  "companySlug": "together-ai",
+  "companyName": "Together AI",
+  "companyStaffCount": 445,
   "considerHosted": false,
   "departments": [
-   "Sales (SAL)"
+   "Engineering"
   ],
   "jobTypes": [
    {
-    "id": "people-manager",
-    "label": "People Manager",
-    "value": "people-manager"
-   },
-   {
-    "id": "supervisor",
-    "label": "Supervisor",
-    "value": "supervisor"
-   },
-   {
-    "id": "freelance",
-    "label": "Contractor",
-    "value": "freelance"
+    "id": "engineering-manager",
+    "label": "Engineering Manager",
+    "value": "engineering-manager"
    }
   ],
-  "jobFunctions": [],
+  "jobFunctions": [
+   {
+    "id": "Engineering",
+    "label": "Engineering",
+    "value": "Engineering"
+   }
+  ],
   "locations": [
-   "20 Hudson Yards Suite RU215C  New York, New York 10001"
+   "San Francisco Bay Area"
   ],
   "normalizedLocations": [
    {
-    "id": "New York, New York",
-    "label": "New York, New York",
-    "value": "New York, New York"
+    "id": "San Francisco Bay Area",
+    "label": "San Francisco Bay Area",
+    "value": "San Francisco Bay Area"
    }
   ],
-  "salary": "{'period': {'label': 'Hour', 'value': 'hour'}, 'minValue': 21.75, 'maxValue': 21.75, 'currency': {'label': 'USD', 'value': 'USD'}, 'isOriginal': True}",
+  "salary": "{'period': {'label': 'Year', 'value': 'year'}, 'minValue': 250000, 'maxValue': 320000, 'currency': {'label': 'USD', 'value': 'USD'}, 'isOriginal': True}",
   "skills": [
    {
-    "id": "resume:Modeling",
-    "label": "Modeling",
-    "value": "resume:Modeling"
+    "id": "resume:Microservices Architecture",
+    "label": "Microservices Architecture",
+    "value": "resume:Microservices Architecture"
    },
    {
-    "id": "resume:Attention to Detail",
-    "label": "Attention to Detail",
-    "value": "resume:Attention to Detail"
+    "id": "resume:Docker",
+    "label": "Docker",
+    "value": "resume:Docker"
    },
    {
-    "id": "resume:Sales Support",
-    "label": "Sales Support",
-    "value": "resume:Sales Support"
+    "id": "resume:Cloud Native",
+    "label": "Cloud Native",
+    "value": "resume:Cloud Native"
    },
    {
-    "id": "resume:Service",
-    "label": "Service",
-    "value": "resume:Service"
+    "id": "resume:Ansible",
+    "label": "Ansible",
+    "value": "resume:Ansible"
    },
    {
-    "id": "resume:Customer Satisfaction",
-    "label": "Customer Satisfaction",
-    "value": "resume:Customer Satisfaction"
+    "id": "resume:Orchestration",
+    "label": "Orchestration",
+    "value": "resume:Orchestration"
    }
   ],
   "requiredSkills": [
    {
-    "id": "resume:Modeling",
-    "label": "Modeling",
-    "value": "resume:Modeling"
+    "id": "resume:Microservices Architecture",
+    "label": "Microservices Architecture",
+    "value": "resume:Microservices Architecture"
    },
    {
-    "id": "resume:Attention to Detail",
-    "label": "Attention to Detail",
-    "value": "resume:Attention to Detail"
+    "id": "resume:Docker",
+    "label": "Docker",
+    "value": "resume:Docker"
    },
    {
-    "id": "resume:Sales Support",
-    "label": "Sales Support",
-    "value": "resume:Sales Support"
+    "id": "resume:Cloud Native",
+    "label": "Cloud Native",
+    "value": "resume:Cloud Native"
    }
   ],
   "preferredSkills": [
    {
-    "id": "resume:Service",
-    "label": "Service",
-    "value": "resume:Service"
+    "id": "resume:Ansible",
+    "label": "Ansible",
+    "value": "resume:Ansible"
    },
    {
-    "id": "resume:Customer Satisfaction",
-    "label": "Customer Satisfaction",
-    "value": "resume:Customer Satisfaction"
+    "id": "resume:Orchestration",
+    "label": "Orchestration",
+    "value": "resume:Orchestration"
+   },
+   {
+    "id": "resume:Data Infrastructure",
+    "label": "Data Infrastructure",
+    "value": "resume:Data Infrastructure"
+   },
+   {
+    "id": "resume:Kubernetes",
+    "label": "Kubernetes",
+    "value": "resume:Kubernetes"
+   },
+   {
+    "id": "resume:Observability",
+    "label": "Observability",
+    "value": "resume:Observability"
    }
   ],
   "manager": true,
   "consultant": false,
-  "contractor": true,
-  "considerLevels": [],
+  "contractor": false,
+  "considerLevels": [
+   [
+    5,
+    6
+   ],
+   [
+    7,
+    8
+   ]
+  ],
+  "minYearsExp": 8,
   "regions": [
    {
-    "id": "East Coast",
-    "label": "East Coast",
-    "value": "East Coast"
+    "id": "Pacific States",
+    "label": "Pacific States",
+    "value": "Pacific States"
    },
    {
-    "id": "Mid Atlantic",
-    "label": "Mid Atlantic",
-    "value": "Mid Atlantic"
-   },
-   {
-    "id": "Northeast",
-    "label": "Northeast",
-    "value": "Northeast"
+    "id": "West Coast",
+    "label": "West Coast",
+    "value": "West Coast"
    },
    {
     "id": "North America",
@@ -292,29 +308,29 @@
   "fundingLV": "{'id': 'Growth', 'label': 'Growth', 'value': 'Growth'}",
   "markets": [
    {
-    "id": "Retail",
-    "label": "Retail",
-    "value": "Retail"
+    "id": "AI/ML",
+    "label": "AI/ML",
+    "value": "AI/ML"
    }
   ],
-  "timeStamp": "2026-12-28T09:43:18Z",
-  "title": "Store Supervisor (Part-Time)",
-  "url": "https://job-boards.greenhouse.io/studsinc/jobs/6306834004",
-  "jobId": "6306834004",
+  "timeStamp": "2026-12-28T14:33:19Z",
+  "title": "Engineering Manager, Observability",
+  "url": "https://job-boards.greenhouse.io/togetherai/jobs/5335449007",
+  "jobId": "5335449007",
   "remote": false,
   "hybrid": false,
-  "scores": "{'score': 1001.1850701780887, 'matchScore': 0, 'ageScore': 0.9850701780887345, 'richnessScore': 2}",
+  "scores": "{'score': 1001.1872016711744, 'matchScore': 0, 'ageScore': 0.9872016711743827, 'richnessScore': 2}",
   "atsJobs": [],
   "matchingTalent": "{'count': 0, 'matches': []}",
   "jobSeniorities": [
    {
-    "id": "mid",
-    "label": "Mid",
-    "value": "mid"
+    "id": "manager",
+    "label": "Manager/Senior Manager",
+    "value": "manager"
    }
   ],
   "jobSeniorityIds": [
-   "mid"
+   "manager"
   ],
   "isFeatured": false
  },

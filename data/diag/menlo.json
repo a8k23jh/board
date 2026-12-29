@@ -1,18 +1,24 @@
 {
  "board": "menlo",
- "run": "2026-12-28T22:45:40Z",
+ "run": "2026-12-29T04:43:49Z",
  "attempts": [
   {
    "url": "https://jobs.menlovc.com/jobs?q=chief+of+staff",
    "status": 200,
-   "bytes": 119338,
+   "bytes": 119339,
    "jobs_parsed": 1
   },
   {
    "url": "https://jobs.menlovc.com/jobs?q=business+operations",
    "status": 200,
-   "bytes": 108653,
-   "jobs_parsed": 0
+   "bytes": 325956,
+   "jobs_parsed": 20
+  },
+  {
+   "url": "https://jobs.menlovc.com/jobs?q=business+operations&page=2",
+   "status": 200,
+   "bytes": 325967,
+   "jobs_parsed": 20
   },
   {
    "url": "https://jobs.menlovc.com/jobs?q=strategy",
@@ -41,25 +47,25 @@
   {
    "url": "https://jobs.menlovc.com/jobs?q=founder",
    "status": 200,
-   "bytes": 332891,
+   "bytes": 332892,
    "jobs_parsed": 20
   },
   {
    "url": "https://jobs.menlovc.com/jobs?q=founder&page=2",
    "status": 200,
-   "bytes": 332902,
+   "bytes": 332903,
    "jobs_parsed": 20
   },
   {
    "url": "https://jobs.menlovc.com/jobs?q=corporate+development",
    "status": 200,
-   "bytes": 328146,
+   "bytes": 328147,
    "jobs_parsed": 20
   },
   {
    "url": "https://jobs.menlovc.com/jobs?q=corporate+development&page=2",
    "status": 200,
-   "bytes": 328157,
+   "bytes": 328158,
    "jobs_parsed": 20
   },
   {
@@ -100,7 +106,7 @@
   }
  ],
  "parse_health": {
-  "jobs": 130,
-  "without_location": 27
+  "jobs": 145,
+  "without_location": 30
  }
 }
