@@ -1,6 +1,6 @@
 {
  "board": "thrive",
- "run": "2026-12-30T02:01:28Z",
+ "run": "2026-12-30T09:36:32Z",
  "attempts": [
   {
    "url": "https://jobs.thrivecap.com/jobs?q=chief+of+staff",
@@ -11,8 +11,14 @@
   {
    "url": "https://jobs.thrivecap.com/jobs?q=business+operations",
    "status": 200,
-   "bytes": 75056,
-   "jobs_parsed": 0
+   "bytes": 259019,
+   "jobs_parsed": 20
+  },
+  {
+   "url": "https://jobs.thrivecap.com/jobs?q=business+operations&page=2",
+   "status": 200,
+   "bytes": 259030,
+   "jobs_parsed": 20
   },
   {
    "url": "https://jobs.thrivecap.com/jobs?q=strategy",
@@ -89,18 +95,18 @@
   {
    "url": "https://jobs.thrivecap.com/jobs?q=special+projects",
    "status": 200,
-   "bytes": 256342,
+   "bytes": 256407,
    "jobs_parsed": 20
   },
   {
    "url": "https://jobs.thrivecap.com/jobs?q=special+projects&page=2",
    "status": 200,
-   "bytes": 256353,
+   "bytes": 256418,
    "jobs_parsed": 20
   }
  ],
  "parse_health": {
-  "jobs": 137,
-  "without_location": 18
+  "jobs": 153,
+  "without_location": 21
  }
 }

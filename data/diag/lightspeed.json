@@ -1,6 +1,6 @@
 {
  "board": "lightspeed",
- "run": "2026-12-30T02:01:28Z",
+ "run": "2026-12-30T09:36:32Z",
  "homepage": {
   "status": 200,
   "bytes": 21358
@@ -42,7 +42,7 @@
  ],
  "cookies": {
   "session": "eyJmbGFzaC\u2026",
-  "session.sig": "T3AumRzGvQ\u2026",
+  "session.sig": "EniGyNdM3U\u2026",
   "AWSALBAPP-0": "AAAAAAAAAA\u2026",
   "AWSALBAPP-1": "_remove_",
   "AWSALBAPP-2": "_remove_",
@@ -127,7 +127,7 @@
   ],
   "meta": {
    "size": 100,
-   "sequence": "eyJfaWQiOiAiNmRjZDRlNzgxNzUyMTFhNWQwNDNkNjEyZjgxNzg5MGIiLCAic2NvcmUiOiAxLjE0MTExNjAwNzExNDE5NzV9"
+   "sequence": "eyJfaWQiOiAiZDE5NDc4MzIyNzExMjYxODU4Nzg5MTg4MmUzOGQwYzkiLCAic2NvcmUiOiAxLjEzNDk3NjkwMjM3NTM4NTd9"
   },
   "job_keys": [
    "applicationWindow",
@@ -144,144 +144,120 @@
    "consultant",
    "contractor",
    "departments",
-   "fundingLV",
    "hybrid",
    "isFeatured",
    "jobFunctions",
    "jobId",
-   "jobSeniorities"
+   "jobSeniorities",
+   "jobSeniorityIds"
   ],
   "job_count": 100
  },
  "sample_job": {
   "applicationWindow": "{'status': 'accepting'}",
-  "applyUrl": "https://jobs.lever.co/orcabiosystems/5b333381-3628-4fac-9723-1d6f324bfc24?lever-source%5B%5D=jobs.lsvp.com",
-  "companyDomain": "orcabio.com",
-  "companyLogos": "{'manual': {'height': 160, 'src': 'https://dzh2zima160vx.cloudfront.net/logo/57f096748d0755a61625cce65323397d_304_160?Expires=1861920000&Signature=VK3GmGTzObzyLIYDtNSLvipDrisWDOUjEteC6K0~t5Y1y80Djz9g2",
-  "companyId": "Orca Bio",
-  "companySlug": "orca-bio",
-  "companyName": "Orca Bio",
-  "companyStaffCount": 288,
+  "applyUrl": "https://www.linkedin.com/jobs/view/head-of-clinical-services-at-science-4507306979",
+  "companyDomain": "science.xyz",
+  "companyLogos": "{'manual': {'height': 160, 'src': 'https://dzh2zima160vx.cloudfront.net/logo/2617d725b95ea3f155cd834ae5647c23_256_160?Expires=1861920000&Signature=raThcN~qQQGso7SbKxRkzW8bwiyA9WRh0yKqP4~q2bflkoM5qE4SU",
+  "companyId": "Science.xyz",
+  "companySlug": "science.xyz",
+  "companyName": "Science Corporation",
+  "companyStaffCount": 339,
   "considerHosted": false,
-  "departments": [
-   "Quality"
-  ],
+  "departments": [],
   "jobTypes": [
    {
-    "id": "biotech-scientist",
-    "label": "Scientist",
-    "value": "biotech-scientist"
-   },
-   {
-    "id": "quality-control",
-    "label": "Quality Control",
-    "value": "quality-control"
+    "id": "people-manager",
+    "label": "People Manager",
+    "value": "people-manager"
    }
   ],
-  "jobFunctions": [
-   {
-    "id": "Science",
-    "label": "Science",
-    "value": "Science"
-   }
-  ],
+  "jobFunctions": [],
   "locations": [
-   "Princeton, NJ"
+   "Alameda, CA, US"
   ],
   "normalizedLocations": [
    {
-    "id": "New Jersey",
-    "label": "New Jersey",
-    "value": "New Jersey"
+    "id": "California",
+    "label": "California",
+    "value": "California"
    }
   ],
-  "salary": "{'period': {'label': 'Year', 'value': 'year'}, 'minValue': 70000, 'maxValue': 95000, 'currency': {'label': 'USD', 'value': 'USD'}, 'isOriginal': True}",
+  "salary": "{'period': {'label': 'Year', 'value': 'year'}, 'minValue': 175000, 'maxValue': 250000, 'currency': {'label': 'USD', 'value': 'USD'}, 'isOriginal': True}",
   "skills": [
    {
-    "id": "resume:Biochemistry",
-    "label": "Biochemistry",
-    "value": "resume:Biochemistry"
+    "id": "resume:Treatment",
+    "label": "Treatment",
+    "value": "resume:Treatment"
    },
    {
-    "id": "resume:Data Integrity",
-    "label": "Data Integrity",
-    "value": "resume:Data Integrity"
+    "id": "resume:Data Management",
+    "label": "Data Engineering",
+    "value": "resume:Data Management"
    },
    {
-    "id": "resume:Pre-IPO",
-    "label": "Pre-IPO",
-    "value": "resume:Pre-IPO"
+    "id": "resume:ISO 13485",
+    "label": "ISO 13485",
+    "value": "resume:ISO 13485"
    },
    {
-    "id": "resume:Equity",
-    "label": "Equity",
-    "value": "resume:Equity"
+    "id": "resume:Research",
+    "label": "Research",
+    "value": "resume:Research"
    },
    {
-    "id": "resume:Quality Control",
-    "label": "Quality Control",
-    "value": "resume:Quality Control"
+    "id": "resume:Strategic Partnerships",
+    "label": "Strategic Partnerships",
+    "value": "resume:Strategic Partnerships"
    }
   ],
   "requiredSkills": [
    {
-    "id": "resume:Biochemistry",
-    "label": "Biochemistry",
-    "value": "resume:Biochemistry"
+    "id": "resume:Treatment",
+    "label": "Treatment",
+    "value": "resume:Treatment"
    },
    {
-    "id": "resume:Data Integrity",
-    "label": "Data Integrity",
-    "value": "resume:Data Integrity"
+    "id": "resume:Data Management",
+    "label": "Data Engineering",
+    "value": "resume:Data Management"
    },
    {
-    "id": "resume:Pre-IPO",
-    "label": "Pre-IPO",
-    "value": "resume:Pre-IPO"
+    "id": "resume:ISO 13485",
+    "label": "ISO 13485",
+    "value": "resume:ISO 13485"
    }
   ],
   "preferredSkills": [
    {
+    "id": "resume:Research",
+    "label": "Research",
+    "value": "resume:Research"
+   },
+   {
+    "id": "resume:Strategic Partnerships",
+    "label": "Strategic Partnerships",
+    "value": "resume:Strategic Partnerships"
+   },
+   {
+    "id": "resume:Infrastructure",
+    "label": "Infrastructure",
+    "value": "resume:Infrastructure"
+   },
+   {
+    "id": "resume:Regulatory Requirements",
+    "label": "Regulatory Requirements",
+    "value": "resume:Regulatory Requirements"
+   },
+   {
     "id": "resume:Equity",
     "label": "Equity",
     "value": "resume:Equity"
-   },
-   {
-    "id": "resume:Quality Control",
-    "label": "Quality Control",
-    "value": "resume:Quality Control"
-   },
-   {
-    "id": "resume:Biotechnology",
-    "label": "Biotechnology",
-    "value": "resume:Biotechnology"
-   },
-   {
-    "id": "resume:Quality Assurance",
-    "label": "Quality Assurance",
-    "value": "resume:Quality Assurance"
-   },
-   {
-    "id": "resume:Cell Therapy",
-    "label": "Cell Therapy",
-    "value": "resume:Cell Therapy"
    }
   ],
-  "manager": false,
+  "manager": true,
   "consultant": false,
   "contractor": false,
-  "considerLevels": [
-   [
-    1,
-    2
-   ],
-   [
-    3,
-    4
-   ]
-  ],
-  "minYearsExp": 2,
-  "maxYearsExp": 4,
+  "considerLevels": [],
   "regions": [
    {
     "id": "North America",
@@ -289,19 +265,14 @@
     "value": "North America"
    },
    {
-    "id": "Northeast",
-    "label": "Northeast",
-    "value": "Northeast"
+    "id": "Pacific States",
+    "label": "Pacific States",
+    "value": "Pacific States"
    },
    {
-    "id": "East Coast",
-    "label": "East Coast",
-    "value": "East Coast"
-   },
-   {
-    "id": "Mid Atlantic",
-    "label": "Mid Atlantic",
-    "value": "Mid Atlantic"
+    "id": "West Coast",
+    "label": "West Coast",
+    "value": "West Coast"
    }
   ],
   "stages": [
@@ -309,44 +280,33 @@
     "id": "100-1000 employees",
     "label": "100-1000 employees",
     "value": "100-1000 employees"
-   },
-   {
-    "id": "Growth",
-    "label": "Growth",
-    "value": "Growth"
    }
   ],
-  "fundingLV": "{'id': 'Growth', 'label': 'Growth', 'value': 'Growth'}",
   "markets": [
    {
     "id": "Biotech/Pharma",
     "label": "Biotech/Pharma",
     "value": "Biotech/Pharma"
-   },
-   {
-    "id": "Pharmaceuticals",
-    "label": "Pharmaceuticals",
-    "value": "Pharmaceuticals"
    }
   ],
-  "timeStamp": "2026-12-29T21:32:05Z",
-  "title": "Scientist, Quality Control (3rd Shift)",
-  "url": "https://jobs.lever.co/orcabiosystems/5b333381-3628-4fac-9723-1d6f324bfc24",
-  "jobId": "5b333381-3628-4fac-9723-1d6f324bfc24",
+  "timeStamp": "2026-12-29T23:30:33Z",
+  "title": "Head of Clinical Services",
+  "url": "https://www.linkedin.com/jobs/view/head-of-clinical-services-at-science-4507306979",
+  "jobId": "4507306979",
   "remote": false,
   "hybrid": false,
-  "scores": "{'score': 1001.1967112681871, 'matchScore': 0, 'ageScore': 0.9967112681871142, 'richnessScore': 2}",
+  "scores": "{'score': 1001.1920487916288, 'matchScore': 0, 'ageScore': 0.9920487916288581, 'richnessScore': 2}",
   "atsJobs": [],
   "matchingTalent": "{'count': 0, 'matches': []}",
   "jobSeniorities": [
    {
-    "id": "mid",
-    "label": "Mid",
-    "value": "mid"
+    "id": "director",
+    "label": "Director/Senior Director",
+    "value": "director"
    }
   ],
   "jobSeniorityIds": [
-   "mid"
+   "director"
   ],
   "isFeatured": false
  },

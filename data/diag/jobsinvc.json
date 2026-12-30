@@ -1,6 +1,6 @@
 {
  "board": "jobsinvc",
- "run": "2026-12-30T02:01:28Z",
+ "run": "2026-12-30T09:36:32Z",
  "attempts": [
   {
    "url": "https://jobsinvc.getro.com/jobs?q=chief+of+staff",
@@ -17,8 +17,14 @@
   {
    "url": "https://jobsinvc.getro.com/jobs?q=strategy",
    "status": 200,
-   "bytes": 85580,
-   "jobs_parsed": 0
+   "bytes": 268971,
+   "jobs_parsed": 20
+  },
+  {
+   "url": "https://jobsinvc.getro.com/jobs?q=strategy&page=2",
+   "status": 200,
+   "bytes": 268982,
+   "jobs_parsed": 20
   },
   {
    "url": "https://jobsinvc.getro.com/jobs?q=operations",
@@ -35,13 +41,13 @@
   {
    "url": "https://jobsinvc.getro.com/jobs?q=founder",
    "status": 200,
-   "bytes": 282521,
+   "bytes": 282522,
    "jobs_parsed": 20
   },
   {
    "url": "https://jobsinvc.getro.com/jobs?q=founder&page=2",
    "status": 200,
-   "bytes": 282532,
+   "bytes": 282533,
    "jobs_parsed": 20
   },
   {
@@ -71,18 +77,18 @@
   {
    "url": "https://jobsinvc.getro.com/jobs?q=special+projects",
    "status": 200,
-   "bytes": 227779,
+   "bytes": 227780,
    "jobs_parsed": 14
   },
   {
    "url": "https://jobsinvc.getro.com/jobs?q=special+projects&page=2",
    "status": 200,
-   "bytes": 227790,
+   "bytes": 227791,
    "jobs_parsed": 14
   }
  ],
  "parse_health": {
-  "jobs": 71,
-  "without_location": 21
+  "jobs": 87,
+  "without_location": 26
  }
 }

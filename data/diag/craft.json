@@ -1,6 +1,6 @@
 {
  "board": "craft",
- "run": "2026-12-30T02:01:28Z",
+ "run": "2026-12-30T09:36:32Z",
  "attempts": [
   {
    "url": "https://jobs.craftventures.com/jobs?q=chief+of+staff",
@@ -71,8 +71,14 @@
   {
    "url": "https://jobs.craftventures.com/jobs?q=general+manager",
    "status": 200,
-   "bytes": 81023,
-   "jobs_parsed": 0
+   "bytes": 208699,
+   "jobs_parsed": 14
+  },
+  {
+   "url": "https://jobs.craftventures.com/jobs?q=general+manager&page=2",
+   "status": 200,
+   "bytes": 208710,
+   "jobs_parsed": 14
   },
   {
    "url": "https://jobs.craftventures.com/jobs?q=revenue+operations",
@@ -100,7 +106,7 @@
   }
  ],
  "parse_health": {
-  "jobs": 103,
+  "jobs": 115,
   "without_location": 12
  }
 }

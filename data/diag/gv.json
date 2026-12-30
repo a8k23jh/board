@@ -1,6 +1,6 @@
 {
  "board": "gv",
- "run": "2026-12-30T02:01:28Z",
+ "run": "2026-12-30T09:36:32Z",
  "homepage": {
   "status": 200,
   "bytes": 26344
@@ -34,7 +34,7 @@
  ],
  "cookies": {
   "session": "eyJmbGFzaC\u2026",
-  "session.sig": "pig8VmRzqi\u2026",
+  "session.sig": "qCR0IMUMhS\u2026",
   "AWSALBAPP-0": "AAAAAAAAAA\u2026",
   "AWSALBAPP-1": "_remove_",
   "AWSALBAPP-2": "_remove_",
@@ -119,7 +119,7 @@
   ],
   "meta": {
    "size": 100,
-   "sequence": "eyJfaWQiOiAiYjEwNDJlNDliNDMzNTYyMjU0MTAzYzViYjAyZGQ2MzYiLCAic2NvcmUiOiAxLjA1MDE1MTM2MTAwODEwMn0="
+   "sequence": "eyJfaWQiOiAiNzUzZTc0NmMxZjYyOTllYjZhMWZjMjVmODZhOGQ0MWYiLCAic2NvcmUiOiAxLjA0NTg3ODg1NjY5MjkwMTR9"
   },
   "job_keys": [
    "applicationWindow",
@@ -136,193 +136,192 @@
    "consultant",
    "contractor",
    "departments",
-   "fundingLV",
    "hybrid",
    "isFeatured",
    "jobFunctions",
    "jobId",
-   "jobSeniorities"
+   "jobSeniorities",
+   "jobSeniorityIds"
   ],
   "job_count": 100
  },
  "sample_job": {
   "applicationWindow": "{'status': 'accepting'}",
-  "applyUrl": "https://job-boards.greenhouse.io/obsidiansecurity/jobs/5521532008",
-  "companyDomain": "obsidiansecurity.com",
-  "companyLogos": "{'manual': {'height': 160, 'src': 'https://dzh2zima160vx.cloudfront.net/logo/dd04b1f26034f39d2852c8dbc97cecac_272_160?Expires=1861920000&Signature=InRtZ8UqGPlcFdLJpjlYtSlRDFQqrkWrlmR9M1oyjeuTOklR9JRxU",
-  "companyId": "Obsidian Security",
-  "companySlug": "obsidian-security",
-  "companyName": "Obsidian Security",
-  "companyStaffCount": 272,
+  "applyUrl": "https://job-boards.greenhouse.io/oportun/jobs/4767496005",
+  "companyDomain": "oportun.com",
+  "companyLogos": "{'manual': {'height': 160, 'src': 'https://dzh2zima160vx.cloudfront.net/logo/8a7add2ae4095716eb5bb24ab40844a6_240_160?Expires=1861920000&Signature=IT5NA4Ka5T72qVdiiZmG~lz-eDfgP68zHjpSDdjVzjR9Hi3ma7HWW",
+  "companyId": "Oportun",
+  "companySlug": "oportun",
+  "companyName": "Oportun",
+  "companyStaffCount": 3811,
   "considerHosted": false,
   "departments": [
-   "Engineering (D2010)"
+   "Business Operations"
   ],
   "jobTypes": [
    {
-    "id": "data-engineer",
-    "label": "Data Engineer",
-    "value": "data-engineer"
+    "id": "people-manager",
+    "label": "People Manager",
+    "value": "people-manager"
    }
   ],
-  "jobFunctions": [
-   {
-    "id": "Engineering",
-    "label": "Engineering",
-    "value": "Engineering"
-   }
-  ],
+  "jobFunctions": [],
   "locations": [
-   "Palo Alto, California, USA"
+   "Houston, TX"
   ],
   "normalizedLocations": [
    {
-    "id": "Palo Alto, California",
-    "label": "Palo Alto, California",
-    "value": "Palo Alto, California"
+    "id": "Houston, Texas",
+    "label": "Houston, Texas",
+    "value": "Houston, Texas"
    }
   ],
-  "salary": "{'period': {'label': 'Year', 'value': 'year'}, 'minValue': 150000, 'maxValue': 175000, 'currency': {'label': 'USD', 'value': 'USD'}, 'isOriginal': True}",
+  "salary": "{'period': {'label': 'Hour', 'value': 'hour'}, 'minValue': 22, 'maxValue': 25, 'currency': {'label': 'USD', 'value': 'USD'}, 'isOriginal': True}",
   "skills": [
    {
-    "id": "resume:Sales Commission",
-    "label": "Sales Commission",
-    "value": "resume:Sales Commission"
+    "id": "resume:Human Resources",
+    "label": "Human Resources",
+    "value": "resume:Human Resources"
    },
    {
-    "id": "resume:DBMS",
-    "label": "DBMS",
-    "value": "resume:DBMS"
+    "id": "resume:Store Operations",
+    "label": "Store Operations",
+    "value": "resume:Store Operations"
    },
    {
-    "id": "resume:Prometheus",
-    "label": "Prometheus",
-    "value": "resume:Prometheus"
+    "id": "resume:Bilingual",
+    "label": "Bilingual",
+    "value": "resume:Bilingual"
    },
    {
-    "id": "resume:Java",
-    "label": "Java",
-    "value": "resume:Java"
+    "id": "resume:Financial Services",
+    "label": "Financial Services",
+    "value": "resume:Financial Services"
    },
    {
-    "id": "resume:Open Source Software",
-    "label": "Open Source Software",
-    "value": "resume:Open Source Software"
+    "id": "resume:Voter Targeting",
+    "label": "Voter Targeting/Outreach",
+    "value": "resume:Voter Targeting"
    }
   ],
   "requiredSkills": [
    {
-    "id": "resume:Sales Commission",
-    "label": "Sales Commission",
-    "value": "resume:Sales Commission"
+    "id": "resume:Human Resources",
+    "label": "Human Resources",
+    "value": "resume:Human Resources"
    },
    {
-    "id": "resume:DBMS",
-    "label": "DBMS",
-    "value": "resume:DBMS"
+    "id": "resume:Store Operations",
+    "label": "Store Operations",
+    "value": "resume:Store Operations"
    },
    {
-    "id": "resume:Prometheus",
-    "label": "Prometheus",
-    "value": "resume:Prometheus"
+    "id": "resume:Bilingual",
+    "label": "Bilingual",
+    "value": "resume:Bilingual"
    }
   ],
   "preferredSkills": [
    {
-    "id": "resume:Java",
-    "label": "Java",
-    "value": "resume:Java"
+    "id": "resume:Financial Services",
+    "label": "Financial Services",
+    "value": "resume:Financial Services"
    },
    {
-    "id": "resume:Open Source Software",
-    "label": "Open Source Software",
-    "value": "resume:Open Source Software"
+    "id": "resume:Voter Targeting",
+    "label": "Voter Targeting/Outreach",
+    "value": "resume:Voter Targeting"
    },
    {
-    "id": "resume:IaC",
-    "label": "Infrastructure as Code (IaC)",
-    "value": "resume:IaC"
+    "id": "resume:Team Leadership",
+    "label": "Team Leadership",
+    "value": "resume:Team Leadership"
    },
    {
-    "id": "resume:Data Infrastructure",
-    "label": "Data Infrastructure",
-    "value": "resume:Data Infrastructure"
+    "id": "resume:Hospitality",
+    "label": "Hospitality",
+    "value": "resume:Hospitality"
    },
    {
-    "id": "resume:Privacy",
-    "label": "Privacy",
-    "value": "resume:Privacy"
+    "id": "resume:Cashiering",
+    "label": "Cashiering",
+    "value": "resume:Cashiering"
    }
   ],
-  "manager": false,
+  "manager": true,
   "consultant": false,
   "contractor": false,
-  "considerLevels": [],
+  "considerLevels": [
+   [
+    1,
+    2
+   ],
+   [
+    3,
+    4
+   ]
+  ],
+  "minYearsExp": 2,
   "regions": [
    {
-    "id": "Pacific States",
-    "label": "Pacific States",
-    "value": "Pacific States"
+    "id": "West South",
+    "label": "Southwestern US",
+    "value": "West South"
+   },
+   {
+    "id": "Central US",
+    "label": "Central US",
+    "value": "Central US"
    },
    {
     "id": "North America",
     "label": "North America",
     "value": "North America"
-   },
-   {
-    "id": "West Coast",
-    "label": "West Coast",
-    "value": "West Coast"
    }
   ],
   "stages": [
    {
-    "id": "100-1000 employees",
-    "label": "100-1000 employees",
-    "value": "100-1000 employees"
-   },
-   {
-    "id": "Growth",
-    "label": "Growth",
-    "value": "Growth"
+    "id": "1000+ employees",
+    "label": "1000+ employees",
+    "value": "1000+ employees"
    }
   ],
-  "fundingLV": "{'id': 'Growth', 'label': 'Growth', 'value': 'Growth'}",
   "markets": [
    {
-    "id": "AI/ML",
-    "label": "AI/ML",
-    "value": "AI/ML"
+    "id": "Financial Services",
+    "label": "Financial Services",
+    "value": "Financial Services"
    },
    {
-    "id": "SaaS",
-    "label": "SaaS",
-    "value": "SaaS"
-   },
-   {
-    "id": "Security",
-    "label": "Security",
-    "value": "Security"
+    "id": "Fintech",
+    "label": "FinTech",
+    "value": "Fintech"
    }
   ],
-  "timeStamp": "2026-12-29T17:35:51Z",
-  "title": "Data Engineer - Data Infrastructure",
-  "url": "https://job-boards.greenhouse.io/obsidiansecurity/jobs/5521532008",
-  "jobId": "5521532008",
+  "timeStamp": "2026-12-29T20:08:14Z",
+  "title": "Bilingual English and Spanish Store Team Leader (R14428)",
+  "url": "https://job-boards.greenhouse.io/oportun/jobs/4767496005",
+  "jobId": "4767496005",
   "remote": false,
   "hybrid": false,
-  "scores": "{'score': 1001.1920678313087, 'matchScore': 0, 'ageScore': 0.992067831308642, 'richnessScore': 2}",
+  "scores": "{'score': 1001.1830541266486, 'matchScore': 0, 'ageScore': 0.983054126648534, 'richnessScore': 2}",
   "atsJobs": [],
   "matchingTalent": "{'count': 0, 'matches': []}",
   "jobSeniorities": [
    {
-    "id": "mid",
-    "label": "Mid",
-    "value": "mid"
+    "id": "senior",
+    "label": "Senior",
+    "value": "senior"
+   },
+   {
+    "id": "manager",
+    "label": "Manager/Senior Manager",
+    "value": "manager"
    }
   ],
   "jobSeniorityIds": [
-   "mid"
+   "senior",
+   "manager"
   ],
   "isFeatured": false
  },
