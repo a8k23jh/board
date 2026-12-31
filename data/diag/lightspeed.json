@@ -1,6 +1,6 @@
 {
  "board": "lightspeed",
- "run": "2026-12-31T15:29:44Z",
+ "run": "2026-12-31T21:58:48Z",
  "homepage": {
   "status": 200,
   "bytes": 21358
@@ -42,7 +42,7 @@
  ],
  "cookies": {
   "session": "eyJmbGFzaC\u2026",
-  "session.sig": "ncV1NaguAW\u2026",
+  "session.sig": "ASU704_LkY\u2026",
   "AWSALBAPP-0": "AAAAAAAAAA\u2026",
   "AWSALBAPP-1": "_remove_",
   "AWSALBAPP-2": "_remove_",
@@ -127,7 +127,7 @@
   ],
   "meta": {
    "size": 100,
-   "sequence": "eyJfaWQiOiAiNmRhNGFhYzFhMGIyMjA1NWNhNjFlMzU2ZWU2ZWU5MTIiLCAic2NvcmUiOiAxLjExNzM4MjU1Mzc2MzExNzJ9"
+   "sequence": "eyJfaWQiOiAiMmNhMzgyMWRhYjBiZGQ1NGQzMGQ0NWJkODZjNWFhOTMiLCAic2NvcmUiOiAxLjEwNDg0NzI1ODg0MTgyMX0="
   },
   "job_keys": [
    "applicationWindow",
@@ -168,26 +168,26 @@
   ],
   "jobTypes": [
    {
-    "id": "recruiter",
-    "label": "Recruiter",
-    "value": "recruiter"
-   },
-   {
     "id": "consultant",
     "label": "Consultant",
     "value": "consultant"
+   },
+   {
+    "id": "recruiter",
+    "label": "Recruiter",
+    "value": "recruiter"
    }
   ],
   "jobFunctions": [
    {
-    "id": "Consulting",
-    "label": "Consulting",
-    "value": "Consulting"
-   },
-   {
     "id": "Human Resources",
     "label": "Human Resources",
     "value": "Human Resources"
+   },
+   {
+    "id": "Consulting",
+    "label": "Consulting",
+    "value": "Consulting"
    }
   ],
   "locations": [
@@ -199,9 +199,9 @@
   ],
   "normalizedLocations": [
    {
-    "id": "Dallas, Texas",
-    "label": "Dallas, Texas",
-    "value": "Dallas, Texas"
+    "id": "Phoenix, Arizona",
+    "label": "Phoenix, Arizona",
+    "value": "Phoenix, Arizona"
    },
    {
     "id": "Atlanta, Georgia",
@@ -209,81 +209,32 @@
     "value": "Atlanta, Georgia"
    },
    {
+    "id": "Dallas, Texas",
+    "label": "Dallas, Texas",
+    "value": "Dallas, Texas"
+   },
+   {
     "id": "Las Vegas, Nevada",
     "label": "Las Vegas, Nevada",
     "value": "Las Vegas, Nevada"
    },
    {
-    "id": "Houston, Texas",
-    "label": "Houston, Texas",
-    "value": "Houston, Texas"
-   },
-   {
-    "id": "Charlotte, North Carolina",
-    "label": "Charlotte, North Carolina",
-    "value": "Charlotte, North Carolina"
+    "id": "Tampa/St. Petersburg, Florida Area",
+    "label": "Tampa/St. Petersburg, Florida Area",
+    "value": "Tampa/St. Petersburg, Florida Area"
    }
   ],
   "salary": "{'period': {'label': 'Hour', 'value': 'hour'}, 'minValue': 45, 'maxValue': 55, 'currency': {'label': 'USD', 'value': 'USD'}, 'isOriginal': True}",
   "skills": [
    {
-    "id": "resume:Greenhouse",
-    "label": "Greenhouse",
-    "value": "resume:Greenhouse"
-   },
-   {
-    "id": "resume:Decision-Making",
-    "label": "Decision-Making",
-    "value": "resume:Decision-Making"
-   },
-   {
-    "id": "resume:Applicant Tracking Systems",
-    "label": "Applicant Tracking Systems",
-    "value": "resume:Applicant Tracking Systems"
-   },
-   {
-    "id": "resume:Recruiting",
-    "label": "Recruiting",
-    "value": "resume:Recruiting"
-   },
-   {
-    "id": "resume:Inform",
-    "label": "Inform",
-    "value": "resume:Inform"
-   }
-  ],
-  "requiredSkills": [
-   {
-    "id": "resume:Greenhouse",
-    "label": "Greenhouse",
-    "value": "resume:Greenhouse"
-   },
-   {
-    "id": "resume:Decision-Making",
-    "label": "Decision-Making",
-    "value": "resume:Decision-Making"
-   },
-   {
-    "id": "resume:Applicant Tracking Systems",
-    "label": "Applicant Tracking Systems",
-    "value": "resume:Applicant Tracking Systems"
-   }
-  ],
-  "preferredSkills": [
-   {
-    "id": "resume:Recruiting",
-    "label": "Recruiting",
-    "value": "resume:Recruiting"
-   },
-   {
     "id": "resume:Inform",
     "label": "Inform",
     "value": "resume:Inform"
    },
    {
-    "id": "resume:Tax Forms",
-    "label": "Tax Forms",
-    "value": "resume:Tax Forms"
+    "id": "resume:Market Research",
+    "label": "Market Research",
+    "value": "resume:Market Research"
    },
    {
     "id": "resume:Full-cycle Recruiting",
@@ -291,9 +242,58 @@
     "value": "resume:Full-cycle Recruiting"
    },
    {
+    "id": "resume:Greenhouse",
+    "label": "Greenhouse",
+    "value": "resume:Greenhouse"
+   },
+   {
+    "id": "resume:Recruiting",
+    "label": "Recruiting",
+    "value": "resume:Recruiting"
+   }
+  ],
+  "requiredSkills": [
+   {
+    "id": "resume:Inform",
+    "label": "Inform",
+    "value": "resume:Inform"
+   },
+   {
     "id": "resume:Market Research",
     "label": "Market Research",
     "value": "resume:Market Research"
+   },
+   {
+    "id": "resume:Full-cycle Recruiting",
+    "label": "Full-cycle Recruiting",
+    "value": "resume:Full-cycle Recruiting"
+   }
+  ],
+  "preferredSkills": [
+   {
+    "id": "resume:Greenhouse",
+    "label": "Greenhouse",
+    "value": "resume:Greenhouse"
+   },
+   {
+    "id": "resume:Recruiting",
+    "label": "Recruiting",
+    "value": "resume:Recruiting"
+   },
+   {
+    "id": "resume:Applicant Tracking Systems",
+    "label": "Applicant Tracking Systems",
+    "value": "resume:Applicant Tracking Systems"
+   },
+   {
+    "id": "resume:Decision-Making",
+    "label": "Decision-Making",
+    "value": "resume:Decision-Making"
+   },
+   {
+    "id": "resume:Tax Forms",
+    "label": "Tax Forms",
+    "value": "resume:Tax Forms"
    }
   ],
   "manager": false,
@@ -312,14 +312,14 @@
   "minYearsExp": 5,
   "regions": [
    {
-    "id": "Deep South",
-    "label": "Deep South",
-    "value": "Deep South"
+    "id": "North America",
+    "label": "North America",
+    "value": "North America"
    },
    {
-    "id": "East Coast",
-    "label": "East Coast",
-    "value": "East Coast"
+    "id": "Central US",
+    "label": "Central US",
+    "value": "Central US"
    },
    {
     "id": "South Atlantic",
@@ -332,9 +332,9 @@
     "value": "West South"
    },
    {
-    "id": "Central US",
-    "label": "Central US",
-    "value": "Central US"
+    "id": "East Coast",
+    "label": "East Coast",
+    "value": "East Coast"
    }
   ],
   "stages": [
@@ -357,7 +357,7 @@
   "jobId": "8992029002",
   "remote": false,
   "hybrid": false,
-  "scores": "{'score': 1001.1755769597029, 'matchScore': 0, 'ageScore': 0.9755769597029321, 'richnessScore': 2}",
+  "scores": "{'score': 1001.1633397950467, 'matchScore': 0, 'ageScore': 0.9633397950466821, 'richnessScore': 2}",
   "atsJobs": [],
   "matchingTalent": "{'count': 0, 'matches': []}",
   "jobSeniorities": [
