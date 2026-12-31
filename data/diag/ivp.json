@@ -1,6 +1,6 @@
 {
  "board": "ivp",
- "run": "2026-12-31T06:54:59Z",
+ "run": "2026-12-31T15:29:44Z",
  "homepage": {
   "status": 200,
   "bytes": 19672
@@ -26,7 +26,7 @@
  ],
  "cookies": {
   "session": "eyJmbGFzaC\u2026",
-  "session.sig": "QTHuvAw5Iz\u2026",
+  "session.sig": "NK6LGCmD4v\u2026",
   "AWSALBAPP-0": "AAAAAAAAAA\u2026",
   "AWSALBAPP-1": "_remove_",
   "AWSALBAPP-2": "_remove_",
@@ -111,7 +111,7 @@
   ],
   "meta": {
    "size": 100,
-   "sequence": "eyJfaWQiOiAiNzU5NjFlNTgzZDUzMDA4YzEzMjM1MDJmODE4OTVlZTUiLCAic2NvcmUiOiAwLjk1NDk4MzgwNTQyMDEzODl9"
+   "sequence": "eyJfaWQiOiAiNzU5NjFlNTgzZDUzMDA4YzEzMjM1MDJmODE4OTVlZTUiLCAic2NvcmUiOiAwLjk0MjYyNTYwMTU3OTg2MTF9"
   },
   "job_keys": [
    "applicationWindow",
@@ -171,16 +171,6 @@
   "salary": "{'period': {'label': 'Year', 'value': 'year'}, 'minValue': 70000, 'maxValue': 85000, 'currency': {'label': 'USD', 'value': 'USD'}, 'isOriginal': True}",
   "skills": [
    {
-    "id": "resume:Audit",
-    "label": "Audit",
-    "value": "resume:Audit"
-   },
-   {
-    "id": "resume:Primary Care",
-    "label": "Primary Care",
-    "value": "resume:Primary Care"
-   },
-   {
     "id": "resume:Public Health",
     "label": "Public Health",
     "value": "resume:Public Health"
@@ -194,26 +184,24 @@
     "id": "resume:Behavioral Health",
     "label": "Behavioral Health",
     "value": "resume:Behavioral Health"
+   },
+   {
+    "id": "resume:Case Management",
+    "label": "Case Management",
+    "value": "resume:Case Management"
+   },
+   {
+    "id": "resume:Nursing",
+    "label": "Nursing",
+    "value": "resume:Nursing"
    }
   ],
   "requiredSkills": [
    {
-    "id": "resume:Audit",
-    "label": "Audit",
-    "value": "resume:Audit"
-   },
-   {
-    "id": "resume:Primary Care",
-    "label": "Primary Care",
-    "value": "resume:Primary Care"
-   },
-   {
     "id": "resume:Public Health",
     "label": "Public Health",
     "value": "resume:Public Health"
-   }
-  ],
-  "preferredSkills": [
+   },
    {
     "id": "resume:Content Management",
     "label": "Content Management",
@@ -223,6 +211,13 @@
     "id": "resume:Behavioral Health",
     "label": "Behavioral Health",
     "value": "resume:Behavioral Health"
+   }
+  ],
+  "preferredSkills": [
+   {
+    "id": "resume:Case Management",
+    "label": "Case Management",
+    "value": "resume:Case Management"
    },
    {
     "id": "resume:Nursing",
@@ -235,9 +230,14 @@
     "value": "resume:Service"
    },
    {
-    "id": "resume:Case Management",
-    "label": "Case Management",
-    "value": "resume:Case Management"
+    "id": "resume:Audit",
+    "label": "Audit",
+    "value": "resume:Audit"
+   },
+   {
+    "id": "resume:Primary Care",
+    "label": "Primary Care",
+    "value": "resume:Primary Care"
    }
   ],
   "manager": true,
@@ -256,9 +256,9 @@
   "minYearsExp": 5,
   "regions": [
    {
-    "id": "Mid Atlantic",
-    "label": "Mid Atlantic",
-    "value": "Mid Atlantic"
+    "id": "North America",
+    "label": "North America",
+    "value": "North America"
    },
    {
     "id": "South Atlantic",
@@ -266,9 +266,9 @@
     "value": "South Atlantic"
    },
    {
-    "id": "North America",
-    "label": "North America",
-    "value": "North America"
+    "id": "Mid Atlantic",
+    "label": "Mid Atlantic",
+    "value": "Mid Atlantic"
    }
   ],
   "stages": [
@@ -291,24 +291,24 @@
   "jobId": "a7a0a89f-adfb-43ee-9bd7-eb1b655364b9",
   "remote": true,
   "hybrid": false,
-  "scores": "{'score': 1001.1835678003715, 'matchScore': 0, 'ageScore': 0.9835678003715278, 'richnessScore': 2}",
+  "scores": "{'score': 1001.1710390889062, 'matchScore': 0, 'ageScore': 0.97103908890625, 'richnessScore': 2}",
   "atsJobs": [],
   "matchingTalent": "{'count': 0, 'matches': []}",
   "jobSeniorities": [
    {
-    "id": "mid",
-    "label": "Mid",
-    "value": "mid"
-   },
-   {
     "id": "manager",
     "label": "Manager/Senior Manager",
     "value": "manager"
+   },
+   {
+    "id": "mid",
+    "label": "Mid",
+    "value": "mid"
    }
   ],
   "jobSeniorityIds": [
-   "mid",
-   "manager"
+   "manager",
+   "mid"
   ],
   "isFeatured": false
  },

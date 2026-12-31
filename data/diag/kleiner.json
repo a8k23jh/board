@@ -1,6 +1,6 @@
 {
  "board": "kleiner",
- "run": "2026-12-31T06:54:59Z",
+ "run": "2026-12-31T15:29:44Z",
  "homepage": {
   "status": 200,
   "bytes": 19532
@@ -42,7 +42,7 @@
  ],
  "cookies": {
   "session": "eyJmbGFzaC\u2026",
-  "session.sig": "RYOjthFrSd\u2026",
+  "session.sig": "1GJUnJc97m\u2026",
   "AWSALBAPP-0": "AAAAAAAAAA\u2026",
   "AWSALBAPP-1": "_remove_",
   "AWSALBAPP-2": "_remove_",
@@ -127,7 +127,7 @@
   ],
   "meta": {
    "size": 100,
-   "sequence": "eyJfaWQiOiAiNjdkZWRlZTNjMGI2NjJiZGJlMTU5NDNiYTYxYThmNWIiLCAic2NvcmUiOiAwLjg5MjEwNjY0NTgyMzY4ODR9"
+   "sequence": "eyJfaWQiOiAiZWNmZTEzYjQxNTJhOGI3NTg1NjEwOTBjNjRiNDM0MTIiLCAic2NvcmUiOiAwLjg4NDAxOTg0OTc4NzAzNzF9"
   },
   "job_keys": [
    "applicationWindow",
@@ -181,63 +181,19 @@
   "salary": "{'period': {'label': 'Year', 'value': 'year'}, 'minValue': 158000, 'maxValue': 189000, 'currency': {'label': 'USD', 'value': 'USD'}, 'isOriginal': True}",
   "skills": [
    {
-    "id": "resume:Aerospace",
-    "label": "Aerospace",
-    "value": "resume:Aerospace"
-   },
-   {
-    "id": "resume:Integrated Circuit Design",
-    "label": "Integrated Circuit Design",
-    "value": "resume:Integrated Circuit Design"
-   },
-   {
-    "id": "resume:Hardware Design",
-    "label": "Hardware Design",
-    "value": "resume:Hardware Design"
-   },
-   {
-    "id": "resume:Finite Automata",
-    "label": "Finite Automata",
-    "value": "resume:Finite Automata"
-   },
-   {
-    "id": "resume:Space Technology",
-    "label": "Space Technology",
-    "value": "resume:Space Technology"
-   }
-  ],
-  "requiredSkills": [
-   {
-    "id": "resume:Aerospace",
-    "label": "Aerospace",
-    "value": "resume:Aerospace"
-   },
-   {
-    "id": "resume:Integrated Circuit Design",
-    "label": "Integrated Circuit Design",
-    "value": "resume:Integrated Circuit Design"
-   },
-   {
-    "id": "resume:Hardware Design",
-    "label": "Hardware Design",
-    "value": "resume:Hardware Design"
-   }
-  ],
-  "preferredSkills": [
-   {
-    "id": "resume:Finite Automata",
-    "label": "Finite Automata",
-    "value": "resume:Finite Automata"
-   },
-   {
-    "id": "resume:Space Technology",
-    "label": "Space Technology",
-    "value": "resume:Space Technology"
-   },
-   {
     "id": "resume:Department of State",
     "label": "Department of State",
     "value": "resume:Department of State"
+   },
+   {
+    "id": "resume:RF",
+    "label": "RF",
+    "value": "resume:RF"
+   },
+   {
+    "id": "resume:Space Technology",
+    "label": "Space Technology",
+    "value": "resume:Space Technology"
    },
    {
     "id": "resume:Vehicles",
@@ -245,9 +201,53 @@
     "value": "resume:Vehicles"
    },
    {
+    "id": "resume:Signal Integrity",
+    "label": "Signal Integrity",
+    "value": "resume:Signal Integrity"
+   }
+  ],
+  "requiredSkills": [
+   {
+    "id": "resume:Department of State",
+    "label": "Department of State",
+    "value": "resume:Department of State"
+   },
+   {
     "id": "resume:RF",
     "label": "RF",
     "value": "resume:RF"
+   },
+   {
+    "id": "resume:Space Technology",
+    "label": "Space Technology",
+    "value": "resume:Space Technology"
+   }
+  ],
+  "preferredSkills": [
+   {
+    "id": "resume:Vehicles",
+    "label": "Vehicles",
+    "value": "resume:Vehicles"
+   },
+   {
+    "id": "resume:Signal Integrity",
+    "label": "Signal Integrity",
+    "value": "resume:Signal Integrity"
+   },
+   {
+    "id": "resume:Integrated Circuit Design",
+    "label": "Integrated Circuit Design",
+    "value": "resume:Integrated Circuit Design"
+   },
+   {
+    "id": "resume:Electrical Design",
+    "label": "Electrical Design",
+    "value": "resume:Electrical Design"
+   },
+   {
+    "id": "resume:Finite Automata",
+    "label": "Finite Automata",
+    "value": "resume:Finite Automata"
    }
   ],
   "manager": false,
@@ -303,24 +303,24 @@
   "jobId": "74b08b73-8d25-43b1-9a6a-b84c4c4fec40",
   "remote": false,
   "hybrid": false,
-  "scores": "{'score': 1001.1821139731694, 'matchScore': 0, 'ageScore': 0.9821139731693673, 'richnessScore': 2}",
+  "scores": "{'score': 1001.1743133476485, 'matchScore': 0, 'ageScore': 0.974313347648534, 'richnessScore': 2}",
   "atsJobs": [],
   "matchingTalent": "{'count': 0, 'matches': []}",
   "jobSeniorities": [
    {
-    "id": "mid",
-    "label": "Mid",
-    "value": "mid"
-   },
-   {
     "id": "senior",
     "label": "Senior",
     "value": "senior"
+   },
+   {
+    "id": "mid",
+    "label": "Mid",
+    "value": "mid"
    }
   ],
   "jobSeniorityIds": [
-   "mid",
-   "senior"
+   "senior",
+   "mid"
   ],
   "isFeatured": false
  },
