@@ -1,6 +1,6 @@
 {
  "board": "ivp",
- "run": "2026-12-31T21:58:48Z",
+ "run": "2027-01-01T02:55:23Z",
  "homepage": {
   "status": 200,
   "bytes": 19672
@@ -26,7 +26,7 @@
  ],
  "cookies": {
   "session": "eyJmbGFzaC\u2026",
-  "session.sig": "ZTwVzauzIE\u2026",
+  "session.sig": "kmkxmdGUZt\u2026",
   "AWSALBAPP-0": "AAAAAAAAAA\u2026",
   "AWSALBAPP-1": "_remove_",
   "AWSALBAPP-2": "_remove_",
@@ -111,7 +111,7 @@
   ],
   "meta": {
    "size": 100,
-   "sequence": "eyJfaWQiOiAiN2VjNGIwZmZhY2IwNzVmZmFhODRlZGY3ZWI0YTgxNjIiLCAic2NvcmUiOiAwLjk0Mzc4ODg2NDI5ODYxMTJ9"
+   "sequence": "eyJfaWQiOiAiODRiZjk2MmJmZDZhMzI4YmUzYjBiNmIxYmRjM2JhY2EiLCAic2NvcmUiOiAwLjk0MjMxOTAxMTg0NDUyMTV9"
   },
   "job_keys": [
    "applicationWindow",
@@ -128,116 +128,137 @@
    "consultant",
    "contractor",
    "departments",
+   "fundingLV",
    "hybrid",
    "isFeatured",
    "jobFunctions",
    "jobId",
-   "jobSeniorities",
-   "jobSeniorityIds"
+   "jobSeniorities"
   ],
   "job_count": 100
  },
  "sample_job": {
   "applicationWindow": "{'status': 'accepting'}",
-  "applyUrl": "https://jobs.lever.co/aledade/a7a0a89f-adfb-43ee-9bd7-eb1b655364b9?lever-source%5B%5D=careers.ivp.com",
-  "companyDomain": "aledade.com",
-  "companyLogos": "{'manual': {'height': 160, 'src': 'https://dzh2zima160vx.cloudfront.net/logo/bd2138c964bd6433d2b5ea9e1f86b4fe_208_160?Expires=1861920000&Signature=JIApJVTZcWDUh2ZJdjxx7LblqnyA0ExTC7wBbmfP7rRc5pkveyKXy",
-  "companyId": "Aledade",
-  "companySlug": "aledade",
-  "companyName": "Aledade",
-  "companyStaffCount": 1964,
+  "applyUrl": "https://job-boards.greenhouse.io/checkr/jobs/8464795",
+  "companyDomain": "checkr.com",
+  "companyLogos": "{'manual': {'height': 160, 'src': 'https://dzh2zima160vx.cloudfront.net/logo/e2bf750e58d00f60c6ee80c394004e67_192_160?Expires=1861920000&Signature=JNSv6SWFArHs8aOstjNFyiWS0MuZFvw4HMxjeVVLPqolNYR6k58lT",
+  "companyId": "Checkr",
+  "companySlug": "checkr",
+  "companyName": "Checkr, Inc.",
+  "companyStaffCount": 1846,
   "considerHosted": false,
   "departments": [
-   "Provider Networks"
+   "Sales"
   ],
   "jobTypes": [
+   {
+    "id": "sales-professional",
+    "label": "Sales Professional",
+    "value": "sales-professional"
+   },
    {
     "id": "people-manager",
     "label": "People Manager",
     "value": "people-manager"
+   },
+   {
+    "id": "sales",
+    "label": "Sales",
+    "value": "sales"
+   },
+   {
+    "id": "sales-all",
+    "label": "Sales",
+    "value": "sales-all"
    }
   ],
-  "jobFunctions": [],
+  "jobFunctions": [
+   {
+    "id": "Sales",
+    "label": "Sales",
+    "value": "Sales"
+   }
+  ],
   "locations": [
-   "Bethesda, MD"
+   "Denver, Colorado, United States"
   ],
   "normalizedLocations": [
    {
-    "id": "Bethesda, Maryland",
-    "label": "Bethesda, Maryland",
-    "value": "Bethesda, Maryland"
+    "id": "Denver, Colorado",
+    "label": "Denver, Colorado",
+    "value": "Denver, Colorado"
    }
   ],
-  "salary": "{'period': {'label': 'Year', 'value': 'year'}, 'minValue': 70000, 'maxValue': 85000, 'currency': {'label': 'USD', 'value': 'USD'}, 'isOriginal': True}",
+  "salary": "{'period': {'label': 'Year', 'value': 'year'}, 'minValue': 230000, 'maxValue': 271000, 'currency': {'label': 'USD', 'value': 'USD'}, 'isOriginal': True}",
   "skills": [
    {
-    "id": "resume:Primary Care",
-    "label": "Primary Care",
-    "value": "resume:Primary Care"
+    "id": "resume:Full-cycle",
+    "label": "Full-cycle",
+    "value": "resume:Full-cycle"
    },
    {
-    "id": "resume:Nursing",
-    "label": "Nursing",
-    "value": "resume:Nursing"
+    "id": "resume:Sales Management",
+    "label": "Sales Management",
+    "value": "resume:Sales Management"
    },
    {
-    "id": "resume:Content Management",
-    "label": "Content Management",
-    "value": "resume:Content Management"
+    "id": "resume:MEDDPICC",
+    "label": "MEDDPICC",
+    "value": "resume:MEDDPICC"
    },
    {
-    "id": "resume:Behavioral Health",
-    "label": "Behavioral Health",
-    "value": "resume:Behavioral Health"
+    "id": "resume:SaaS",
+    "label": "Software as a Service",
+    "value": "resume:SaaS"
    },
    {
-    "id": "resume:Audit",
-    "label": "Audit",
-    "value": "resume:Audit"
+    "id": "resume:B2B",
+    "label": "B2B",
+    "value": "resume:B2B"
    }
   ],
   "requiredSkills": [
    {
-    "id": "resume:Primary Care",
-    "label": "Primary Care",
-    "value": "resume:Primary Care"
+    "id": "resume:Full-cycle",
+    "label": "Full-cycle",
+    "value": "resume:Full-cycle"
    },
    {
-    "id": "resume:Nursing",
-    "label": "Nursing",
-    "value": "resume:Nursing"
+    "id": "resume:Sales Management",
+    "label": "Sales Management",
+    "value": "resume:Sales Management"
    },
    {
-    "id": "resume:Content Management",
-    "label": "Content Management",
-    "value": "resume:Content Management"
+    "id": "resume:MEDDPICC",
+    "label": "MEDDPICC",
+    "value": "resume:MEDDPICC"
    }
   ],
   "preferredSkills": [
    {
-    "id": "resume:Behavioral Health",
-    "label": "Behavioral Health",
-    "value": "resume:Behavioral Health"
+    "id": "resume:SaaS",
+    "label": "Software as a Service",
+    "value": "resume:SaaS"
    },
    {
-    "id": "resume:Audit",
-    "label": "Audit",
-    "value": "resume:Audit"
+    "id": "resume:B2B",
+    "label": "B2B",
+    "value": "resume:B2B"
    },
    {
-    "id": "resume:Public Health",
-    "label": "Public Health",
-    "value": "resume:Public Health"
+    "id": "resume:Salesforce",
+    "label": "Salesforce",
+    "value": "resume:Salesforce"
    },
    {
-    "id": "resume:Case Management",
-    "label": "Case Management",
-    "value": "resume:Case Management"
+    "id": "resume:Artificial Intelligence",
+    "label": "Artificial Intelligence",
+    "value": "resume:Artificial Intelligence"
    },
    {
-    "id": "resume:Service",
-    "label": "Service",
-    "value": "resume:Service"
+    "id": "resume:New Business",
+    "label": "New Business",
+    "value": "resume:New Business"
    }
   ],
   "manager": true,
@@ -247,28 +268,14 @@
    [
     3,
     4
-   ],
-   [
-    5,
-    6
    ]
   ],
-  "minYearsExp": 5,
+  "minYearsExp": 4,
   "regions": [
-   {
-    "id": "South Atlantic",
-    "label": "South Atlantic",
-    "value": "South Atlantic"
-   },
    {
     "id": "North America",
     "label": "North America",
     "value": "North America"
-   },
-   {
-    "id": "Mid Atlantic",
-    "label": "Mid Atlantic",
-    "value": "Mid Atlantic"
    }
   ],
   "stages": [
@@ -276,22 +283,28 @@
     "id": "1000+ employees",
     "label": "1000+ employees",
     "value": "1000+ employees"
+   },
+   {
+    "id": "Growth",
+    "label": "Growth",
+    "value": "Growth"
    }
   ],
+  "fundingLV": "{'id': 'Growth', 'label': 'Growth', 'value': 'Growth'}",
   "markets": [
    {
-    "id": "Hospital & Health Care",
-    "label": "Hospital & Health Care",
-    "value": "Hospital & Health Care"
+    "id": "HR and Recruiting",
+    "label": "HR and Recruiting",
+    "value": "HR and Recruiting"
    }
   ],
-  "timeStamp": "2026-12-30T17:16:49Z",
-  "title": "Behavioral Health Nurse Care Manager, Remote in Maryland or Delaware",
-  "url": "https://jobs.lever.co/aledade/a7a0a89f-adfb-43ee-9bd7-eb1b655364b9",
-  "jobId": "a7a0a89f-adfb-43ee-9bd7-eb1b655364b9",
-  "remote": true,
+  "timeStamp": "2026-12-31T15:05:20Z",
+  "title": "Manager, Commercial Sales",
+  "url": "https://job-boards.greenhouse.io/checkr/jobs/8464795",
+  "jobId": "8464795",
+  "remote": false,
   "hybrid": false,
-  "scores": "{'score': 1001.1624694393611, 'matchScore': 0, 'ageScore': 0.9624694393611111, 'richnessScore': 2}",
+  "scores": "{'score': 1001.1885959212041, 'matchScore': 0, 'ageScore': 0.9885959212040895, 'richnessScore': 2}",
   "atsJobs": [],
   "matchingTalent": "{'count': 0, 'matches': []}",
   "jobSeniorities": [
@@ -299,16 +312,10 @@
     "id": "manager",
     "label": "Manager/Senior Manager",
     "value": "manager"
-   },
-   {
-    "id": "mid",
-    "label": "Mid",
-    "value": "mid"
    }
   ],
   "jobSeniorityIds": [
-   "manager",
-   "mid"
+   "manager"
   ],
   "isFeatured": false
  },

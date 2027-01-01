@@ -1,6 +1,6 @@
 {
  "board": "bessemer",
- "run": "2026-12-31T21:58:48Z",
+ "run": "2027-01-01T02:55:23Z",
  "homepage": {
   "status": 200,
   "bytes": 21542
@@ -50,7 +50,7 @@
  ],
  "cookies": {
   "session": "eyJmbGFzaC\u2026",
-  "session.sig": "dHoPFMkmUj\u2026",
+  "session.sig": "6aHfP4uZAx\u2026",
   "AWSALBAPP-0": "AAAAAAAAAA\u2026",
   "AWSALBAPP-1": "_remove_",
   "AWSALBAPP-2": "_remove_",
@@ -135,7 +135,7 @@
   ],
   "meta": {
    "size": 100,
-   "sequence": "eyJfaWQiOiAiZjE3YjAxYTc4ZDQ5NTJhYmZjNDE5NWIxZDc0MGFjYjUiLCAic2NvcmUiOiAxLjAzMDM3NzQ1MDQwNjI1fQ=="
+   "sequence": "eyJfaWQiOiAiNzY0NjBiNzJmN2UwNWI5ZmY4MjY2NDk4YjVmNjgxMjgiLCAic2NvcmUiOiAxLjAzOTQ5NzYzMzA0MjgyNH0="
   },
   "job_keys": [
    "applicationWindow",
@@ -152,104 +152,129 @@
    "consultant",
    "contractor",
    "departments",
+   "fundingLV",
    "hybrid",
    "isFeatured",
    "jobFunctions",
    "jobId",
-   "jobSeniorities",
-   "jobSeniorityIds"
+   "jobSeniorities"
   ],
   "job_count": 100
  },
  "sample_job": {
   "applicationWindow": "{'status': 'accepting'}",
-  "applyUrl": "https://in.indeed.com/cmp/Sukino-Healthcare-Solutions/jobs?jk=9ed8cf4d09b77823",
-  "companyDomain": "sukinohealthcare.com",
-  "companyLogos": "{'manual': {'height': 160, 'src': 'https://dzh2zima160vx.cloudfront.net/logo/03072e1375902f32b73f167de4bd8808_272_160?Expires=1861920000&Signature=WRJpSmEtH2mJFc3fHtN1jbsWIyoqCu5kVrSN7B~HEPe83hOQimYKS",
-  "companyId": "Sukino Continuum Care",
-  "companySlug": "sukino-continuum-care",
-  "companyName": "Sukino Continuum Care",
-  "companyStaffCount": 326,
+  "applyUrl": "https://job-boards.greenhouse.io/onxmaps/jobs/4738174006",
+  "companyDomain": "onxmaps.com",
+  "companyLogos": "{'manual': {'height': 160, 'src': 'https://dzh2zima160vx.cloudfront.net/logo/6f4e5b1f8777113fafe4f69128684f7d_176_160?Expires=1861920000&Signature=M-qY21gQoAJ59~s4eZVHap-zNSvdHvixhh65PJNw2Wuc~7py5OOru",
+  "companyId": "onXmaps",
+  "companySlug": "onxmaps",
+  "companyName": "onXmaps",
+  "companyStaffCount": 477,
   "considerHosted": false,
-  "departments": [],
+  "departments": [
+   "Business Intelligence"
+  ],
   "jobTypes": [
    {
-    "id": "lead",
-    "label": "Lead",
-    "value": "lead"
+    "id": "data-analyst",
+    "label": "Data Analyst",
+    "value": "data-analyst"
    }
   ],
-  "jobFunctions": [],
+  "jobFunctions": [
+   {
+    "id": "Analyst",
+    "label": "Analyst",
+    "value": "Analyst"
+   }
+  ],
   "locations": [
-   "Bengaluru, Karnataka"
+   "Bozeman, Montana, United States",
+   "Missoula, Montana, United States",
+   "Open to Remote"
   ],
   "normalizedLocations": [
    {
-    "id": "Bengaluru Area, India",
-    "label": "Bangalore",
-    "value": "Bengaluru Area, India"
+    "id": "Bozeman, Montana",
+    "label": "Bozeman, Montana",
+    "value": "Bozeman, Montana"
+   },
+   {
+    "id": "Missoula, Montana",
+    "label": "Missoula, Montana",
+    "value": "Missoula, Montana"
    }
   ],
-  "salary": "{'period': {'label': 'Month', 'value': 'month'}, 'minValue': 35000, 'maxValue': 45000, 'currency': {'label': 'INR', 'value': 'INR'}, 'isOriginal': True}",
+  "salary": "{'period': {'label': 'Year', 'value': 'year'}, 'minValue': 130000, 'maxValue': 164000, 'currency': {'label': 'USD', 'value': 'USD'}, 'isOriginal': True}",
   "skills": [
    {
-    "id": "resume:Nursing",
-    "label": "Nursing",
-    "value": "resume:Nursing"
+    "id": "resume:BigQuery",
+    "label": "BigQuery",
+    "value": "resume:BigQuery"
    },
    {
-    "id": "resume:Progress Monitoring",
-    "label": "Progress Monitoring",
-    "value": "resume:Progress Monitoring"
+    "id": "resume:SQL",
+    "label": "SQL",
+    "value": "resume:SQL"
    },
    {
-    "id": "resume:Treatment",
-    "label": "Treatment",
-    "value": "resume:Treatment"
+    "id": "resume:Artificial Intelligence",
+    "label": "Artificial Intelligence",
+    "value": "resume:Artificial Intelligence"
    },
    {
-    "id": "resume:Service Delivery",
-    "label": "Service Delivery",
-    "value": "resume:Service Delivery"
+    "id": "resume:Analytics",
+    "label": "Analytics",
+    "value": "resume:Analytics"
    },
    {
-    "id": "resume:Team Leadership",
-    "label": "Team Leadership",
-    "value": "resume:Team Leadership"
+    "id": "resume:Data Warehousing",
+    "label": "Data Warehousing",
+    "value": "resume:Data Warehousing"
    }
   ],
   "requiredSkills": [
    {
-    "id": "resume:Nursing",
-    "label": "Nursing",
-    "value": "resume:Nursing"
+    "id": "resume:BigQuery",
+    "label": "BigQuery",
+    "value": "resume:BigQuery"
    },
    {
-    "id": "resume:Progress Monitoring",
-    "label": "Progress Monitoring",
-    "value": "resume:Progress Monitoring"
+    "id": "resume:SQL",
+    "label": "SQL",
+    "value": "resume:SQL"
    },
    {
-    "id": "resume:Treatment",
-    "label": "Treatment",
-    "value": "resume:Treatment"
+    "id": "resume:Artificial Intelligence",
+    "label": "Artificial Intelligence",
+    "value": "resume:Artificial Intelligence"
    }
   ],
   "preferredSkills": [
    {
-    "id": "resume:Service Delivery",
-    "label": "Service Delivery",
-    "value": "resume:Service Delivery"
+    "id": "resume:Analytics",
+    "label": "Analytics",
+    "value": "resume:Analytics"
    },
    {
-    "id": "resume:Team Leadership",
-    "label": "Team Leadership",
-    "value": "resume:Team Leadership"
+    "id": "resume:Data Warehousing",
+    "label": "Data Warehousing",
+    "value": "resume:Data Warehousing"
    },
    {
-    "id": "resume:Learning and Development",
-    "label": "Learning and Development",
-    "value": "resume:Learning and Development"
+    "id": "resume:Service",
+    "label": "Service",
+    "value": "resume:Service"
+   },
+   {
+    "id": "resume:Business Acumen",
+    "label": "Business Acumen",
+    "value": "resume:Business Acumen"
+   },
+   {
+    "id": "resume:Orchestration",
+    "label": "Orchestration",
+    "value": "resume:Orchestration"
    }
   ],
   "manager": false,
@@ -259,17 +284,19 @@
    [
     3,
     4
-   ],
-   [
-    5,
-    6
    ]
   ],
+  "minYearsExp": 4,
   "regions": [
    {
-    "id": "Asia Pacific",
-    "label": "Asia Pacific",
-    "value": "Asia Pacific"
+    "id": "Northwest",
+    "label": "Northwest",
+    "value": "Northwest"
+   },
+   {
+    "id": "North America",
+    "label": "North America",
+    "value": "North America"
    }
   ],
   "stages": [
@@ -277,22 +304,28 @@
     "id": "100-1000 employees",
     "label": "100-1000 employees",
     "value": "100-1000 employees"
+   },
+   {
+    "id": "Growth",
+    "label": "Growth",
+    "value": "Growth"
    }
   ],
+  "fundingLV": "{'id': 'Growth', 'label': 'Growth', 'value': 'Growth'}",
   "markets": [
    {
-    "id": "Hospital & Health Care",
-    "label": "Hospital & Health Care",
-    "value": "Hospital & Health Care"
+    "id": "Mobile",
+    "label": "Mobile",
+    "value": "Mobile"
    }
   ],
-  "timeStamp": "2026-12-31T00:00:16Z",
-  "title": "Therapy Lead",
-  "url": "https://in.indeed.com/cmp/Sukino-Healthcare-Solutions/jobs?jk=9ed8cf4d09b77823",
-  "jobId": "9ed8cf4d09b77823",
-  "remote": false,
+  "timeStamp": "2026-12-31T11:00:01Z",
+  "title": "Business Intelligence Analyst",
+  "url": "https://job-boards.greenhouse.io/onxmaps/jobs/4738174006",
+  "jobId": "4738174006",
+  "remote": true,
   "hybrid": false,
-  "scores": "{'score': 1001.1716705975745, 'matchScore': 0, 'ageScore': 0.9716705975744598, 'richnessScore': 2}",
+  "scores": "{'score': 1001.1830303005887, 'matchScore': 0, 'ageScore': 0.9830303005887345, 'richnessScore': 2}",
   "atsJobs": [],
   "matchingTalent": "{'count': 0, 'matches': []}",
   "jobSeniorities": [
@@ -300,16 +333,10 @@
     "id": "mid",
     "label": "Mid",
     "value": "mid"
-   },
-   {
-    "id": "senior",
-    "label": "Senior",
-    "value": "senior"
    }
   ],
   "jobSeniorityIds": [
-   "mid",
-   "senior"
+   "mid"
   ],
   "isFeatured": false
  },
