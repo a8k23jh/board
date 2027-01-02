@@ -1,6 +1,6 @@
 {
  "board": "sequoia",
- "run": "2027-01-01T20:07:45Z",
+ "run": "2027-01-02T01:20:46Z",
  "homepage": {
   "status": 200,
   "bytes": 20389
@@ -42,7 +42,7 @@
  ],
  "cookies": {
   "session": "eyJmbGFzaC\u2026",
-  "session.sig": "cn3ZJfYfKM\u2026",
+  "session.sig": "TAn-GcQFyL\u2026",
   "AWSALBAPP-0": "AAAAAAAAAA\u2026",
   "AWSALBAPP-1": "_remove_",
   "AWSALBAPP-2": "_remove_",
@@ -127,7 +127,7 @@
   ],
   "meta": {
    "size": 100,
-   "sequence": "eyJfaWQiOiAiMzA0MjFjZjRjYzA2ZGI4MTBlNzNiZDUzNjU4NjZiNjUiLCAic2NvcmUiOiAxLjA5Mjk3NTMxMzMxMjg4NTl9"
+   "sequence": "eyJfaWQiOiAiZGEwZWRhNmNlODhjYjk2YzgwMGU1YTgxZWFhOWUyYzciLCAic2NvcmUiOiAxLjA4NTExODM2NjQ5OTYxNDJ9"
   },
   "job_keys": [
    "applicationWindow",
@@ -168,14 +168,14 @@
   ],
   "jobTypes": [
    {
-    "id": "network-engineer",
-    "label": "Network Engineer",
-    "value": "network-engineer"
-   },
-   {
     "id": "data-engineer",
     "label": "Data Engineer",
     "value": "data-engineer"
+   },
+   {
+    "id": "network-engineer",
+    "label": "Network Engineer",
+    "value": "network-engineer"
    }
   ],
   "jobFunctions": [
@@ -198,58 +198,9 @@
   "salary": "{'period': {'label': 'Year', 'value': 'year'}, 'minValue': 140000, 'maxValue': 165000, 'currency': {'label': 'USD', 'value': 'USD'}, 'isOriginal': True}",
   "skills": [
    {
-    "id": "resume:Forecasting",
-    "label": "Forecasting",
-    "value": "resume:Forecasting"
-   },
-   {
-    "id": "resume:C/C++",
-    "label": "C/C++",
-    "value": "resume:C/C++"
-   },
-   {
-    "id": "resume:Kubernetes",
-    "label": "Kubernetes",
-    "value": "resume:Kubernetes"
-   },
-   {
-    "id": "resume:Software Project Management",
-    "label": "Software Project Management",
-    "value": "resume:Software Project Management"
-   },
-   {
-    "id": "resume:FastAPI",
-    "label": "FastAPI",
-    "value": "resume:FastAPI"
-   }
-  ],
-  "requiredSkills": [
-   {
-    "id": "resume:Forecasting",
-    "label": "Forecasting",
-    "value": "resume:Forecasting"
-   },
-   {
-    "id": "resume:C/C++",
-    "label": "C/C++",
-    "value": "resume:C/C++"
-   },
-   {
-    "id": "resume:Kubernetes",
-    "label": "Kubernetes",
-    "value": "resume:Kubernetes"
-   }
-  ],
-  "preferredSkills": [
-   {
-    "id": "resume:Software Project Management",
-    "label": "Software Project Management",
-    "value": "resume:Software Project Management"
-   },
-   {
-    "id": "resume:FastAPI",
-    "label": "FastAPI",
-    "value": "resume:FastAPI"
+    "id": "resume:Grafana",
+    "label": "Grafana",
+    "value": "resume:Grafana"
    },
    {
     "id": "resume:Supply Chain Management",
@@ -257,14 +208,63 @@
     "value": "resume:Supply Chain Management"
    },
    {
+    "id": "resume:AngularJS",
+    "label": "AngularJS",
+    "value": "resume:AngularJS"
+   },
+   {
+    "id": "resume:Network Engineering",
+    "label": "Network Engineering",
+    "value": "resume:Network Engineering"
+   },
+   {
+    "id": "resume:Kubernetes",
+    "label": "Kubernetes",
+    "value": "resume:Kubernetes"
+   }
+  ],
+  "requiredSkills": [
+   {
+    "id": "resume:Grafana",
+    "label": "Grafana",
+    "value": "resume:Grafana"
+   },
+   {
+    "id": "resume:Supply Chain Management",
+    "label": "Supply Chain Management",
+    "value": "resume:Supply Chain Management"
+   },
+   {
+    "id": "resume:AngularJS",
+    "label": "AngularJS",
+    "value": "resume:AngularJS"
+   }
+  ],
+  "preferredSkills": [
+   {
+    "id": "resume:Network Engineering",
+    "label": "Network Engineering",
+    "value": "resume:Network Engineering"
+   },
+   {
+    "id": "resume:Kubernetes",
+    "label": "Kubernetes",
+    "value": "resume:Kubernetes"
+   },
+   {
+    "id": "resume:C/C++",
+    "label": "C/C++",
+    "value": "resume:C/C++"
+   },
+   {
+    "id": "resume:PowerBI",
+    "label": "PowerBI",
+    "value": "resume:PowerBI"
+   },
+   {
     "id": "resume:C#",
     "label": "C#",
     "value": "resume:C#"
-   },
-   {
-    "id": "resume:Compliance",
-    "label": "Compliance",
-    "value": "resume:Compliance"
    }
   ],
   "manager": false,
@@ -273,24 +273,24 @@
   "considerLevels": [],
   "regions": [
    {
-    "id": "Pacific States",
-    "label": "Pacific States",
-    "value": "Pacific States"
-   },
-   {
-    "id": "North America",
-    "label": "North America",
-    "value": "North America"
-   },
-   {
     "id": "West Coast",
     "label": "West Coast",
     "value": "West Coast"
    },
    {
+    "id": "Pacific States",
+    "label": "Pacific States",
+    "value": "Pacific States"
+   },
+   {
     "id": "Northwest",
     "label": "Northwest",
     "value": "Northwest"
+   },
+   {
+    "id": "North America",
+    "label": "North America",
+    "value": "North America"
    }
   ],
   "stages": [
@@ -318,7 +318,7 @@
   "jobId": "9004109002",
   "remote": false,
   "hybrid": false,
-  "scores": "{'score': 1001.1681273206458, 'matchScore': 0, 'ageScore': 0.9681273206458333, 'richnessScore': 2}",
+  "scores": "{'score': 1001.1593742553939, 'matchScore': 0, 'ageScore': 0.9593742553939043, 'richnessScore': 2}",
   "atsJobs": [],
   "matchingTalent": "{'count': 0, 'matches': []}",
   "jobSeniorities": [
