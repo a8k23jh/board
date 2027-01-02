@@ -1,6 +1,6 @@
 {
  "board": "ivp",
- "run": "2027-01-02T07:57:50Z",
+ "run": "2027-01-02T15:32:24Z",
  "homepage": {
   "status": 200,
   "bytes": 19672
@@ -26,7 +26,7 @@
  ],
  "cookies": {
   "session": "eyJmbGFzaC\u2026",
-  "session.sig": "1F2eM2L7Sz\u2026",
+  "session.sig": "hhM4yQh7LZ\u2026",
   "AWSALBAPP-0": "AAAAAAAAAA\u2026",
   "AWSALBAPP-1": "_remove_",
   "AWSALBAPP-2": "_remove_",
@@ -111,7 +111,7 @@
   ],
   "meta": {
    "size": 100,
-   "sequence": "eyJfaWQiOiAiZGE0ODViMDA3MzU1YzI5YjJlY2ViY2FlOTYzNzY2MWEiLCAic2NvcmUiOiAwLjkxMDcwODA4NjQ3NTMwODh9"
+   "sequence": "eyJfaWQiOiAiZGE0ODViMDA3MzU1YzI5YjJlY2ViY2FlOTYzNzY2MWEiLCAic2NvcmUiOiAwLjg5ODUxMDA3ODYzNTQxNjh9"
   },
   "job_keys": [
    "applicationWindow",
@@ -177,19 +177,14 @@
   "salary": "{'period': {'label': 'Year', 'value': 'year'}, 'minValue': 200000, 'maxValue': 290000, 'currency': {'label': 'USD', 'value': 'USD'}, 'isOriginal': True}",
   "skills": [
    {
-    "id": "resume:Apache Kafka",
-    "label": "Apache Kafka",
-    "value": "resume:Apache Kafka"
-   },
-   {
     "id": "resume:Business Intelligence Tools",
     "label": "Business Intelligence Tools",
     "value": "resume:Business Intelligence Tools"
    },
    {
-    "id": "resume:Developer Experience",
-    "label": "Developer Experience",
-    "value": "resume:Developer Experience"
+    "id": "resume:Apache Kafka",
+    "label": "Apache Kafka",
+    "value": "resume:Apache Kafka"
    },
    {
     "id": "resume:Open Source Software",
@@ -197,53 +192,58 @@
     "value": "resume:Open Source Software"
    },
    {
-    "id": "resume:Airflow",
-    "label": "Airflow",
-    "value": "resume:Airflow"
+    "id": "resume:Apache Spark",
+    "label": "Apache Spark",
+    "value": "resume:Apache Spark"
+   },
+   {
+    "id": "resume:Apache Flink",
+    "label": "Apache Flink",
+    "value": "resume:Apache Flink"
    }
   ],
   "requiredSkills": [
    {
-    "id": "resume:Apache Kafka",
-    "label": "Apache Kafka",
-    "value": "resume:Apache Kafka"
-   },
-   {
     "id": "resume:Business Intelligence Tools",
     "label": "Business Intelligence Tools",
     "value": "resume:Business Intelligence Tools"
    },
    {
-    "id": "resume:Developer Experience",
-    "label": "Developer Experience",
-    "value": "resume:Developer Experience"
-   }
-  ],
-  "preferredSkills": [
+    "id": "resume:Apache Kafka",
+    "label": "Apache Kafka",
+    "value": "resume:Apache Kafka"
+   },
    {
     "id": "resume:Open Source Software",
     "label": "Open Source Software",
     "value": "resume:Open Source Software"
+   }
+  ],
+  "preferredSkills": [
+   {
+    "id": "resume:Apache Spark",
+    "label": "Apache Spark",
+    "value": "resume:Apache Spark"
+   },
+   {
+    "id": "resume:Apache Flink",
+    "label": "Apache Flink",
+    "value": "resume:Apache Flink"
    },
    {
     "id": "resume:Airflow",
     "label": "Airflow",
     "value": "resume:Airflow"
+   },
+   {
+    "id": "resume:Power BI",
+    "label": "Power BI",
+    "value": "resume:Power BI"
    },
    {
     "id": "resume:Infrastructure",
     "label": "Infrastructure",
     "value": "resume:Infrastructure"
-   },
-   {
-    "id": "resume:Machine Learning",
-    "label": "Machine Learning",
-    "value": "resume:Machine Learning"
-   },
-   {
-    "id": "resume:Artificial Intelligence",
-    "label": "Artificial Intelligence",
-    "value": "resume:Artificial Intelligence"
    }
   ],
   "manager": false,
@@ -307,24 +307,24 @@
   "jobId": "a4efab7c-64d1-43d8-a194-02c5d89d2b56",
   "remote": true,
   "hybrid": false,
-  "scores": "{'score': 1001.1588139917272, 'matchScore': 0, 'ageScore': 0.9588139917272377, 'richnessScore': 2}",
+  "scores": "{'score': 1001.1461861781775, 'matchScore': 0, 'ageScore': 0.9461861781774691, 'richnessScore': 2}",
   "atsJobs": [],
   "matchingTalent": "{'count': 0, 'matches': []}",
   "jobSeniorities": [
    {
-    "id": "senior",
-    "label": "Senior",
-    "value": "senior"
-   },
-   {
     "id": "mid",
     "label": "Mid",
     "value": "mid"
+   },
+   {
+    "id": "senior",
+    "label": "Senior",
+    "value": "senior"
    }
   ],
   "jobSeniorityIds": [
-   "senior",
-   "mid"
+   "mid",
+   "senior"
   ],
   "isFeatured": false
  },

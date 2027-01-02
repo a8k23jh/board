@@ -1,6 +1,6 @@
 {
  "board": "firstround",
- "run": "2027-01-02T07:57:50Z",
+ "run": "2027-01-02T15:32:24Z",
  "homepage": {
   "status": 200,
   "bytes": 17419
@@ -42,7 +42,7 @@
  ],
  "cookies": {
   "session": "eyJmbGFzaC\u2026",
-  "session.sig": "Y9FRzmkd7C\u2026",
+  "session.sig": "Pk8T-UdLrM\u2026",
   "AWSALBAPP-0": "AAAAAAAAAA\u2026",
   "AWSALBAPP-1": "_remove_",
   "AWSALBAPP-2": "_remove_",
@@ -127,7 +127,7 @@
   ],
   "meta": {
    "size": 100,
-   "sequence": "eyJfaWQiOiAiYTViMTAzYzEzM2M4NWQ2YjFhM2E4YjQ1Nzg2YWQ5ZjciLCAic2NvcmUiOiAwLjc1OTEwMzUyNTI3MDQ0NzZ9"
+   "sequence": "eyJfaWQiOiAiY2MwZWM0OWUxNDZlODUxM2NmZjA2NDEzYWY4NGFhZjk6RXhwbG9yZSBPbW5pIiwgInNjb3JlIjogMC43NDY5NTYwMTYwOTQ5MDc0fQ=="
   },
   "job_keys": [
    "applicationWindow",
@@ -168,14 +168,14 @@
   ],
   "jobTypes": [
    {
-    "id": "people-manager",
-    "label": "People Manager",
-    "value": "people-manager"
-   },
-   {
     "id": "supervisor",
     "label": "Supervisor",
     "value": "supervisor"
+   },
+   {
+    "id": "people-manager",
+    "label": "People Manager",
+    "value": "people-manager"
    }
   ],
   "jobFunctions": [],
@@ -192,19 +192,9 @@
   "salary": "{'period': {'label': 'Hour', 'value': 'hour'}, 'minValue': 21.75, 'maxValue': 21.75, 'currency': {'label': 'USD', 'value': 'USD'}, 'isOriginal': True}",
   "skills": [
    {
-    "id": "resume:Sales Support",
-    "label": "Sales Support",
-    "value": "resume:Sales Support"
-   },
-   {
-    "id": "resume:Modeling",
-    "label": "Modeling",
-    "value": "resume:Modeling"
-   },
-   {
-    "id": "resume:Service",
-    "label": "Service",
-    "value": "resume:Service"
+    "id": "resume:Attention to Detail",
+    "label": "Attention to Detail",
+    "value": "resume:Attention to Detail"
    },
    {
     "id": "resume:Compliance",
@@ -212,38 +202,48 @@
     "value": "resume:Compliance"
    },
    {
-    "id": "resume:Attention to Detail",
-    "label": "Attention to Detail",
-    "value": "resume:Attention to Detail"
+    "id": "resume:Modeling",
+    "label": "Modeling",
+    "value": "resume:Modeling"
+   },
+   {
+    "id": "resume:Sales Support",
+    "label": "Sales Support",
+    "value": "resume:Sales Support"
+   },
+   {
+    "id": "resume:Service",
+    "label": "Service",
+    "value": "resume:Service"
    }
   ],
   "requiredSkills": [
    {
-    "id": "resume:Sales Support",
-    "label": "Sales Support",
-    "value": "resume:Sales Support"
+    "id": "resume:Attention to Detail",
+    "label": "Attention to Detail",
+    "value": "resume:Attention to Detail"
    },
-   {
-    "id": "resume:Modeling",
-    "label": "Modeling",
-    "value": "resume:Modeling"
-   },
-   {
-    "id": "resume:Service",
-    "label": "Service",
-    "value": "resume:Service"
-   }
-  ],
-  "preferredSkills": [
    {
     "id": "resume:Compliance",
     "label": "Compliance",
     "value": "resume:Compliance"
    },
    {
-    "id": "resume:Attention to Detail",
-    "label": "Attention to Detail",
-    "value": "resume:Attention to Detail"
+    "id": "resume:Modeling",
+    "label": "Modeling",
+    "value": "resume:Modeling"
+   }
+  ],
+  "preferredSkills": [
+   {
+    "id": "resume:Sales Support",
+    "label": "Sales Support",
+    "value": "resume:Sales Support"
+   },
+   {
+    "id": "resume:Service",
+    "label": "Service",
+    "value": "resume:Service"
    }
   ],
   "manager": true,
@@ -252,14 +252,14 @@
   "considerLevels": [],
   "regions": [
    {
-    "id": "South Atlantic",
-    "label": "South Atlantic",
-    "value": "South Atlantic"
-   },
-   {
     "id": "Mid Atlantic",
     "label": "Mid Atlantic",
     "value": "Mid Atlantic"
+   },
+   {
+    "id": "South Atlantic",
+    "label": "South Atlantic",
+    "value": "South Atlantic"
    },
    {
     "id": "North America",
@@ -293,7 +293,7 @@
   "jobId": "6310708004",
   "remote": false,
   "hybrid": false,
-  "scores": "{'score': 1001.1835122282465, 'matchScore': 0, 'ageScore': 0.9835122282465277, 'richnessScore': 2}",
+  "scores": "{'score': 1001.171274243196, 'matchScore': 0, 'ageScore': 0.9712742431959877, 'richnessScore': 2}",
   "atsJobs": [],
   "matchingTalent": "{'count': 0, 'matches': []}",
   "jobSeniorities": [
